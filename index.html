@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitor & Trend Monitor</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1b2333;--mute:#5d6678;--line:#dfe3ea;--teal:#0f766e;--red:#b4351a;--amber:#a16207;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#10141c;--card:#181e29;--ink:#e8ebf1;--mute:#98a1b3;--line:#2a3242;--teal:#2dd4bf;--red:#f28b6b;--amber:#fbbf24;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:24px 16px 56px}
+h1{font:700 1.7rem/1.2 Georgia,serif;margin:0 0 4px}
+h2{font-size:1.05rem;margin:0 0 12px}
+.meta{color:var(--mute);font-size:.88rem}
+.banner{background:#fef3c7;color:#713f12;padding:8px 12px;border-radius:6px;margin:12px 0;font-size:.9rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin-top:16px}
+.brief .head{font:700 1.3rem/1.35 Georgia,serif;margin:0 0 14px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.cols h3{font-size:.95rem;margin:0 0 6px}
+.t h3{color:var(--red)}.o h3{color:var(--teal)}
+ul{margin:0;padding-left:18px}li{margin-bottom:6px}
+a{color:inherit}
+.action{margin-top:14px;padding:12px 14px;border-left:4px solid var(--teal);background:var(--bg);border-radius:0 6px 6px 0}
+.bar{display:grid;grid-template-columns:110px 1fr 40px;align-items:center;gap:10px;margin:6px 0;font-size:.92rem}
+.track{height:12px;background:var(--bg);border-radius:6px;overflow:hidden;display:flex}
+.track i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.8rem;color:var(--mute);margin-top:8px}
+.legend b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.up{color:var(--amber);font-weight:600}.down{color:var(--red);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+button.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:5px 11px;border-radius:99px;font:inherit;font-size:.85rem;cursor:pointer}
+button.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.news{list-style:none;padding:0}
+.news li{padding:10px 0;border-bottom:1px solid var(--line);margin:0}
+.tag{display:inline-block;font-size:.72rem;padding:1px 7px;border-radius:4px;border:1px solid var(--line);color:var(--mute);margin-right:4px}
+.empty{color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Competitor & Trend Monitor</h1>
+  <div class="meta" id="meta">Loading…</div>
+  <div id="banner"></div>
+
+  <section class="brief" id="brief"></section>
+  <section><h2>Who is making the most noise</h2><div id="bars"></div><div class="legend" id="legend"></div></section>
+  <section><h2>Price and promo changes (from data/prices.csv)</h2><div class="scroll" id="prices"></div></section>
+  <section><h2>Search interest</h2><p class="meta" style="margin-top:0">Opens Google Trends with your competitors side by side.</p><a id="trends" target="_blank" rel="noopener">Compare on Google Trends</a></section>
+  <section><h2>News feed</h2><div class="chips" id="chips"></div><ul class="news" id="news"></ul></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const COLORS={launch:"#0f766e",price:"#b4351a",promotion:"#a16207",expansion:"#4f46e5",funding:"#0891b2",risk:"#6b7280",growth:"#16a34a"};
+let D,filter="All";
+fetch("data/data.json").then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$("meta").textContent="Could not load data/data.json. Run fetch_data.py first."});
+
+function link(x){return x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.text)}</a>`:esc(x.text)}
+function list(a){return a&&a.length?`<ul>${a.map(x=>`<li>${link(x)}</li>`).join("")}</ul>`:'<p class="empty">Nothing notable.</p>'}
+
+function render(){
+  const c=D.config;
+  $("title").textContent=`${c.category[0].toUpperCase()+c.category.slice(1)} competitor monitor, ${c.region}`;
+  $("meta").textContent=`Updated ${new Date(D.generated).toLocaleString()}. Live news covers the last ${c.days_back} days, plus curated stories. Brief by ${D.brief.source==="ai"?"AI":"simple rules"}.`;
+  if(D.demo)$("banner").innerHTML='<div class="banner">Sample data only. Run <code>python fetch_data.py</code> or the GitHub Action for live results.</div>';
+  const b=D.brief;
+  $("brief").innerHTML=`<p class="head">${esc(b.headline)}</p><div class="cols"><div class="t"><h3>Threats</h3>${list(b.threats)}</div><div class="o"><h3>Opportunities</h3>${list(b.opportunities)}</div></div><div class="action"><strong>Suggested action:</strong> ${esc(b.action)}</div>`;
+
+  const max=Math.max(1,...D.brands.map(s=>s.signal));
+  $("bars").innerHTML=D.brands.length?D.brands.map(s=>`<div class="bar"><span>${esc(s.brand)}</span><div class="track" title="${s.mentions} mentions">${Object.keys(COLORS).map(t=>s[t]?`<i style="width:${s[t]*({launch:3,price:3,promotion:2,expansion:2,funding:2,risk:1,growth:1}[t])/max*100}%;background:${COLORS[t]}"></i>`:"").join("")}</div><span>${s.signal}</span></div>`).join(""):'<p class="empty">No news found.</p>';
+  $("legend").innerHTML=Object.entries(COLORS).map(([t,col])=>`<span><b style="background:${col}"></b>${t}</span>`).join("");
+
+  $("prices").innerHTML=D.prices.length?`<table><tr><th>Brand</th><th>Product</th><th>Pack</th><th>Price</th><th>Change</th><th>Promo</th></tr>${D.prices.map(p=>`<tr><td>${esc(p.competitor)}</td><td>${esc(p.product)}</td><td>${esc(p.pack)}</td><td>${p.price}</td><td class="${p.change_pct>0?"up":p.change_pct<0?"down":""}">${p.change_pct==null?"new":(p.change_pct>0?"+":"")+p.change_pct+"%"}</td><td>${esc(p.promo)}</td></tr>`).join("")}</table>`:'<p class="empty">Add rows to data/prices.csv to track prices.</p>';
+
+  const names=[c.our_brand,...c.competitors];
+  $("trends").href=`https://trends.google.com/trends/explore?geo=${c.trends_geo}&q=${encodeURIComponent(names.slice(0,5).join(","))}`;
+
+  const opts=["All",...new Set(D.items.flatMap(i=>i.brands))];
+  $("chips").innerHTML=opts.map(o=>`<button class="chip" aria-pressed="${o===filter}" data-f="${esc(o)}">${esc(o)}</button>`).join("");
+  $("chips").onclick=e=>{const f=e.target.dataset.f;if(f){filter=f;render()}};
+  const rows=D.items.filter(i=>filter==="All"||i.brands.includes(filter));
+  $("news").innerHTML=rows.length?rows.map(i=>`<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a><br><span class="meta">${esc(i.source)} · ${new Date(i.date).toLocaleDateString()}</span> ${i.curated?'<span class="tag">curated</span>':""}${i.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</li>`).join(""):'<li class="empty">No stories for this filter.</li>';
+}
+</script>
+</body>
+</html>

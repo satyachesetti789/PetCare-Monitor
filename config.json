@@ -1,0 +1,30 @@
+{
+  "category": "pet care",
+  "region": "India",
+  "our_brand": "YourBrand",
+  "competitors": [
+    "Drools",
+    "Pedigree",
+    "Royal Canin",
+    "Purina",
+    "Heads Up For Tails",
+    "Supertails",
+    "Godrej Ninja",
+    "Snuggles",
+    "Waggies"
+  ],
+  "topics": [
+    "pet food price hike",
+    "pet food launch",
+    "cat food",
+    "pet food FSSAI regulation",
+    "pet care funding"
+  ],
+  "days_back": 30,
+  "news_locale": {
+    "hl": "en-IN",
+    "gl": "IN",
+    "ceid": "IN:en"
+  },
+  "trends_geo": "IN"
+}

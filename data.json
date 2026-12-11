@@ -1,0 +1,291 @@
+{
+ "generated": "2026-12-11T10:01:56.284226+00:00",
+ "demo": false,
+ "config": {
+  "category": "pet care",
+  "region": "India",
+  "our_brand": "YourBrand",
+  "competitors": [
+   "Drools",
+   "Pedigree",
+   "Royal Canin",
+   "Purina",
+   "Heads Up For Tails",
+   "Supertails",
+   "Godrej Ninja",
+   "Snuggles",
+   "Waggies"
+  ],
+  "trends_geo": "IN",
+  "days_back": 30
+ },
+ "brief": {
+  "source": "ai",
+  "headline": "New FMCG entrants and premium-nutrition plays are crowding India's pet food market, while cat food and first-time owners remain open ground.",
+  "threats": [
+   {
+    "text": "Wipro Consumer Care entered premium dry dog food with Snuggles in August, joining Reliance (Waggies) and Godrej (Ninja) as large FMCG entrants.",
+    "url": "https://www.business-standard.com/companies/news/wipro-consumer-care-enters-india-s-premium-pet-food-market-with-snuggles-126082601042_1.html"
+   },
+   {
+    "text": "Reliance reportedly told the trade its pet food would be priced 20-50% below existing brands, a risk of price pressure in the mass segment.",
+    "url": "https://www.business-standard.com/companies/news/rcpl-enters-pet-care-market-waggies-125111900953_1.html"
+   },
+   {
+    "text": "Royal Canin is pushing owners from home-cooked meals to premium nutrition (August campaign) and vet endorsement (December forum).",
+    "url": "https://www.tribuneindia.com/news/business/royal-canin-urges-pet-owners-to-look-beyond-home-cooked-meals-with-the-launch-of-their-new-brand-campaign/"
+   }
+  ],
+  "opportunities": [
+   {
+    "text": "Cat food is the fastest-growing segment: retail sales rose from $55M to $214M between 2020 and 2025, per a Heads Up For Tails release citing AAFC.",
+    "url": "https://www.business-standard.com/content/press-releases-ani/from-emerging-category-to-growth-engine-how-heads-up-for-tails-is-redefining-accessibility-in-quality-cat-nutrition-126090300230_1.html"
+   },
+   {
+    "text": "Packaged food reaches only about 7% of pet parents and 67% are first-time owners, so education-led acquisition has room (Wipro release).",
+    "url": "https://www.business-standard.com/companies/news/wipro-consumer-care-enters-india-s-premium-pet-food-market-with-snuggles-126082601042_1.html"
+   },
+   {
+    "text": "Euromonitor projects India pet care passing Rs 11,000 crore by 2031 (8% CAGR), with pet food about 86% of value.",
+    "url": "https://theprint.in/ani-press-releases/science-standards-and-collaboration-drive-discussions-at-cii-india-petcare-summit-as-indias-pet-care-market-eyes-rs-11000-crore-by-2031/3010460/"
+   }
+  ],
+  "action": "Decide this quarter whether to defend the mass segment against price-led entrants or lead in cat food and first-time-owner education. Pick one and brief the brand team."
+ },
+ "brands": [
+  {
+   "brand": "Royal Canin",
+   "mentions": 2,
+   "signal": 7,
+   "launch": 1,
+   "price": 0,
+   "promotion": 2,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Supertails",
+   "mentions": 2,
+   "signal": 6,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 2,
+   "risk": 0,
+   "funding": 1,
+   "growth": 0
+  },
+  {
+   "brand": "Waggies",
+   "mentions": 1,
+   "signal": 6,
+   "launch": 1,
+   "price": 1,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Snuggles",
+   "mentions": 1,
+   "signal": 5,
+   "launch": 1,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 1,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Heads Up For Tails",
+   "mentions": 1,
+   "signal": 1,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 1
+  },
+  {
+   "brand": "Category",
+   "mentions": 1,
+   "signal": 1,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 1
+  }
+ ],
+ "prices": [
+  {
+   "competitor": "Pedigree",
+   "product": "Adult Meat & Rice",
+   "pack": "1200g",
+   "date": "2026-12-11",
+   "price": 295.8,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Drools",
+   "product": "Chicken & Egg Puppy",
+   "pack": "1200g",
+   "date": "2026-12-11",
+   "price": 238.0,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Whiskas",
+   "product": "Adult Tuna",
+   "pack": "1200g",
+   "date": "2026-12-11",
+   "price": 387.0,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Whiskas",
+   "product": "Adult Tuna",
+   "pack": "3000g",
+   "date": "2026-12-11",
+   "price": 974.4,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Royal Canin",
+   "product": "Maxi Adult",
+   "pack": "10x140g",
+   "date": "2026-12-11",
+   "price": 1368.5,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  }
+ ],
+ "items": [
+  {
+   "date": "2026-12-09",
+   "source": "Business Standard (press release)",
+   "title": "Royal Canin sets roadmap at PetBridge forum: vet endorsement, ingredient transparency and sustainable packaging",
+   "url": "https://www.business-standard.com/content/press-releases-ani/royal-canin-champions-strategic-roadmap-for-india-s-pet-care-ecosystem-at-petbridge-industry-forum-126120901361_1.html",
+   "tags": [
+    "promotion"
+   ],
+   "curated": true,
+   "brands": [
+    "Royal Canin"
+   ]
+  },
+  {
+   "date": "2026-09-03",
+   "source": "Business Standard (press release)",
+   "title": "Heads Up For Tails pushes accessible cat nutrition as India cat food retail grows from $55M (2020) to $214M (2025)",
+   "url": "https://www.business-standard.com/content/press-releases-ani/from-emerging-category-to-growth-engine-how-heads-up-for-tails-is-redefining-accessibility-in-quality-cat-nutrition-126090300230_1.html",
+   "tags": [
+    "growth"
+   ],
+   "curated": true,
+   "brands": [
+    "Heads Up For Tails"
+   ]
+  },
+  {
+   "date": "2026-08-26",
+   "source": "Business Standard",
+   "title": "Wipro Consumer Care launches Snuggles, a premium dry dog food, entering India pet food",
+   "url": "https://www.business-standard.com/companies/news/wipro-consumer-care-enters-india-s-premium-pet-food-market-with-snuggles-126082601042_1.html",
+   "tags": [
+    "launch",
+    "expansion"
+   ],
+   "curated": true,
+   "brands": [
+    "Snuggles"
+   ]
+  },
+  {
+   "date": "2026-08-13",
+   "source": "Indiatimes (via Tracxn)",
+   "title": "Supertails targets 100 dark stores and 100 clinics in three years",
+   "url": "https://tracxn.com/d/companies/supertails/__1L63IuZ_0MFrnona1MOGfbumGm2TJ1bMLiMvjIj2AQc",
+   "tags": [
+    "expansion"
+   ],
+   "curated": true,
+   "brands": [
+    "Supertails"
+   ]
+  },
+  {
+   "date": "2026-08-10",
+   "source": "ThePrint (press release)",
+   "title": "Euromonitor: India pet care to pass Rs 11,000 crore by 2031, with pet food about 86% of value",
+   "url": "https://theprint.in/ani-press-releases/science-standards-and-collaboration-drive-discussions-at-cii-india-petcare-summit-as-indias-pet-care-market-eyes-rs-11000-crore-by-2031/3010460/",
+   "tags": [
+    "growth"
+   ],
+   "curated": true,
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "source": "The Tribune (press release)",
+   "title": "Royal Canin brand campaign urges owners to move beyond home-cooked meals, offers free first vet visit",
+   "url": "https://www.tribuneindia.com/news/business/royal-canin-urges-pet-owners-to-look-beyond-home-cooked-meals-with-the-launch-of-their-new-brand-campaign/",
+   "tags": [
+    "promotion",
+    "launch"
+   ],
+   "curated": true,
+   "brands": [
+    "Royal Canin"
+   ]
+  },
+  {
+   "date": "2026-04-09",
+   "source": "Indian Retailer (via Tracxn)",
+   "title": "Supertails raises $30M to expand its pet care ecosystem",
+   "url": "https://tracxn.com/d/companies/supertails/__1L63IuZ_0MFrnona1MOGfbumGm2TJ1bMLiMvjIj2AQc",
+   "tags": [
+    "funding",
+    "expansion"
+   ],
+   "curated": true,
+   "brands": [
+    "Supertails"
+   ]
+  },
+  {
+   "date": "2025-11-19",
+   "source": "Business Standard / Outlook Business",
+   "title": "Reliance Consumer Products enters pet care with Waggies; trade was reportedly told prices would be 20-50% below incumbents",
+   "url": "https://www.business-standard.com/companies/news/rcpl-enters-pet-care-market-waggies-125111900953_1.html",
+   "tags": [
+    "launch",
+    "price"
+   ],
+   "curated": true,
+   "brands": [
+    "Waggies"
+   ]
+  }
+ ]
+}
