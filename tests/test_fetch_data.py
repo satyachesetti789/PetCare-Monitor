@@ -70,6 +70,18 @@ class TestPriceChanges(unittest.TestCase):
         ])
         self.assertIsNone(out[0]["change_pct"])
 
+    def test_history_field_carries_recent_snapshots(self):
+        out = self._write_prices([
+            {"date": "2026-12-01", "competitor": "Pedigree", "product": "Adult", "pack": "1200g", "price": "300", "promo": ""},
+            {"date": "2026-12-08", "competitor": "Pedigree", "product": "Adult", "pack": "1200g", "price": "285", "promo": ""},
+            {"date": "2026-12-15", "competitor": "Pedigree", "product": "Adult", "pack": "1200g", "price": "270", "promo": ""},
+        ])
+        self.assertEqual(out[0]["history"], [
+            {"date": "2026-12-01", "price": 300.0},
+            {"date": "2026-12-08", "price": 285.0},
+            {"date": "2026-12-15", "price": 270.0},
+        ])
+
 
 class TestBriefAndStats(unittest.TestCase):
     def test_rule_brief_handles_empty(self):
