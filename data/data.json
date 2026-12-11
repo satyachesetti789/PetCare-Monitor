@@ -1,0 +1,2823 @@
+{
+ "generated": "2026-12-11T10:29:43.076340+00:00",
+ "demo": false,
+ "config": {
+  "category": "pet care",
+  "region": "India",
+  "our_brand": "YourBrand",
+  "competitors": [
+   "Drools",
+   "Pedigree",
+   "Royal Canin",
+   "Purina",
+   "Whiskas",
+   "Heads Up For Tails",
+   "Supertails",
+   "Godrej Ninja",
+   "Snuggles",
+   "Waggies"
+  ],
+  "trends_geo": "IN",
+  "days_back": 30
+ },
+ "brief": {
+  "source": "rules",
+  "headline": "Purina is the most active competitor this period.",
+  "threats": [
+   {
+    "text": "Heritage Foods invests Rs 75 crore in paneer plant; total capacity rises to 34 MT per day",
+    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNVHNscnNXeHhXcjlxTWxjbUloVzd0UDRxUllUUTdhVTBqaE9hSjVHVWtBdE1XbDlBU3RMdDk0VjM0bWVHZjFjdms4WWQtREw2Q3ZNTkNuZmtnTDhVWVdOU0Z5MENPSmN2eWhPYVJDMFNCSVJkWGFvazYyck9rWWV5VURwQnllMTZtUmJHbkNhQk94M3NlOE1UYzBtV1c4TXgyNDFNYl9sdGhacm9RT0kwT3RCOG9JS3J1U1lGTmhzQUxYN1B3TDVzWnU2ZnVYY0FNZ082M2htbEV2RndxMHg3dXVWM21ockM5MGZGc1dYRjBQQmY4aVdCMTdrWXRnYTQ4Qmg2dnhSSEppU2JDRE1xRWxDWVpObWFyQ0hvT1BiRVdpQThGRjlj0gGsAkFVX3lxTE1NWkoyU1Y4dVVYQXpCbl8yZFJtZ3V2TlNsQjhEOFBIREhsWGJ5Z1FNOEFBTl83d21mam1sa2JETWZjUnJEUVJYb3FUckwwOHcyX3Q1QUItWm5kZ3NmTGJCdlZGX2RTTlE0bFBxMkxYb0NPVzQzcGo2cWY5WDJtdTJCb010NFBsdk1CSDlnOG5JWHZiQVNMaVl3TWJha3RmMzc5d2pqSy1mOTZ4UHpSZ19SQTYyNXhVbFRnTDZlNWNPZ2FkaG5INFhQdzMzNWJMOUpGamFMTUtRdXQ0QkE5eV9tR3phR0YyTGpUaEYyV1RnbTFkYU82ZzhmV1RQUDBvZFZ6a1ItVENKbTVfODYtTk9MZG41UjNuQmJkMktJMmJTQ1F1bXpiWFJMZ191eg?oc=5"
+   },
+   {
+    "text": "Ujala Cygnus Acquires Crest Galaxy Cancer Institute in Moradabad",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdFRsaVluVnFVX0dUb0hocGkyOFVzaUdYaWgzbm84UWdHX2l1NmpCMDRaZ0U2VGs2d2VNbnFPS0t1TUxtZDJZcHVUcFEwT1JWR2FEeVR2cmpxMzV4MlZiaG15WHNseEotUlNEWFp3T1VHc3Mxb2JpQXJ0YzQtdXNIY25jb1dxX3UydFhqdkx6TFMycHNmLTJEWTJfQWVDQWM?oc=5"
+   },
+   {
+    "text": "10 Loss-Making Indian Brands Winning Strong Investor Conviction",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmEwVXRmcWxLLS1XOTQtYjVBNDdYN1VLVlBxOUY1bmFFM2N5OGp3SHhmZjlJc3FGMkhvTkhYOVFCcnF3bF9adWVKWTFrY3dPb0NPQzZQQks2RHVpVjJqREEzUkFsZGdYdnZnbUt6bUJtLTdaZktFRDUzRnd0LUkzRjJzam42U015QzlVMXl1QVhBS3NJbElnVg?oc=5"
+   }
+  ],
+  "opportunities": [
+   {
+    "text": "Madras High Court warns FSSAI chief over microplastic labelling delay",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjhCQUVwcm5NRlg5YzNRd3dmTEowZHBqOHNZN0lBWXFQMUZENXhGcVhWX0MyczA0LW4zN1ctN043Tmg5VlJLS3ZtOU5vMkEyYnJ6MXdfNEFYR2J4NGtIMFpxZ3pkMEFubzROUW03cVlrd1pwQjJMcXBjaDFxV3J0TFFxNkdhZUdVZ1ZJZUFCekQzYm1CRmpYdEx5bzc4MHdGYUY4OHZn?oc=5"
+   },
+   {
+    "text": "FSSAI faces contempt warning from Madras High Court over microplastic warning labels on PET bottles",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZFQyekZmN3RveW92UXNHWHI1MDV1Z3RYZnA5UFhsUmlNV3JQTmhkWjNjLVpvRm45aW1jOWFINmtWUVdlMEhTWjkwYzRGVzBYUC1aSV9PYmF5c2VhVXZTZW9RTEJpYjhIWTBHZkRDTkxqZkVlaF85UzVZeXFyN1RMYnpmLXYxUUxqSFNySVBueDk1cjNRNFpOMWwycnhVT0J3N2JSZ2ZYWDNvdjdIQi1sdG9CRFRSWVJvZUhzYldEbklqQ0l6WGVjYUVzMF9ucmZwMHhZMElKTUJjRkZ6TXlFVkU2ZkJnUXAyTU5xY1QxQ2VhZ9IB9wFBVV95cUxOSkhraUlRd05wTk56VmJKdnU1OXZRcGQxYXZqdnZOTk8xX0JHeV9Wb1BzNW4zMFNrWFF2S2JGQ2pWanBQY29Cdm52UHBfNlpsX0h2em9YZGd0Q3cyVWZMQlpZVUVUeWhpNlBqWEhkbGlMTWNvRWRMNTJNZEFQZUdCZ0piVWtoMkxaTVBnZGJPd002elI0UUJvT0dmQUNQdmhYczYxOFBBR08teU92cGNTZ0RuaHA1Zkk1S0k1LUlxWWhxR05ZQlBIVXFETUZfTzhoYWhKYmVCbEg0ZVBLS0Izb0k2cUR4NVEzTDZkdHNOdzFsQ0hVODZB?oc=5"
+   },
+   {
+    "text": "Madras HC warns FSSAI chief of contempt over microplastics warning labels",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDhsdWhSRU1nZlFaVThad1paVU1KLWNnUmpZYUdOYkNzQThEVlM2NmZtWlRSLUl3NHgxNEc2SkNncGpxdDVoUzV6Z2pBWXZzQVhESlppZDJCeEVHUVBTUzVkM1lMRVRsOHRkNDFvMHBWWm5JUkFuRUVQUVR0TXp3OENJWGwwbTlPbVBZWnB4eklaTXJrX0p0UHQzS211STc0SUVsQkhQZDBZb1JwMGE40gG8AUFVX3lxTE5qemJJZ2lWR3FxUkdaaGk2cjlOZF9yY0liZmVKWEtOYXR5SE1zcHpTTVd4VERjNlcxQWhHZGx6WFJCeDU1LTRJUHlxdGJjZEl3STdWS1hPSkc5UC0yVVBiYWFVWlNrRktIMVdxQ1MzYTJIZFBxdm1qcGpDT1Nnd2pFZzRVc2pUbFdRbW5hTVQzaFJMWTJXWUh2ZWVSQ2VxMzAyWVJUNkFzd3lpN2FlYXNBYUdaTkpSWVltSnNm?oc=5"
+   }
+  ],
+  "action": "Review Purina's latest moves with the brand team and decide whether to respond this week."
+ },
+ "brands": [
+  {
+   "brand": "Category",
+   "mentions": 187,
+   "signal": 169,
+   "launch": 19,
+   "price": 0,
+   "promotion": 11,
+   "expansion": 24,
+   "risk": 14,
+   "funding": 5,
+   "growth": 18
+  },
+  {
+   "brand": "Purina",
+   "mentions": 28,
+   "signal": 26,
+   "launch": 5,
+   "price": 0,
+   "promotion": 3,
+   "expansion": 2,
+   "risk": 1,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Waggies",
+   "mentions": 2,
+   "signal": 11,
+   "launch": 2,
+   "price": 1,
+   "promotion": 0,
+   "expansion": 1,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Royal Canin",
+   "mentions": 4,
+   "signal": 10,
+   "launch": 2,
+   "price": 0,
+   "promotion": 2,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Snuggles",
+   "mentions": 6,
+   "signal": 8,
+   "launch": 1,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 2,
+   "risk": 0,
+   "funding": 0,
+   "growth": 1
+  },
+  {
+   "brand": "Supertails",
+   "mentions": 2,
+   "signal": 6,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 2,
+   "risk": 0,
+   "funding": 1,
+   "growth": 0
+  },
+  {
+   "brand": "Whiskas",
+   "mentions": 1,
+   "signal": 3,
+   "launch": 1,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Heads Up For Tails",
+   "mentions": 1,
+   "signal": 1,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 1
+  },
+  {
+   "brand": "Godrej Ninja",
+   "mentions": 1,
+   "signal": 0,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Drools",
+   "mentions": 1,
+   "signal": 0,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  },
+  {
+   "brand": "Pedigree",
+   "mentions": 3,
+   "signal": 0,
+   "launch": 0,
+   "price": 0,
+   "promotion": 0,
+   "expansion": 0,
+   "risk": 0,
+   "funding": 0,
+   "growth": 0
+  }
+ ],
+ "prices": [
+  {
+   "competitor": "Pedigree",
+   "product": "Adult Meat & Rice",
+   "pack": "1200g",
+   "date": "2026-12-11",
+   "price": 295.8,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Drools",
+   "product": "Chicken & Egg Puppy",
+   "pack": "1200g",
+   "date": "2026-12-11",
+   "price": 238.0,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Whiskas",
+   "product": "Adult Tuna",
+   "pack": "1200g",
+   "date": "2026-12-11",
+   "price": 387.0,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Whiskas",
+   "product": "Adult Tuna",
+   "pack": "3000g",
+   "date": "2026-12-11",
+   "price": 974.4,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  },
+  {
+   "competitor": "Royal Canin",
+   "product": "Maxi Adult",
+   "pack": "10x140g",
+   "date": "2026-12-11",
+   "price": 1368.5,
+   "previous": null,
+   "change_pct": null,
+   "promo": "Netmeds listing"
+  }
+ ],
+ "items": [
+  {
+   "title": "Heritage Foods invests Rs 75 crore in paneer plant; total capacity rises to 34 MT per day",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNVHNscnNXeHhXcjlxTWxjbUloVzd0UDRxUllUUTdhVTBqaE9hSjVHVWtBdE1XbDlBU3RMdDk0VjM0bWVHZjFjdms4WWQtREw2Q3ZNTkNuZmtnTDhVWVdOU0Z5MENPSmN2eWhPYVJDMFNCSVJkWGFvazYyck9rWWV5VURwQnllMTZtUmJHbkNhQk94M3NlOE1UYzBtV1c4TXgyNDFNYl9sdGhacm9RT0kwT3RCOG9JS3J1U1lGTmhzQUxYN1B3TDVzWnU2ZnVYY0FNZ082M2htbEV2RndxMHg3dXVWM21ockM5MGZGc1dYRjBQQmY4aVdCMTdrWXRnYTQ4Qmg2dnhSSEppU2JDRE1xRWxDWVpObWFyQ0hvT1BiRVdpQThGRjlj0gGsAkFVX3lxTE1NWkoyU1Y4dVVYQXpCbl8yZFJtZ3V2TlNsQjhEOFBIREhsWGJ5Z1FNOEFBTl83d21mam1sa2JETWZjUnJEUVJYb3FUckwwOHcyX3Q1QUItWm5kZ3NmTGJCdlZGX2RTTlE0bFBxMkxYb0NPVzQzcGo2cWY5WDJtdTJCb010NFBsdk1CSDlnOG5JWHZiQVNMaVl3TWJha3RmMzc5d2pqSy1mOTZ4UHpSZ19SQTYyNXhVbFRnTDZlNWNPZ2FkaG5INFhQdzMzNWJMOUpGamFMTUtRdXQ0QkE5eV9tR3phR0YyTGpUaEYyV1RnbTFkYU82ZzhmV1RQUDBvZFZ6a1ItVENKbTVfODYtTk9MZG41UjNuQmJkMktJMmJTQ1F1bXpiWFJMZ191eg?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-11T09:31:03+00:00",
+   "tags": [
+    "expansion",
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Ujala Cygnus Acquires Crest Galaxy Cancer Institute in Moradabad",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdFRsaVluVnFVX0dUb0hocGkyOFVzaUdYaWgzbm84UWdHX2l1NmpCMDRaZ0U2VGs2d2VNbnFPS0t1TUxtZDJZcHVUcFEwT1JWR2FEeVR2cmpxMzV4MlZiaG15WHNseEotUlNEWFp3T1VHc3Mxb2JpQXJ0YzQtdXNIY25jb1dxX3UydFhqdkx6TFMycHNmLTJEWTJfQWVDQWM?oc=5",
+   "source": "Digital Health News",
+   "date": "2026-12-11T09:09:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Monarch Graphics sees pet care packaging as a niche but growing segment",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BRl9SVXF4RU1PaS14andNbHZ6MW9lOWNEemdPT28xbHNQNUpJREQ4aFM4Q1drSzBOUWN1cTdWRzdqZUdoamY4eVFQRUFSX3dyVUVmUVM3VE1xY0tPWXBRVDd0QUZMakE3Y0ZKYTgydGhHdVZEZUc0?oc=5",
+   "source": "Packaging South Asia",
+   "date": "2026-12-11T06:40:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "PepsiCo backs front-of-pack nutrition labels, seeks science-based Indian framework",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPOS1scm1DTkhVVFh1QnVMRVZ3UnVvclBRU1dWWGpiNjlDeloyMlR4Z201UGNEem5MUWdkYkJDbkc3QkN1Z1dzYnJCS05rUHFFTXJUUGVQcEpkMXEzb0Q2SDRvaURUbG9Tb3Y4S3JKTHhKVU5LWk93NGNTVlBIWnZqdFJKVGVQbzJTX0Q2by1tY2tHc0JKSlF5UkhaNVd5b3ZiTDRCQ2xjR0pRSUF1cUwtUGROWTBPT0xBQ0pXeWNzbUJ6Z0JRZnhTWmZnSEVhSFptQmU0WkNpLWl4VUhYeTBKR01TVGN2cW5jTVIxSmhNbHp6Y0tQc1ZydmtvaU9vV0dKT2dkUjNQelNZVzVYVmdnajVKWjRwaUdHZm9Ockhn0gGjAkFVX3lxTFBualVQOU5rT0dzTnNDTUpWUFdGT0JtN3ZvLWdtU2wyQ1dzbDdRZTliTjFtdFBSZmJtQ01hT0Q0a1NkUGItdlRVcEcxWEJlVVpudkEzZEluS3pET3BrVGxhZUl3ejJNNmhNUWVxYXpmNVd1SVpWb1k4OU9xSUJ6YllMZmNBdURhcHdsaE5sOVhjb3BrcGZwZUdSblJvaUY3NDY1S0U0eGNjVzlPajRZTkV4MzhEVnd3YWFTUHg2NnA1TEE5eklLeFdyZ0NYU3NPRXBhamhoWlJxdS0xVE15alZhd1pXWmFMSEczckFpeXJtbnhGOGVwbXcyMHdhMmJ1Ty1JQWMyQWFUbEpIT1lmck15Nk1hWDh3R20zcmZMMzZQN2FvVQ?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-11T05:47:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "10 Loss-Making Indian Brands Winning Strong Investor Conviction",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmEwVXRmcWxLLS1XOTQtYjVBNDdYN1VLVlBxOUY1bmFFM2N5OGp3SHhmZjlJc3FGMkhvTkhYOVFCcnF3bF9adWVKWTFrY3dPb0NPQzZQQks2RHVpVjJqREEzUkFsZGdYdnZnbUt6bUJtLTdaZktFRDUzRnd0LUkzRjJzam42U015QzlVMXl1QVhBS3NJbElnVg?oc=5",
+   "source": "India Retailing",
+   "date": "2026-12-11T04:44:07+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "World Avocado Organisation partners with Sanjeev Kapoor to launch recipe book for Indian kitchens",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjRSMXNvdWEwUVpRbG1mUTRwNE00X1RmM1BmZmhMTjhUaXhuM2dHbVROVUtfN1A0SlYxd2JPT2h5eFNSNWJmNmFRM25wV0FKUm1zMGZUb2hkenpyNDZ0aFlJdHN5am5aaHMzTUh2Q2IzZDRQQTRPNmFaR0tENW5yT0dleUxlZw?oc=5",
+   "source": "MediaBrief",
+   "date": "2026-12-11T04:25:21+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "With the collars comes curiosity: Learning is the new pet parenting",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGJBbkM2SExXLXJNQTFHcFA3UGhrZFhDd1lJeVNtUy1SS09nOXUzNk00S0dBS0oydGk1VkxGa1RSNlVjMjRDVmE0clFRYmVTUUJNTW1hbXZpazUybENwVHZrQS05TndKWGNQWHAyczNHZjdpZXJ4N2pHQm9qSWRzTDVmNnNvWFQ2OXVGVVV1eVRqc244V2NUN0lfUU1NVEZGYUFGZWJqT29oWFhCTXFPMDFaWTJPX00?oc=5",
+   "source": "afaqs!",
+   "date": "2026-12-10T23:20:37+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Global pet treats market forecast: $57.51B by 2031",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUUpubGpGblJWeklFdHJnbU14SkFfcGYwT0ZaMThscVNCel9ieC1xQkp1TnB2QTMtcWxJV3BhVHFXQkMxOUtESk1wLU9raVoxUFA0YkoyWnZ0VUZMUFpsd2RzSlZaYWxMdmhreWgzTWt1bjUxVlNpX0EzWDlScFNVZTlTUlJiNFRMbk5oU1FFRmhDR0lONDBVQVh4c0pldGJIRERzTFh0aTNPMktBcTUzeGpkZUd4T3lYTjJsYlhocUI2VGJQdUtQVXFOd3BkeUNR?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-10T18:51:13+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Top 5 Dog Food Brands Trusted By Indian Pet Parents",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY3dMbnduVndTQlNpMm9aNW1DVWVFREJXM0RKMEwtZTdkMmJoOEJZak9IaTZJWnBWLVlqcHc0TTBRb3hmcXotNUs4eG1GdTczWFBVai10RDFkSjl4MFByd2RtY0Q3WG5LcEh0Nmo2bDhwYzRfUnVJbl9DYU85eEhETU9Zc0ZEMmxuc0ZfcktHbEZ4Z0NNWjFFLWN3T05raTJkbWFBSVJCT3QwV2dkWk1NeWdPUnBWWWxNd3R5M1pLa1M?oc=5",
+   "source": "Indian Retailer",
+   "date": "2026-12-10T18:21:45+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars, Danone Launch New Program to Reduce Emissions from U.S. Dairy Supply Chain",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0IxV0FJRTZRX0d6QUp1dlh4VzV6OVZVR2U2eFZGUHlIUlhVSkFtS3ItdmktMlB6YklHeTFGSDdRQWlVcjFpRlF6SUN4VEw5OVRQbjJoRS1SSEp3TjdkUk5GOUFHbmt2RG8xNndoU0x3SXY5ODNKazlmNVlTMmk1Q25OR1dOejdtUHZEVnk3cWZJVmZVY3FfX3hURlVrTXBabUVhbW9nTQ?oc=5",
+   "source": "ESG Today",
+   "date": "2026-12-10T17:32:24+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Veterinary Bills May Rise in 2027: 4 Pet Insurance Stocks to Watch",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYTZvV1htY3NkdnJTZmxfc1l3WkpRN3dYZ25TZ2c1YW56TDBUYmo2dTNsZDhma09Ldk54S3R5bDdvUk41SVhYeThMX3dwV0t5YVNabE5LUFp3bEFjZ1FkNHhNNGJjQktORmRUTFVjQlg3LUwwRTZvY2VUWkFMV25WWUF2dF81WEtJNVJKQ0Uxbml0bTBQd2c?oc=5",
+   "source": "Nasdaq",
+   "date": "2026-12-10T16:05:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "16 pet companies fund 50,000 pounds of plastic recovery",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM0NyVVhuWEJfeG15TlFuVGVHM2UyVU1OcUtqWnZfNm9qQ0dRLW1OSV9XUmRuaXVOSmtoUVJ1bENoYWc2TFR1SWNVRFpfTXJOa21UTmxvdFVlS1NvWUtXTUpDSFpCUmhQWG1YNmp5YUVYYk1OVE1nem1yOUdJOUVfdXhkd3JMSV8tb3lNclNGRlpYVU1zdGRZZHZ4VTdmYUxqeDdKLTVySm5rcU5Fc2ltU1NKS0lidHN5Wk9ubG5VSjRBYmQzNUF6MVlMaw?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-10T16:01:39+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet Retail Stocks Split Wall Street: Why Chewy Soared While Petco Plunged",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlAxd3YzTjZvSldkTE1HNGRHdWV2SEdVcjBVX1k4Q1dhSnlYNUlyOVRzVTFEb2VkNzR2OGpkYmhuNWh0QXNnbThTZl9YRmh5SVBOT1FwU1A2OVYzWXplUXFnc3hFcW5nZnpUTHNYdUtXXzFWLWc5NUxNUkxhU1FYWFpaS1Y2clM0aVlLYVFtS3lhTkM3dXFFX1JyNk9Yd0NsU2QzemZqWHpZTE85cWZv?oc=5",
+   "source": "kalkine.com",
+   "date": "2026-12-10T14:38:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Madras High Court warns FSSAI chief over microplastic labelling delay",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjhCQUVwcm5NRlg5YzNRd3dmTEowZHBqOHNZN0lBWXFQMUZENXhGcVhWX0MyczA0LW4zN1ctN043Tmg5VlJLS3ZtOU5vMkEyYnJ6MXdfNEFYR2J4NGtIMFpxZ3pkMEFubzROUW03cVlrd1pwQjJMcXBjaDFxV3J0TFFxNkdhZUdVZ1ZJZUFCekQzYm1CRmpYdEx5bzc4MHdGYUY4OHZn?oc=5",
+   "source": "Indian Television Dot Com",
+   "date": "2026-12-10T12:27:48+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Wissend Internet Brands Partners with Canine Crown for Exclusive Online Distribution Across India",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLXVUODcwYjdOazJySjZPLTV2U01JR3U1blJKVUJacnM3bE9IT2lqZFhEMlRGcEJBNkx3UnZvR1ZUZEJ1STE1cmVCdXJSdUpmNkpncjRZT2wxU0NGMENXLW9pV0U4a3ByM05Pc0gyLU1LeXBSUkE3ME50ZW9CVVdXbFJXU3Y5SThNb2NValNQM1l3NEZmVFlGbmlfSV9nR2MxUXpDUmZaN0V1YTdhNURQYmFkQUlmRzBVS21qVFF4WXBlYmgxNGI0ay00V1JTTHJIbVR4M0ZxR2I4ZWc?oc=5",
+   "source": "Big News Network.com",
+   "date": "2026-12-10T12:16:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "From software engineer to pet-care entrepreneur: How Osho Chawla turned his cat-sitting struggle into...",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOXY0NkVPVzlLSVBwUjJaby1rYjgteVQ1SHUzTjFLcVJqMmRxYlNOaFFfR0IxUlN5cFFtTlJxb21WU0hzV2hjNjdqckQyaUlHdFpkUVEwVGY4MV9IQ0hkd0dfa05OcERDRllDWE9jUUN3eV9qRFpCMjJXMnEzemV3YjE3TWhDODMtR1JHRjZNVXFWUjFzUU1TR1MwcWRZVXRsY2pBZzlFaW0ySTNVRmx3M2JZcjRfUVNpUmJIR1hDR1hWQjNNdFQ3Q05BeDQ0cGZ4WnMway1sVENXQXJWS0VWOHdLTkh0VEFDLXhaXzBEQ1EwWDlTVWFJR1JINHNtWm1MUzA0bGVoaTU3d1p2YmhwMVhNU3I4WFXSAZcCQVVfeXFMTjl2NDZFT1c5S0lQcFIyWm8ta2I4LXlUNUh1M04xS3FSajJkcWJTTmhRX0dCMVJTeXBRbU5ScW9tVlNIc1doYzY3anJEMmlJR3RaZFFRMFRmODFfSENIZHdHX2tOTnBEQ0ZZQ1hPY1FDd3lfakRaQjIyVzJxM3pld2IxN01oQzgzLUdSR0Y2TVVxVlIxc1FNU0dTMHFkWVV0bGNqQWc5RWltMkkzVUZsdzNiWXI0X1FTaVJiSEdYQ0dYVkIzTXRUN0NOQXg0NHBmeFpzMGstbFRDV0FyVktFVjh3S05IdFRBQy14Wl8wRENRMFg5U1VhSUdSSDRzbVptTFMwNGxlaGk1N3dadmJocDFYTVNyOFhV?oc=5",
+   "source": "Moneycontrol.com",
+   "date": "2026-12-10T11:28:50+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Finding investment opportunities, not funding, is the next challenge for India Inc: S&P Global Ratings",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0FERm9uRUxyWE9ibWpJa1oxV3hSdEUtakRaNllueDZ5cnNCa1hFbUU1UTJFYXVVbVZJYTJ0eEhvT3d0aGlzbng2RE9oT0M1N1k1TEx0RUR5X094Z29hbFV3amVPVEx4cWpkSk04RDdSWlEybmotWlpibmpQNTlvX2IxNkJNUQ?oc=5",
+   "source": "MediaBrief",
+   "date": "2026-12-10T10:35:51+00:00",
+   "tags": [
+    "expansion",
+    "funding"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "French choosing prosecco over champagne in tough economy, Carrefour says",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQRDF2M3ZWdldDS21aUVJOdWlXZUNPZVpXaDRpb1NYTC14ODJEaHRSTE9xOF9DVm5FWDM1eFJYOG9uUHVxQU41ckVQXzlrV2ZvMUJzVFVlU2t5V2h4bkVQZ0FnSGpmUHNxOUl1dU1XZGJHd0dyQ000Q2RNbjMzdGkya0UzRUpqVW1BQWJxRDFqTmJTX3F2NjhyQzF5bVkybWg0NWJ2LUdpd0NPR21vOWZqT2d4SzVHX2Y0TTlMamwyUEl1LWhPY080YTJPWDFpR0x6aHJSVUxzYVdMRUZXMVdrYzJodGoxYTk0bkpGeTl0MzQwbzA4bXYzd0psb19SRU1fVGtZMlVhTTVoU0RVTUlTbdIBlgJBVV95cUxNVXA5WGx1dUo1NWdsanZzNTBQV3BROV9fSU85RWtrZTNJZEFxQm5oUk12MVRIaXJsaW1VMGp0clpaT05CbGViU2d1ZXd5OWMyRW1mak9Dai1YUU5ZZDM1UnYwV0gyTE56WndtcUNUdlBvODY5UXB6LU5wSTlXeXBPekI2UWhpRnk3bFpCUHlXbkYxRERPa015Zm5wb3ZZUVplcVgtaW4zeWtLREpnaGFmVW5OTFd5V1NnLXkxa2lzeGZXZGswQjMtLXVJeWx6UHdHTHFNY0t2bEZKOGhjbGFfQkdIZkc5WDZlUU1rMnJrZHgwNTFGdm5hMUNJNW5GalFOQWdiek8xSGtmODlHMlJfSjRVRHlnZw?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-10T10:11:55+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "FSSAI faces contempt warning from Madras High Court over microplastic warning labels on PET bottles",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZFQyekZmN3RveW92UXNHWHI1MDV1Z3RYZnA5UFhsUmlNV3JQTmhkWjNjLVpvRm45aW1jOWFINmtWUVdlMEhTWjkwYzRGVzBYUC1aSV9PYmF5c2VhVXZTZW9RTEJpYjhIWTBHZkRDTkxqZkVlaF85UzVZeXFyN1RMYnpmLXYxUUxqSFNySVBueDk1cjNRNFpOMWwycnhVT0J3N2JSZ2ZYWDNvdjdIQi1sdG9CRFRSWVJvZUhzYldEbklqQ0l6WGVjYUVzMF9ucmZwMHhZMElKTUJjRkZ6TXlFVkU2ZkJnUXAyTU5xY1QxQ2VhZ9IB9wFBVV95cUxOSkhraUlRd05wTk56VmJKdnU1OXZRcGQxYXZqdnZOTk8xX0JHeV9Wb1BzNW4zMFNrWFF2S2JGQ2pWanBQY29Cdm52UHBfNlpsX0h2em9YZGd0Q3cyVWZMQlpZVUVUeWhpNlBqWEhkbGlMTWNvRWRMNTJNZEFQZUdCZ0piVWtoMkxaTVBnZGJPd002elI0UUJvT0dmQUNQdmhYczYxOFBBR08teU92cGNTZ0RuaHA1Zkk1S0k1LUlxWWhxR05ZQlBIVXFETUZfTzhoYWhKYmVCbEg0ZVBLS0Izb0k2cUR4NVEzTDZkdHNOdzFsQ0hVODZB?oc=5",
+   "source": "Storyboard18",
+   "date": "2026-12-10T10:01:02+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars Launches WHISKAS® Creamy Treats in Partnership with 7-Eleven Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdG01UExwODd4VkRmcFA3TEJRbldESDZmemFEb205RHFKSExwZDFVZDJNd3NwYkRUNUFHOTFkQkFtUjlLY0ZyVWROOW9KUWM2WG9hQWhTc2tKQ2t1OWtJWm1Ea1FUcTRUMWFiM2R1X1hLTENxV1B6bUNXaGNrMHVzVGtUQVRHdm5lUXBYUnUtOTA1RmVHTTUtdXlsVUFKYzJXUGtEREtnbHJkLXpkbFUzQUw5bXMtbDg?oc=5",
+   "source": "Mini Me Insights",
+   "date": "2026-12-10T09:40:32+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Whiskas"
+   ]
+  },
+  {
+   "title": "Karma Foundation Launches ‘A Right Is Not a Reward’ Campaign on International Animal Rights Day",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbklXV0JmaXNvdWJOQl9FNjZINXB3VWhsOFI3TGE1LUxwUjQ3TnAyRzNqdVdqREpKanlYVkU4Yk5EcFUxMFN0bDJzZnBFOHl5aUJ3dl9LYVpRWmRKakVoNDRRMGNYQ2hIaXNfRXNwQmFrbGItM0UtbC1xajdsRU5wVndUa3p2ZkUyX0tlZDdIcVItRkltZmhobkc5RzdUb3ZaUTloR3hVWTRPb0FodTg0QXZLdVIzRGlFN1N3c1BoLU5sMjlLTnFmVWhsWS0?oc=5",
+   "source": "Passionate In Marketing",
+   "date": "2026-12-10T08:18:09+00:00",
+   "tags": [
+    "launch",
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet food industry rises to help people, pets",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQby1wNzJ2YTlSUDBsRWxZcGdBWEdiYzd0Qkc4NC1vam9wWnFJb3dFd3U1OEhBYkNaOV94NjBuWkh4OExHbmNPZk9SajczclQtMzNWazVzei1qX2NkbXJlQ3k5ZlR5NU1IcWJfZWlBWmZfY2Q1ZmdnT1JNc0d0UDVyYjVnREtBWHJHaElsc3JpU0hSVEVGME4xS00xdVFkQThfR3dmQnFLLVh0eWxZ?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-10T07:45:14+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Madras HC warns FSSAI chief of contempt over microplastics warning labels",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRDhsdWhSRU1nZlFaVThad1paVU1KLWNnUmpZYUdOYkNzQThEVlM2NmZtWlRSLUl3NHgxNEc2SkNncGpxdDVoUzV6Z2pBWXZzQVhESlppZDJCeEVHUVBTUzVkM1lMRVRsOHRkNDFvMHBWWm5JUkFuRUVQUVR0TXp3OENJWGwwbTlPbVBZWnB4eklaTXJrX0p0UHQzS211STc0SUVsQkhQZDBZb1JwMGE40gG8AUFVX3lxTE5qemJJZ2lWR3FxUkdaaGk2cjlOZF9yY0liZmVKWEtOYXR5SE1zcHpTTVd4VERjNlcxQWhHZGx6WFJCeDU1LTRJUHlxdGJjZEl3STdWS1hPSkc5UC0yVVBiYWFVWlNrRktIMVdxQ1MzYTJIZFBxdm1qcGpDT1Nnd2pFZzRVc2pUbFdRbW5hTVQzaFJMWTJXWUh2ZWVSQ2VxMzAyWVJUNkFzd3lpN2FlYXNBYUdaTkpSWVltSnNm?oc=5",
+   "source": "DT Next",
+   "date": "2026-12-10T04:39:24+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Enforce order in 10 days or face action, Madras HC tells FSSAI",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdVlSS3h0NldlY3BGbUxqNGQxdXFXY3pZZGhjd0h6cXRLeWRhMFNQd2thRmlKZ09JVGY3cXhPTVhZT1p6bDJ2cHNFRndPcVJGQ1JPYVB6VnozRWVya1c5N2czcmM5b0g3R2JBTXlYN2IzMS01VUhnTlJfdGpaazFnWThrRU4zOWpoU2FZeEEyYTRlWER0S25ySXlvaFhTRHA3ZC1WYWNVSkVvc3RCcmQtMzVTVmJfZl9jR09sWVpzdGRYZ9IBzwFBVV95cUxQWG10YlZ4dl9FZjRPVWlWMHRKbXlZakdpZ3l6QklsMWxBWjF4aFVqQUNkUlBVam5iRkFTam5qdEhXTVdQdnY5aVpyTVk2OGlzUll1UkN3TWVib09CcnR4cF9aRXRTelkxSk5rMzJjOU0wNkRadmF1MmR2SlAxQlVoTmVEY0Q0T2lXUl9XY3V5ekVTQ0ZXZ3NNX1FCWDRoWlJhMVRwWjRYTzJ5Q2g5b0pYMFNjSHhrdXZvTWNtbnJCRVZ3NGZvd25VMlJIMGhObnM?oc=5",
+   "source": "The New Indian Express",
+   "date": "2026-12-10T03:19:41+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Cat Exercise Wheel Market Size, Share & Growth Report [2034]",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pOHRZUFlkSmFLbXVJb2hGTGVjZ0k4OW1yU3A5VEFMQzJwZjVyNDNsVUNqY3JiSFFtNXBKU0FNVmZxaE1NYW5xbEg0SUpwX2sycGgxSUZOVVM0TVNncVJDbkVVR1BxOV9fcGJPMXFmQWtqQkl3aDNadjFVN3g?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-12-09T22:51:34+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina Pro Plan tennis campaign earns Effie bronze",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOUhzMUhiOGdTZUpqYkRsT29sMEF4cVNmNDBpeERLTFBMeVZZWTd1XzBPTFMwdWVQc3F5TW9nb2hnd19CQU5sSTRZSnMxT19SOEh5YUhsdG5TNXhodjhZY01Bd1MtUGZJUllGRXc2SC1TSW15NkE3Z3pvMy1JN1NGSGI3Uk41eGctaS1GWlJiRG5wOHFtUlNRcE5uc2oycUctTHdSMWYwQVBHcW1GcWRKNnBvVkRZSTFZbDNValVsdE1sUVdqRE5J?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-09T22:04:35+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "To Combat Animal Abandonment, ANONIMA.ag and Not Brand Launch a Campaign for the Move Institute. Christmas Campaign to Discourage Those Thinking About Getting a Pet",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOb3doc0h1NHJCMDhob1piUmUwWHliQjkzSTYxaFdkSkJ4N2VDQ0wzMmpSc2FFWkVxd1RQZDlocU92ZzV5R3RqMVdTTFNMNGw3ck5JMm1jZVhuWm5JZGtCV0dBNWFYYklkd3VzdGZST3QxelBaYmxqajlwMGdnVmtROHFBcnJtdVM1Tm45T2RQOVRSdGlQRkZwdnpTdGo1R2x1YkRKbGZ3ZFlibWREdEVmVjVKYTF5TnNEUVIyUlBlalh2R2FNb2Zvb0gxcXc1WDlvRHJyMXNTa3pJYjY0QWNBY1BxT0lLLW5oRk0tUk45TWdaSnhYY24zZWl4azZSOXloMURibWE5c1VqQ0g5NjVQOEFmcw?oc=5",
+   "source": "Roastbrief US",
+   "date": "2026-12-09T21:35:34+00:00",
+   "tags": [
+    "launch",
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "From Streets to Snuggles in 7 Steps: The Hidden Work That Helps Shelter Pets Find a Home",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMGhDbURaR05FaE14cmgtVlVQS1h6aTBrX21FTjlHZmpTSWNZLTYtbEdKWS1jQ1dQVExTa2hJU28zZmpJZGdQRWRsMzJoTTNSN2VpakR1ZTZGeVlONzZrVGlsYUw4Z2xDdjZBLW9ycUpRSnNsRU9iSXhTX3k0Ri1GR1NqOVR4ZWVYNzZHZkc0OG9aTHV2NVN1cU1xNFZuU1FzY3JwdkpTclF4a0FmbUZtMGM4a0FSc3oyczE3NTBFM0k2Mk90V3BvbWVLNDNLbWkxaHfSAdoBQVVfeXFMTWo5WWwxRWt5aGoxXzRmZTBfaGlzcVZyYTMtWjJMZ1RHTUxWUnhNRlVpRkdyVmtjdHJtdEZZUUJ3N25oNU5DdEh0aUw3aHhpTjduU2pWX0F2VDViMzRHaElzTEdybTNrNExvWDJNV3dlT1NycHBMdDU5ZVhUNEVxTXRNd0tLRVFfaUZoRGdYaEMwSlZ1UFJFb2s5ejRsbHFJMno0c1dIandCZ2Zlam1DMElLRGVVWWE3VWFuQnJLVDVrOFd6NjNWbW1CblJLOFEzU0lnNzVGNG1IOFE?oc=5",
+   "source": "NBC New York",
+   "date": "2026-12-09T21:34:23+00:00",
+   "tags": [],
+   "brands": [
+    "Snuggles"
+   ]
+  },
+  {
+   "title": "Thailand sees growth in health, pet care sectors",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVGFkajNqaW5rUTBQMmV0aS1Ba0c0Ynh0SXVWeHZPcGRUTGhST0N2b2FUR0d4Z2ZNajFOaG8tU0M3Tk45dWNhRkg3cGI3aXMwaUtadFZyYnExTWRZWENrcHctOUdfbGFkNlZhUjk4aEJXYWF4RXJzWTYtM0Y5U2hvb3d3VmQ?oc=5",
+   "source": "Borneo Bulletin",
+   "date": "2026-12-09T21:07:44+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Jollyes Partners With Just Eat to Offer 5,000 Pet Products for On-Demand Delivery",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVhsNUlyV3BNM05XcUpoNGhyeUNqdzJlWTItTjlCRk5kc1ZvZktXZkQ4RE5lVEJ5akd1TTRLcFJGc2tSYnV5bS11aC1oTXhybnhTc3AxdzhxM1RyZFlSdUQxMWRTeE40X3JCUEpnQTM5YjlfV3hDRW5qTE5EM01qNUZkcGNDdw?oc=5",
+   "source": "Wisevoter",
+   "date": "2026-12-09T18:38:00+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "10 Pet Companies to Know",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DLVFiQmZ6cjRONUlyQVpoSm5vMkpBTEJXeHNyVTc2T2RCRTVrZXVyNFE2MGxoU1k4VUJFd2V4WHhxbGRxMDJGQ0RISGNDbEV5OUhnRXdrTjhrdw?oc=5",
+   "source": "Built In",
+   "date": "2026-12-09T17:43:18+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars Petcare rolls out holiday Greenies, Temptations products",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVWxtM1UySXRBdGtRcllOVUY2b3dEb2dNdWY2S3BRV3RZaU11TzdLVE1GNTNBQUloSnNreUpDRW96YkE3cHNaRUVJN3BtSjNrbzhEYktkSEhkdjBEdWVnSXU3SDF2RlRVNEpCSXh5RVBYRWYweDVVS1FjQzNEb2FxWHhNTmFYZ0xpTmhtTjZHN1RWVlRZc2hwQWktVXFxaEVQdDdGdWthUUpydjVINnB5UFhMclJhbm1TelJVM0FUWUExbFZ5eFFNLUpnNHRmX0xNT2FpVA?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-09T17:39:05+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Zoomark's PetBridge pet industry show debuts in India",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdV91MVN2Q09wNVFqTzRXa0ZHYXBOczBlekhrd0x2NVkyQmFUdHMwdFpfem5NUjNJVldGSnpSYndpeERaUU9UakNUYTBUZDEyWk40SE1LVVd6MnZGN0Q3ZU9zWjBQWmxnZjBZVWstRVREdGRUM1ZnSThUVkRfZ2FKWEJ1bEh1N0JtVlJ4T01fUVdPZVB6RndfT1NGdjJzcHFzMUN1Y3Jad05reE91OGtoalo5M2p4QUhNN01USW9pLU9iNmpFTHRYWg?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-09T17:39:05+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Allergy Testing Antigen Kit Market To 2035: Demand Rises with PET Dermatology Caseloads - News and Statistics",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUFBUFpndHpDYUhLRWVJSE5TUHRsMWRXTFpFTzJNMFZ6YkNScHJiVU1XZTBMY3JjTkdZM0tfV3dtX29XdmczU1JlcmoyUnpaZzA4cDZmMjZvbnAzY1RqaTg2WG51RERITi1WaDVlZGQ2bHFkTllFbGc3cVRHdGVuWUg4RTlma2hDUFYyS1FlT3UwSjVQVXRxMGxaMVB2ZEVDckJrSEN0aURSQ0Y5X0ZmU1NSX05lQzJXaERzN0pfc2RUbmZXYm1IckI0QkZaTTkzeEE?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-09T17:16:11+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Zoomark’s International Vision Takes Shape in India with First Edition of PetBridge",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWjlfQXRyY2dkTlhOTE9yUkZucHpZeFE5YUl6Z2NNZm5hdDY1ckQ3eURMOGNSeVYyRnllbV9Fckt5WC1IcTNfX2daeTNpSV90SEVPVU9wNzhxdlk5cVdVcmNsYktfcU9GUXlocFJWSkl3TXR4TXh3U0U4S0hxb0lXU2VxTjU1RWppbmNrclhMaG1iUkNreDdRU2hPTzhqRnFtNFhxV25rbHA3dw?oc=5",
+   "source": "Pet Age",
+   "date": "2026-12-09T16:55:28+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Royal Canin Champions Strategic Roadmap for India's Pet Care Ecosystem at PetBridge Industry Forum",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUGVYekpoTk9SeUE2RTFsc3hHV1J2SlhEdVhxWC1zcFVHb3VXMUtGSkZ4NTliNElWVG1EXzZqR19LNDNmTl9kRkhRQTZrNFFtTGw5YWNLWHRzZEJjckhWNHh2aENYdUQtREN3S2ZCOV9OM2JXaHc5dU5PQ2lKZk8wVlVHUWpGcnhDRVJSZWx4OFJLYnNONkdYRDY0Qm1KVzZTdU84eDBmaDRKRzlEZXdDRFdkNjRqWDkzTXVPcTFzcUpkWkpHV1dBTmFQY1RPSjloY29zU3Rad3kzbFFXelYxUlZyMnEzSXUxdmtwdlcwZkxndWJ2R2FhZHZJS0FRR1M1djRUMGF5Q3RBazhzRHlzadIBkAJBVV95cUxPUGVYekpoTk9SeUE2RTFsc3hHV1J2SlhEdVhxWC1zcFVHb3VXMUtGSkZ4NTliNElWVG1EXzZqR19LNDNmTl9kRkhRQTZrNFFtTGw5YWNLWHRzZEJjckhWNHh2aENYdUQtREN3S2ZCOV9OM2JXaHc5dU5PQ2lKZk8wVlVHUWpGcnhDRVJSZWx4OFJLYnNONkdYRDY0Qm1KVzZTdU84eDBmaDRKRzlEZXdDRFdkNjRqWDkzTXVPcTFzcUpkWkpHV1dBTmFQY1RPSjloY29zU3Rad3kzbFFXelYxUlZyMnEzSXUxdmtwdlcwZkxndWJ2R2FhZHZJS0FRR1M1djRUMGF5Q3RBazhzRHlzaQ?oc=5",
+   "source": "Business Standard",
+   "date": "2026-12-09T16:40:19+00:00",
+   "tags": [],
+   "brands": [
+    "Royal Canin"
+   ]
+  },
+  {
+   "title": "Micro plastic warning label: Madras high court warns of contempt action against FSSAI",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMGtKMVlNRE91eG52Q3pwbUhLOThhMThrVTVRLU5fX2xxdUlERDZZOU5rUnIzblhwMFJwNFpNdUtTd09BLW00Z1R5dndOcmhoOHBmQ1BSN0JHOXJHU3BsWUd3akc1MlJ5ZWpoNHRZNnR2Tnh3d0p0aHg1dHJud2oxSmQ0dXg2Z2FZRnUtYUhrSGxwVW1WbWdiVEZjX3N4R1YtTUR0OHZLbUQ0MkR2a25DQ3BsUWU1U2docnNjZS1ZcVVRd1FqVGo1dng1RjU2aGt0bGVUS1ZpRkNWM2tkNzVyWDloZEhvalhsbTRGMVJQdVDSAfYBQVVfeXFMTk9sY2JsTFVFRm80TUVLaDZ5WTF3M0tHSC1zZUNiSUVZdkR3N09jU2VwNVZuVTdLOTBPd21CUGJYM2g5SkkzckhsVnJYWTFhT1dRdzJHZmhSanJ6Vy1nWU9SaWVXTV9XSUd1ZHhlTFZwam1XUFppYktEZzdvc1JkaHQ3ZGRxOEF3cnpIS1haTjhXMHQ4U29BYmR1SG14bXhHUy1UTjZzeFpzS2dWRjdHLVFZMEpkRzA1dHI3QzZ2TU5XWk5pT0VNOFdZWVFPaWxtQTMzTmVETk1RUy1KcVdtazNpTUpVT0VwUTdmQnBQaUg1bkNGM0hB?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-09T16:24:00+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Soach Thought Inspired Advances Multi-Sector Innovation Across Capital Markets, Agri-Tech, and E-Governance",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTmZ1YnBuYkdoWFhFa094OXFwWXBFaXpGMlhTbTJ6Ty1Oa004amdQWWI3TWpaLTdiYXRHZS1qbHlIQVJTWTBOd214ZVJWLVNWRGJvRzdfb1RVWGk4UlBndmpvZHlLbW82Zm9vaEo3SlNzNk9LdzZ2TnFkZ0FxcE9NRFZzME5kZGs4THFYV2NVWGpwMFNtSTRtYjU1bXRtcVlTa2xtamZRQ01kR2VLNmpPdGNXLXA2SEVKN3RJYWtXR1ltZW1Scjd4YzRwNllRaTctSXo2bFE2SjNETUJETk54Mkh5czUyWWfSAecBQVVfeXFMTk5mdWJwbmJHaFhYRWtPeDlxcFlwRWl6RjJYU20yek8tTmtNOGpnUFliN01qWi03YmF0R2Utamx5SEFSU1kwTndteGVSVi1TVkRib0c3X29UVVhpOFJQZ3Zqb2R5S21vNmZvb2hKN0pTczZPS3c2dk5xZGdBcXBPTURWczBOZGRrOExxWFdjVVhqcDBTbUk0bWI1NW10bXFZU2tsbWpmUUNNZEdlSzZqT3RjVy1wNkhFSjd0SWFrV0dZbWVtUnI3eGM0cDZZUWk3LUl6NmxRNkozRE1CRE5OeDJIeXM1Mlln?oc=5",
+   "source": "The Tribune",
+   "date": "2026-12-09T14:07:42+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars Reaffirms Long-Term Commitment to the state at Invest Telangana Global Summit 2026",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ1hvV0NYRnJrWXpTb1daX0pySXFma2tORUZ0MUg5QVFmREJRUE9OdzM4MEFxRkY1bFhiVm9KcTJ2ZGJuZE5RaUp3U3FRcjlxMHR6dFJQSHdhaVVqNFg2STIybnpXd1dJaFliVFBpUk1wbUQydV9weXVmQ19xNnBiQWNzMld4a2dPbmZfTmhyOXVDU2dXdEhDbzlLRnJEU0lRUXAxY3M0cWk1TFNaSVl6aS0yUGM4UmdMdmxNdnF5VE9fQWx3YmJQOElB0gHKAUFVX3lxTE5nWG9XQ1hGcmtZelNvV1pfSnJJcWZra05FRnQxSDlBUWZEQlFQT053MzgwQXFGRjVsWGJWb0pxMnZkYm5kTlFpSndTcVFyOXEwdHp0UlBId2FpVWo0WDZJMjJueld3V0loWWJUUGlSTXBtRDJ1X3B5dWZDX3E2cGJBY3MyV3hrZ09uZl9OaHI5dUNTZ1d0SENvOUtGckRTSVFRcDFjczRxaTVMU1pJWXppLTJQYzhSZ0x2bE12cXlUT19BbHdiYlA4SUE?oc=5",
+   "source": "TheWire.in",
+   "date": "2026-12-09T12:14:30+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Petco: Pet retail and service economics",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg0Q0Y5Wlc0UGs3M3BVbUY1Q3ZJVGFkVHdKRndaRTRlaEh0eDZKb0Y4Sk1Oc2RWRWVhMmFQY0hhUHZIWGNreVVFMGUyQlZFWENDNldRT3I0TVZ6TUxMR0VVTmp1ZDg4c001TFA4Z0wxbmFhN3FCZEt6T1ZnellxSUkwbnZIRUxXTmZyYWFCOWFoLTJFMlJRdGxienlkMVEtS0VpQ0VvcXdsNkFvbmo2WlMtTGVyNVlJ?oc=5",
+   "source": "Kalkine India",
+   "date": "2026-12-09T11:19:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Godrej Consumer appoints Jubilant FoodWorks finance chief Suman Hegde as CFO",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU0VnblY0YjEyclpxUmhjeU1ja0o5WEFmTU1qRzcwUUpBTDUyY29JeUNJVnFHTU9Nb2FZMHExcFNpdlA0eFFMcko5ekJUQ0ROcUxDV3NreGFiamREVnlzTEgxdUlwWW9JRlZYX0ZDMkRmaUhrSEJlbk8yQzVGd3VWS2ZBZmYwQ01nRFhLNjFralB1OTRWR1ZHN1RuYnFWSkFqNkF5UTV4M0xiajhDMEl0RWJtelZTUGJ2c0FDUUNva1BQQTU4TkpjWU1qUWxlM01QbmNsSU51ZUItdXM2TV93THpQWDNYMVI1UkR1QXBMR3JsbTFyVFZVRUduMXpITHhxcy1LbTFRR1JUX25wRzFUSHp0MDFMbzTSAZwCQVVfeXFMTWk5TS1wbndsVVd5ZzRZb2ZtWUYwRHd0UTRjc2RPTVdBSWp1S1ByNXZuMUl4U1QwR2tPaUtCR00wZE5JeTJub2NvdVRHZTBJcWxmZ0JXdEZRVy04RUN1S3ZMd09MQi1Sa084MzVDNGFnTjQ4QllDSWZKc2x0aUNJMzZyaWotb2tSV2FsRnV4bG11ei1GTHhmcU94WUtFaFZReUNoU2dyNTF2S2IydHFINDl6NTVxN2FRRUdjbE0tUFRDNGs4S1FiaVZ0ZVFPRWtHZld6WE92b3N1OEl1MVFtNHBJeE1MeHVkaG15ZlR3NERNWFNlWGlRLTM3ZXowSFRLSnBMSjQ1UHJGRWEyNlh6M2ZVM1BDSTI4cF9xTkY?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-09T08:04:30+00:00",
+   "tags": [],
+   "brands": [
+    "Godrej Ninja"
+   ]
+  },
+  {
+   "title": "His cat needed a sitter. Software engineer quit job to build Rs 60 lakh pet-care app",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWUtXc3poajhQLUVMa0FJd0V0ZlhreW1ZQkYyQXNCLW1JLTlDUTctMDlOOV9iYWhyQ09TaXVMaTFFUXRMeHVtQ3lPZGF2S0w5TDEwOUpqU0dsamFVN1hiQVJYNHNFLVpzVXFiQ3FWOElHTlIwanlOakJpdFZ5NHN4TThKR2l3azJ3emt3bXp5a21PdkRwMTJibHFJb3diWldyZTBhZzJFbS1ONURGajIzcHdOdVA4cTltemRneWZNWGduQm5aWXBGTHJhRGVndnR1WTJqcDUxMVM3TkR2cTRXMXRjdlFHV1FTN2stV1BPZjXSAfABQVVfeXFMTllLV3N6aGo4UC1FTGtBSXdFdGZYa3ltWUJGMkFzQi1tSS05Q1E3LTA5TjlfYmFockNPU2l1TGkxRVF0THh1bUN5T2RhdktMOUwxMDlKalNHbGphVTdYYkFSWDRzRS1ac1VxYkNxVjhJR05SMGp5TmpCaXRWeTRzeE04Skdpd2syd3prd216eWttT3ZEcDEyYmxxSW93YlpXcmUwYWcyRW0tTjVERmoyM3B3TnVQOHE5bXpkZ3lmTVhnbkJuWllwRkxyYURlZ3Z0dVkyanA1MTFTN05EdnE0VzF0Y3ZRR1dRUzdrLVdQT2Y1?oc=5",
+   "source": "India Today",
+   "date": "2026-12-09T07:48:41+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "{Funding Alert} EarthEn Energy Raises $4.2 Mn, Plans Expansion in India and Overseas Markets",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX0NFeHdORzdQYTRCeWhQZ2tNTC1IRFFyM3IzOU12U0x2WGcyamhnUTBPY3RQUnZhMmlsZkVsazVkYnFwQ3lkMDdwWmxwQkpOQU9jYW1FTEc5eldBSnl3aFMxTmsyZVZsVWNwbEM1Sk80NGVTVFF1eTR2eEhIMFpKMjVmb2hnY2x6NFpIcU9wTjVhcEtrSC1zQlZYRmRvNFBhdktDUFA3M24zYVpVa1ZHTnBmUGNBb3paZGpmNw?oc=5",
+   "source": "Indian Retailer",
+   "date": "2026-12-09T07:15:58+00:00",
+   "tags": [
+    "expansion",
+    "funding"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina Challenges Cat Owners to Turn Holiday Trash into Cat Tower Treasure for 'HAPPi New Year' Contest",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rLVVGMlh3cG1xT2lGc0h1emxTZzFpaERyWHpQZE9KamNSdXlVUDB2OTViOElQQmV6Yy1fVnRHRFJZbUdZcTBuSUV5QXRLdWxoWlQwdlh4c3pMNXVOU3BEZWJBUQ?oc=5",
+   "source": "StreetInsider",
+   "date": "2026-12-09T00:45:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "source": "Business Standard (press release)",
+   "title": "Royal Canin sets roadmap at PetBridge forum: vet endorsement, ingredient transparency and sustainable packaging",
+   "url": "https://www.business-standard.com/content/press-releases-ani/royal-canin-champions-strategic-roadmap-for-india-s-pet-care-ecosystem-at-petbridge-industry-forum-126120901361_1.html",
+   "tags": [
+    "promotion"
+   ],
+   "curated": true,
+   "brands": [
+    "Royal Canin"
+   ]
+  },
+  {
+   "title": "Purina parent Nestlé investigates cybersecurity incident",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUi1FQmxlZWVXSDBEcmpuX1lvWVBKMWMxQzdCbW9IUWVpYkFyS2lwZFY4RFlnbzVGWXprVWk1cE1pSkZNNW5FQi1ROUtzTU9UM1VtaHV6RWF3SHBreXgxaTVuenRyQjRoaTNEMzhYbktUOUJsS3hPY0c4a3Zib2tDT2EwMERUbTAyMG5pWlFSMHdyV09Fd25KTG1nYU5vb1JMdFZ2MVNJVlR1d2taUFJSdEIzeEVaU0tTOWc5dFJSSTV1eTdRM2h1aEFkeTU?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-08T21:38:05+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "78 Small Business Ideas to Start in 2027",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORm1XZmxWYjNXQTJJZnpzcXhTSHRhMHdVZVNjbG4taHZOZk01cEZtRmVSWUNHTFlwekxrcTR1SGd0cWlZQVNnVGtKNGc3Z3JpRjY0VHc0MkNsaGFCRV8tdkYwUlpwdzkxaVQ4WVMwVnBTQlE4Q081QW5IMUV1d2ZobS1sb3d1NUxWX0pNOXh6ckVkUQ?oc=5",
+   "source": "Entrepreneur",
+   "date": "2026-12-08T18:45:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "MARS PETCARE SERVES UP HOLIDAY FAVORITES FOR DOGS AND CATS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONjdKR3pLS2E2UEd0U0RiNE01bjFNazgtU2l5a0pMVFJjc1QtanotSmlSalFrXzQ4YllJZXJBUmsyYnRYcEtqa2JSbGVrekJ0WlpvRkJ0NTVlN2Y0U09kTWtrMDFtclk4djJRRWFyeS1SQnF1cHZETlFKR19yQmJrNzRjbFZxREFjbFpCaGtkSlZHQi1Ed3d4SG1DM3ZGOGRCNkdoMTVYTnpEbFNOVmd3d2tmU3g?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-12-08T17:14:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Lower Illness-related Costs Could Offset the Higher Price of Plant-based Dog and Cat Food",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0VyRXBfM2JHREwxSERIanh0Zlg0OTVSRVJ0MjRRQVBfZFdSRkYwcVZWUTlFWWNpNlg5RmZaakRTS21vYkNqQ0JlREVoclVxQWNRNVEzblVPSXlQRV9aR2owSm9Ja2xVTnd1THBHazQzRy1yTEV5WEtCNV9JMGV5TU5hVkU2OGF4VjJUeWRsUThCSmxOTnl3TDlyLXlLUzBMMlBHZjBNTVRrRElTeFBEaTFDZ2QzajAzblc2Y1ZsaWhOTExRUzVTNGJBNFJ1R2dyYTQ3Ullwbi1hdFdYU0V5bkZuREdkMVlFd1JLZEZzWQ?oc=5",
+   "source": "STT Info",
+   "date": "2026-12-08T14:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Saint Rocco’s launches in Sprouts Farmers Market",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVHZWcFpGNVl4bkxXRHNaM3BtT1RmczFDczl2aFdSLUs2Z3dqUnJjdTBIZ3JhQVZZTmtlVGhFZFJjVGF4LUhocnpvZHFMM3R4c1lNMDdYQWFxajR2QTVZNXVpM19zLU0ybDd3WHFJamszTU5oSlU0ZFFlLWhnc0JQMnZiQnNTdG42T1lycFVSYjZmWWdmdTFjQ0hFODU?oc=5",
+   "source": "Pet Food Processing",
+   "date": "2026-12-08T13:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Residents in India reach into a sack of peanuts and find a foot-long, mildly venomous snake",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVloYVVqOEQ0V09EVGdmaEd6NTVXdXpHalpPWldNNmNhb19YT1R3MWRrTVZ4NHprSmE3TldvN3ZtdjNCbFRMTTU4UjhDV3hsa3VKdlNad2QwM2FTSGVZRFYyTmNwWnVvS0Z6Ym9uSjJ0VUJGbzBCYnpaeVVjWHBXbnRZajBKQUxZMXY3Y21ZWi1SS2UyRmtfZ0NDWUxkZktPN29QTlR3?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-08T10:50:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "What will drive India’s next consumption boom?",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQlVRWmdKOFZfeXoyQ1RaZ0VlbFhXTk9RWkFVdHhrUTdQLXc2RmJoV19NVHhEM3Nod3dSMFpUSno1c1JjVVlxZTVJSXhWR2NybXdocjR5MEJuUG5YNUlFZVpxenZRWHBOcGRxSkoxQXB0Ymh6STlWaVk5bHR2R0NtZ25XWEd1QmFRUVR2UEhmQlZoV01xS2FzQjRMWndCNjNXNDVyWWFOUHpQUTlBLW5KcHRUQ01fR1FlZ1plQ1ZvQzJ0V0hZZm5aOW50dW9nNGo1TVFEUjdJVGcyVVZjV3h0OVpfQzhuUV9DaWM3NlJmSlc5cDhka1HSAcIBQVVfeXFMT0l3LUFUOWNuQjg0QkNIb2NGQy1mZ3d3Zm5QRGZ4cHVOZkF5SXJKU1JPdjBGU01lZ2Z0ZjVodlVpWDB6YU0tTTJxbzVhc2pPWC1PcGNCNFFsN1VYaHNzNkFhYnUtZEtLbG9lM29NWThNMi1Dd3B6MHh1SGNkTGV6SHVQcFJ0WVppQmFZNTU1aElVZV9WQ0xKeG9fVW52aXZRbDdaTHZoSlUxSGdhb0k2N3g5bmxieGpxOEJTYkFUS3huNXc?oc=5",
+   "source": "ET Entrepreneur",
+   "date": "2026-12-08T10:45:05+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Drools’ Dr Shashank Sinha on the global opportunity for Indian pet food brands",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZjRPVFlCMWZ4YVptdk10Q1JlNHVtbXpVVkQ4QTNLd1hzS2hNZ0N2bzFKVnRRQ1BzdzA5Q1VpckZMWUpMQ3VIQlFFcFc5SW5qTmczaVVkWmxqS1A2M0ViWUdSZ2l5cm5OVWd0bWk3cTFVRjVBVllqS01lMEdSWHRDLWN2RXF3cVUtTWxZeE8wZmdyNzFfQVYyZFpQRXFwVk1IS2cwUGZncXlqODhkczdnU213?oc=5",
+   "source": "Adgully",
+   "date": "2026-12-08T10:30:00+00:00",
+   "tags": [],
+   "brands": [
+    "Drools"
+   ]
+  },
+  {
+   "title": "Doggy Ji Makes Affordable Dog Food Available Across India",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sWlh6OGcySG9uS1gzd2VKTUpCRm0zOUg5WDZOVmRvNk1INTQ5TXBmSW9WTFpkTFM1TEs2SUh3WVJtT0RtUXNPamdLbzgtaFI3WHB1MkdOMmhRM3Jka3JHNGRmcWkzSzJMaUt4b3hhUi1Fb0pudEtQZy1CN3Y?oc=5",
+   "source": "Bharat Fast",
+   "date": "2026-12-08T08:25:37+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Sprite and IRCTC Launch India’s First Branded Train",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVlJmbExRbl9rVUZSc0tWVGFBRlpIYVQ2andsNF9oNFZJUGRtdjZObWpqQm41SU9qZ2NuYm03b2JQRkVMb0FveF9XOFhfd1lCQ2lvLWcwRHRkQXd1SVFnNU9LVDJKRzQxOThEdmdLWWZrRGU2WEtLZm53YUQyREk2WA?oc=5",
+   "source": "https://safariindia.com/",
+   "date": "2026-12-08T08:18:09+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "PEDIGREE® Philippines Champions Canine Nutrition with Inaugural ‘Dog Dash’ Run to Fuel Shelter Dogs",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWswR1hDZ3ltUmNVa2xSMHBSWVoxYW14bUlBaDdIb3RDWTdtMmlranVmREUwTFA5VUhPc3hnU1ZqbXJrRUFKdGFJRjkweHdyRXVRTHMyTnA2OTJTYzJuQXZYSUpUMlVRWWFsTzVJNHNXaElVT0tyd1JHVUxiQVduYkVmaFFQaUhQTjQ5RzJ3dU9rYTk4TUpYbEo2QURfcmhuZkxPNXppQnc3VnZoTll1NHZjbWVkRGxvMXY5dF9B?oc=5",
+   "source": "saksi ngayon",
+   "date": "2026-12-08T07:35:18+00:00",
+   "tags": [],
+   "brands": [
+    "Pedigree"
+   ]
+  },
+  {
+   "title": "Natural Dog Treats Market Size, Share, Report 2025-2035",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OcTBoVE9CMXpiNDU1b2pVeTU4T1pSRVJGUUZ6LVFBTlUyc1JGNmRQMlM5N1p1VWkxRW5KNE4zSy1zSEcxZ0oyb2t6UlMzOFB5Q3d4YzJPUXRicWxMTGdabQ?oc=5",
+   "source": "Market.us",
+   "date": "2026-12-08T06:01:47+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "ASCI food ad guidelines explained: what the draft says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ1pRdDJ0Q0JYTVdnd215RW1CTThMUWNlSERneVkwSzE2cWNyYm1LQUNtbDVLVHNkVzJKa2RsUDBWcFhiMmZ1eS1DZ3lISjFvRmJtM0NpNVlzYVNUYkNZeFY0UUdDUjBVWXpsTlEtVWFKTGpHcVNVYzJJQVpHb3lqXzlOZTFXQVBKRjlOUUh0VndiOG0xVWdKMHRtZW40ZThaYmhpakZRYXVRWTlUcXI5VUFOOWtBc3M?oc=5",
+   "source": "MediaBrief",
+   "date": "2026-12-08T05:45:32+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet Food Market: USD 210.21 Billion Outlook by 2034 as Premium Nutrition and Personalised Diets Reshape Global Demand, reports Maximize Market Research",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOM1dUeFo2LXdyTlJ4d1k5SE5GRlN1andUUU9HRXlRaEJiVTNXSXQtUFhzajY3TWd1RE9ZR0xuZWFXb0NpcXBDdnhUT0RwMmNlcE9sMTZhd0RCc09zQ213S2dQYU50TTdIVmpENmg3WnhETnFwWGhDbmZoenNDLTRBQWxGcHIwWHJ3LWh3Z3pleVVDenhnTVc2eURiUWFESU1PN3lvQkhNTkYtN1RXMnZjMEl2SEJqNFc3SWNlaXk2WEFaNk5RR19fVTdqTnNGRkxXR3E4QVVJNTFKaTJhcGlULVF5U0oxdE9uckdnX01LQjlTYk9lNkVtT0xGM1cyc2ZSRXYtNUFuX1k1NHdLQkI1ZmtocE9ZNy12Y3lJcG93N3ZQa0lZQ05pZzdiQjFldw?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-12-07T16:30:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Canine Adoption and Rescue League: How Foster 50 Helped Their Foster Program",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPczFUVzdkbzd4dXBPbm1VckZzLUktVnU0RFljSlNOMzkyVFBjUFBZZW1id29nVUZQZ3dqZlR5NlhwYlNka1RFUTI1UEF4bEJsWUxIZExEMm9Iem5SVXd6QWQ4OGt3RVhMd1BEbFhwdVJBRTRzM1JwT2dYQjJFc1B3Q2loLU9CRkpDOU5ldUd4QkJiNF9jOHBsOC1DQQ?oc=5",
+   "source": "Adopt a Pet",
+   "date": "2026-12-07T14:24:45+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "UFLEX lists 79,020 MT food-contact recycled PET capacity",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN0NCVkRoS1Y3eVZFRTlNOWp6X2Fsd0VHNEJqZE1VdkVTS0thZUwzS1NWZjVkV0dJREJhZURQRWI2Q2pBcnM1V0NaeTRBclRpYjhQR0N3TWp4aFFMUXhmYldVVzVtWGo5SVRXNDdXUEp6cEpNUGVvMFlmby11RWVZd2ZIaTZFSy1ZZ1laZW5KSF9Mc2drOG0weEw0QVVLN0psNXpNekZlQmVyemhy?oc=5",
+   "source": "Multibagg AI",
+   "date": "2026-12-07T12:19:24+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "WAGR Is Rethinking Pet Parenting for the Realities of City Living",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM2xkQmcxWTI4U1Ywb1B2dDhWX1ptTnlHWUZKX0N6ckVqYmR6amkyNXZWWWNBS051ZEJYNXBwOERzVUtCMGhORUx4MURNdVM3RGJ5Uk56blJQVGVXVW9UZHZzTElaSWVELXp5VGJmaWdIYzhUbXhEQ25xYlZwOVNON05QeDJmeUtzUm5mSVgzNXZZR0VDbjZrWEp5THV0VEMzMVN6TGRMX0laRG1SWUdKb1lvMlZZekZZ?oc=5",
+   "source": "ANI News",
+   "date": "2026-12-07T10:41:25+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pune young woman spends Rs 63,413 in November; rent, groceries, skincare and shopping make up monthly budg",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNM1lVWTRodEREWTZxQ1dQaHR3OTE1eXU4OFc1RHEzMS1YOVdyS0pfSC1mRElLQy14dWZqM0o0NW9wTjNtYkVGdmFsOHZQcnVVeUVHQVdyX2RCS2RHMGFrT1FsM2VyQmlyVlNsRjFRVjJLZmZUSUxfclh4M0E2ejgwLWlHQ1c2a0xiZUsta2tUQ19TamctZWhnN1Y3OVkwRWxKTFlhTVBfa1lJMUR2dVl0dGJQaEd3cnp3M1J3S0lUWlo0Y0FoMVpnSVdicnJ4ODNKcFZzQXlNUER2SnNPSEYybFRZUFRSMjBLUWpkUzFaUFdLT2FrODIzUnZ2bDJPeDlfNEN4aGRPc1FRZnJONkHSAZMCQVVfeXFMTmVtM2dIeHFqdDZhWVhiUlhqeDZqaUVhaXF5VXh6UU0za1doNVd4WnAxemhTNXFqWHpaVGEyUV85Z05ualJsaUlSbkJoUl9nb3NPQUJYSzF3S3N1U2dfRmtaOFlRaDgtWHpRdDZZd3JhUnF4bUZZcllqU3FPeXVEekdrc0JZVVZVd2tXYS1mbXdvUWxkUjNkY1E3cG5ZcDZHcGMxZFExTlMzd0x0NlNaNjFhSU43V0tsRlFxYkxpakxrTU5SeEc5REhQNzBLd3ZabmU1ODdSc3dnN0Z5RktHNjdPZUJLWl8tamZtLWxJR0Y0SU5tRHZFZW5wazNyRVNGUkVWdHdteF9yLVdLMlBYbXhkVWM?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-07T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Tamil Nadu emerges as FMCG battleground for new and premium products",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM3c5MDVzcnFfZkVDbnJxVWVBcU9QcXhWU1JvcmgtazlaVkg1TW5xdm9LdU1mcmZHTW1lb2xQNERhZ2VleGZDVWFIUEdncmppdXllOXpXNTZQQWJTOFdCMWVib1EzblFCZTlVeFJxTk1ZM2VGdWQ1VDBSWkZXN2pwLXFXQXNmdl9QYVUtVFR6UGRwNzU3LW9WSW5wVGJFOWk0VmlGamdpdXFkVW9oendCeGY2eWUwUTRwM1lEQ3R2UmIwZzFsS29aStIBzgFBVV95cUxQTXhFbllsVW13M1BIX1BRZk1IcVV5eHJ6ZDhhUGdXQk01aHE4TVJieVRXalNrUU44dE5TNjRHWGtyTTI4WUo1SEl2ckdtZnZTU3EyQjNTQ2xMMkJROTF4TGVwOVFFWGZXSHBCZnpiRURQYUpqNnpraFVURWpGd2NZNk01NTdjUG5POXN2LXdNME5MdzBJeVBxc3hqUnRiWXZjNGRqd01TVEU1QWdfZzFoSEt5WFJxd1I5eGNIZWxYbGZSTUFWLTB2M0FicFJhUQ?oc=5",
+   "source": "Livemint",
+   "date": "2026-12-07T00:45:33+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Woman never planned to run a rescue. Now senior dogs in Kansas get tucked in and told 'I love you.'",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzVqTWJBV1V3VTZLQV9uT3Z5WWZBc000SkxFUXNXeFRnT3RHaEJlZ1VtcVRpcnpPdzR6Z0JZdUlVYk1XZjRXMnRzVFlwZ1B2dUVnZF9UeTN0TkFfR0lEakJSbWhNMlg4QWVOR0daREhrc3lmakRSTHNBWl92SmFtdElJTjRuZnp0XzVJTks2aXBTTC1sdm83UTFXRmtJS2ZWa0VtYXdoV2xpZExSZnNmOWZwMkp4NjE0U0U5Q3VR?oc=5",
+   "source": "Upworthy",
+   "date": "2026-12-06T17:47:33+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "11 Best Dog Foods for Labs in 2026 - Reviews & Top Picks",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UcXE3V3BTSHMyLVU1eDJuaGlORWRPUWN4ZU1FNkc0elZ4MWJsVDZpTUg2cTRYX2xoMUlzSGVLaGlyMjN1eWtabzVVbTlCX0lqYTc1QllWT2ZzWHdEY2hvYnRMOWVCUXVNTFlaaHhlRQ?oc=5",
+   "source": "Dogster",
+   "date": "2026-12-06T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Every Dog Has Its Day: Now You Can Open Bank Account In Your Pet's Name",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbjBvNTY5TlMzd1JSQ1hvTWQ1WnNqdWpjZUJCX04xa1I0OVowRkhORUs3YkdwcXhrN2EwLXQ2NUIzeTVqUFFnU2NCcGE5T0dHZVE4SkZ4WTRvTmJoMXowSHMtY3pRT0hLRkhkUjdTOVNDcEdCcnUwWlY5OHFnOVpyUldya3pDZ2FKTUNTZnZWcE9ybGQ5RHdheW9nU0JmQ05wT2I0UUZMeFpLZXRsSUwyTTc1X083SHA4ZEw0c2RsZF93a08zc3fSAcsBQVVfeXFMTUMzbXc2ZzJtd3FpYTQ0T1dfUXZQMXZ3ZkZydlVxUjktZC1tMHJFaExvWi1FRmVIUnhHZldZa1FaNjA3UGFXX1NFQmI3UnlLcnF1NVh5dHhIeFlOZnJtdm5NZlNuQmlDdzFUV2d0cVlWWHppeWgxaXNxLU5ETG5ZWWhVbHNpbzhPV1RJelNZQVprbFpmTFJFWnV6TmF5amJpUnJwZWpwaEE4R3hjUm5jdENfT2NhU3V3NVRHc1VYekp5V2RwYml4elBPWHc?oc=5",
+   "source": "ETV Bharat",
+   "date": "2026-12-05T09:01:12+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Patanjali Foods’ Ruchi No. 1 vanaspati batch declared unsafe in Kolkata; FSSAI issues sale ban, company pl..",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQdnF5b0VFZ19yeElQN1Z3R21XbVN6MmN4UlhVRWU3TWlHOEpsSUNWQWw3TWFOS2lwOFR0cXkxTS1teDd5ZFM2b1NCUjZ2eC1hZklNQWYzZW1Wcll5ZGIzX1NYOTBWOXo5dlhua2h2bThUOEtxdE8tYmo1QmtXTnlsT3dGR2hMaVVXVWJWZFFGb1RzU0luQnZ3VGFfYy1YSWx0VWI4cE91WlFMSFo3YjFoOHVhNF9GNi03QkxpMm1aRHFNbE9tRFZrQVV3a1Nwdm83dUJ2bC1Mbkk4VG9WUmFGbUkwMldqSmI3LVVkeGdDZDlONzc1RTlwVW5vLW85MmF0OW8wNzNCS3ZWY1lVOWpMMlpBakdGZklPRjNDRUVTVkJQT2Q4bEUtUlRURTh0UVJqRmlKMG5YUjV1MDB3RjM2MVd1VGs3Sml5N3lN0gHQAkFVX3lxTE1hNmZqbHhhUlluR3g0OXdfSEtTV1N2SXhOWk1vOHV0cjBuQnMyQU1UQWxydzJYYmJvX0piQUVWcWJteGxRVkxmQ3BOOEJiUnQwYlE1WW5aZFNCdjVIN25wQnNXXzRrWTZEUDAwV0pFTy1vRVI3ZTFPY0phdUxmQnBuc2NnS01WZXZnSXJJZnZJNUszQVk4U1hsQnUzZlJNVVZiT3BBNDhuR3JOZ2YxTTdkX08wb3dXQmZzQ1Jfb3lkMk00Z2RZXzMyNmNWcUFjU091ZmQyVGRJblBBLTgzTENOZUFCRWcxMzloZ24wckJielBiMlBmTmVWYkRRdFRDcE51NzJOZ21jaW5UU1RCaDhVU2xCU3lvQ2VSNUd6MWlLam01dUFxdFkyaUhDMUNmRHFCc3dici1XblZXZFI3S1Z6dXB4enYxQzRjRHFNMGJjSg?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-05T02:45:00+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "FSSAI finds expired flavouring ingredients at Campa bottling plant in Karnataka; firm responds",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPVDdsd0RpYUFaUjRKSXhlZEVlZExGbXoyUVFmNTc0aVhQWTlXekZsVjNTNDdZNUIwN0ppOTgtUEF2a2dMeDNRNVB0emFFcUtZRkhkb1UxTENuLWl4blZfcGdqUHBic0JxQ29ya24yeGxKMmQyYXV6aW5FT2RRVVJtS016SnVOLVVwUUdFcjlLdjAxN0xObGItRnlWc3VNOXYyYWJxbHZaVU1LVjZtYVlYWEJxRzVRajFjcXRuMVlIODM5VkR2c2xWRHJRSXFudUNGUGdGeHpNamhod25vUkFhVVh3RXlMTV81b1hSaFdxQmJKekdTeENwR1N3UnlTMGwtYXNFTzRWZmVSSXgwWU9KTDVjWEJyaEZpQnIyanU2ekpJWVk1ZnpibTdzaUY1QdIBswJBVV95cUxOaG5EVEo0OGJYT0N5YXdKTEZjYzdMUFl2cmxRMzlvLTNwWXh4SkxiSEhncUdfXzY5bE16UURlZ0x0c3EtcnNRNWtlNXk3MHBYbExYSEFJbVZMTWpMUnpiWEhacU1fV3VJLTNpOFQ1LWpxR3MzTWJmMktocmtUS24tVzBYNjV5ekFVM2JweC1ncUw1U05nWDh2YmJCb1l4UV92cHBjT3hlSkVEY1hQanQ0Q2tPMUFfcWc5aXkxMHFQZ0EtRlZCZU1TNEZ3YlcyRDFZcF9GcUFkQTF4WTJndHg3Qmw4UHpMOHBLRlFMR2E5YXdyUHB2aFlvSXlpX0VFVlNBUklhX3lwSV9FRGV3TWdzajhUNUpJQ2dFUWVRWU9tMlMwUWtUNl9KaTl1WVo1cHlPOVVj?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-05T02:42:00+00:00",
+   "tags": [
+    "expansion",
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Friday's Friend: Rebel",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tSktoM3pmNldNQ2RtZWV5T0xpS0FjNTZwTVRqV2dRN1lIY2piVjRVLTZyMjZ6TTRWa2ZRblJHay1RaHlkblhROFdJSU1ZYlZFVUtaWnNwdnY5Q0d5RmtxX3B2Z18zSHMyMXlkMw?oc=5",
+   "source": "FOX 17 West Michigan News",
+   "date": "2026-12-04T16:19:46+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "KazPetFood signs €31M German equipment deal for Kazakhstan pet food plant",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOODc1MEoycmVMQnM4aHVGUWZNWVVJTHFLNVNGZWdzVVFua002Tjc1eEVIWFMzZnVYNk1ZOVFhNnRJdzVLdE9xNHNmeUpTYjhaTnlhR2tqSXB0NTZrWFlkUGU4UXdsWHJVc1EwREhfVkpTckZWTUhCNmZ2bzI5N3RlNF9ESWhMUzlhcGpfNEpoUnItYktnUElGbWM3TVJHdUMzT096U3pyWWkzQTEtSFptem8zc1ZwakhXVkRnU3NYYjAzV2kzSHpMS1JxRF9xdHpJdUpxbEg1MVdBb1lFWlhHdFd0LXY4ZU9Sd1dlbA?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-04T15:22:05+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Wag Therapy: Emotional Support Animals for ADHD",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wM1FqLXZSUkVFZ0haMEVVVW5jMVlZTmNRS1Y2TGh2dlE5ZnNqWEhrbng3UkRmdzZ3UzFrVUNWcS1wUmd1ZmlIYTJLT0t2Q194MkVBdkpKQ3F6NENFTWRPSGNPVl96OHFpQTBxSGd0cnZ3OFRvaE9jVmVWWQ?oc=5",
+   "source": "ADDitude",
+   "date": "2026-12-04T11:26:50+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "John Mars Net Worth",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG5SUnNiLUdhLThnOUdDOXlUWmJuY0gxeXFhQUo1elhCUHNXcFNZM3RvQ0M4Z3Z6LXUxazhPT3FPRW5sTjFZazBWN2VMUG9NYXRQZVBueGh0NE9ZOFhJQTdHNlFKSVNPYkRkRWFqcnZqOFhDaGJWbTQ3bVJvcXdUdDFPeUlUc05vaTVWQmpHZ29VX1Jubjl0M3J4OA?oc=5",
+   "source": "Celebrity Net Worth",
+   "date": "2026-12-04T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "How to Open a Pet Supply Store in 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iOGhuQUtzNnZDUloyY0QzY01hZGVnRjVFSVRzd3ZKaU94eVZ4Z3diZk5USWJBS01hb25pRGlYTTQ2TkRxVjRwenF6NU83MjktWkx6UU0ydFBWb2ZEV2hWMWJEWC1NYXdDYTNF?oc=5",
+   "source": "Shopify",
+   "date": "2026-12-04T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "This Dog Has His Own Bank Account, Photo Printed On Passbook And Debit Card",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjdVZkFiX2ttbmZXVmFqV2x4MFhNM2s1YUVOc0ltZWk1Y05jb0pOM1prVEZtTFhmdmRic1RsVzF0cER1eVYtcURVeGJfTURFb0hRMkJGSHZ5aGY5ZWxvS0t3WTgzb1FHd1IzbkN0WDhMcU80cjh3cy00enFWVnprcFJpOHozdGlsT1JIU0p3TzVJaWlTMEFLU2p0eUdxZ3pvU2hSNFFKajJZdUV6UVpIRmFn0gG6AUFVX3lxTE5tNTZVQ0xSYWYyUWd4ZHpzLVd4TnFqXzBMd2hLNTJXS1JlakNEaWptUUtQUW10Y01rbHZKZkstdjRMc0xlbEpXZkJnbGszQUhONmJkN1NQSzFfcXpWb053NGlFT3RodFpfd0p1WEJhUjBINVpsM1NwQTJGRzQxTHVqb3dOYm5QTjRHWTBjQkdLRFFTeVpsODljX1ZEYWVSTjdibUt0aW5kZkNvb3RCU1hGbGJia2tJYXpmUQ?oc=5",
+   "source": "NDTV",
+   "date": "2026-12-04T06:23:23+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Fast-Growing Companies in India Leading Innovation",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlV1VFeEJyMU80dGpHYnVoREdZa1k2REtuRHV1aVhwb2lmS1E2dDd2OW4zYlh5NldBaHVCRXNQLXdXWGt0T3kzTVZMN1NfdHJxLVRjblhiSUZmby1N?oc=5",
+   "source": "Babushahi.com",
+   "date": "2026-12-04T04:43:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "If Your Cat Is The Light Of Your Life, These 21 Products From Walmart Will Really Shine Through",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0x6M0oxRGNkTGV1clBSTlQzM2ozdzYtWE9XVk9FbXVyaEs5dUt4RURVTUFuTWZhMGhwdWFBZTZsVHB3LVh4d0JWQmxmaG5HcXN2NG15VWZHWXg0cndyTjVVM0g1MFdwbUpQZi1xLTZiM01YQkVaMWlUMlFUYTR1ZEwwX1g2UnRSS3daX0ZVaEg4bTg?oc=5",
+   "source": "BuzzFeed",
+   "date": "2026-12-04T03:31:02+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "The best food for your dog depends on their size and age",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uYWhJMlBqRzVZWFNlRmw1YzdKUVA4aHNvZUU1c3VfOGstN0U0bE1RQkRGXzllcVlKUmJxYkhZYjVMMjFMSnlJeHh5dF95QjRyRE5BLXZpdUo2Qng4R2VVbmVrZXczMkNKbWIwREFLN2NWVkU?oc=5",
+   "source": "NBC News",
+   "date": "2026-12-04T01:03:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "“Feed Grade By Default”",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzMVdJcFJnM0FZd1BGZ0RfTEFRMEFhaHdCUENZRzg5RjI5ZDZkNmR6TFlkNGp1MXBGV00wZF9kc2pudGM1dHRPdENjaTJEeFd6azl5TkhCNGU0N1pOckVvU3lB?oc=5",
+   "source": "Truth about Pet Food",
+   "date": "2026-12-03T16:41:04+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Reliance Consumer Products enters prebiotic soda segment with Campa POP launch",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbUw0RWlXM2stb0NmRFpBM3ZyOFN3Rm12SzRmTnlCZUFVY2ZYUWZ5ZnJ5Qm5Pd1lrSGMtR1FscXl2dFhGMURUMERyaXpidFYtRWxrTE1IcjM2Um93UXZ6cDhRak9FS05FNWs2T0M1RllTY0tUVEVpVDd3VF9kdFluNE4zeHFodFhDSllrYkJJY0JSd3g4SjFDei1lZ2NCckRhQnQydTFXanZ1M1FUaEdkam9DUUpZTm5ZR1k2bnN5WTliY0lzc1cwakkyVmF4ZkV1c3VvMXJRN2pRQngxeHZ6aUt6NXdfVTBvejAwaUU0QW5ockFVMy15bmlTbkNUbEYzM2NyWVFmaUo5TFBPU1NFb21ORFRGLVo3dlHSAZ8CQVVfeXFMTm5Qd3o1UVF1Q3RIckJrVFozcTNpT0Y3ZnR2ZUtwSHhHOWNzM3FWVGgwVVo2Rk00Y2UwM1RxcEZGczFobFItVlBoVEl0bmRxU1NEUVUzSXdRem4ycWdTMVkwWGhhQTVRRjcyS0x2bU8yNi1yRmZaS0tXcktUWHV3NllFblY5WXlUeDVQM0Z0MVNKX0FOcGwyV3Y2Q2lwejgzaEpHamoyNldpZGplTkNkMVBla0FnWHotcHU4a05zdUNKeGYtT3gyN3c3WUxEU2FmUFRRZXpSVVBTY0RRdnRYN21mVTRqNXd2dFc1bkllX1NPTF9NdG9xcEpQdGY2N3hhbjhLVFgtRDZrMGJfQWVBYWxEUXlKcUhJdDE5NzIxLTg?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-03T16:09:00+00:00",
+   "tags": [
+    "launch",
+    "expansion"
+   ],
+   "brands": [
+    "Waggies"
+   ]
+  },
+  {
+   "title": "Nanos Raises $8.6 Million Seed Financing to Reinvent How Medicine Is Delivered to Pets",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU050V0ZpQ05vS2ZGSFQ5UGhqZ2g4R1k5OG5YSEtueUNnRms2Q2drYmdMX2twT0xMS1VxMmwzM090b09zSjlmcjg0ZUxuYVFHLVMwVFdpd1FVNHA3cjJlUFNWYjZFRUZYVGgzLWVsU2ViM01pNDJueDlxQndVWHVLQUxsT3ExU1plMzZZaUFtQThYUFdIOWtjWnl1THVYQjQzd2pWOTBsbW9KOEdrcnk2eGtZQVVoYXpzb1VSX0JKQ2ljU2Zzdkd1b0k5Qm9LejBlOVd4SlZseW8?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-12-03T13:54:00+00:00",
+   "tags": [
+    "funding"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "ICICI Foundation commits Rs 500 crore to IISc cancer care, research facilities",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQel9NanBtRVF1bDE3ZFhERGp3aDdBUUVLZjVhc1I1TmpCbktIdEZ5WkhrTzlDMTFnSzVlak5fa2VnY2tqRm5WNHlSN3dSYS1kMVRKTFZqNVZzb0VDOGxIdi1oeEV0a2dadE5BbGhtc2d3RVM4aXE1VGZwbTlTaUE5Wk5hZDNHZVVBNXdoeXRZRW56U0VuQy1ib0ZFdC1BVlVCM2ZIUGIzdVBiYW43SlhhbFBMYlY0cF9yajRhelZUS05qdFlSZlBUdGZiTkx6QdIB1AFBVV95cUxQblZjZjFCdUpFSmJnWURwSHFubGVOM0p3YmV6N3hYSlJFa3JtS3NaLW1PMkY1OEtzVVR4Yy1jUlBhV2xtOUcxSGhmOVl0Zmp1SmV0OFpFRXVtVWtfcGFmRVd5cVZpVmFKVjlvOFlMZjZ1SkIyRHVBRDhjeWstTS1XOWRxS0FCUVYxMDZKVkJxMlRfek1GSDhIR0tIdlVEVnFNN19ZOWxzY1Fsc1QwN1NPNGZRRjZpY1lHOFQzS05mUEdNaF9MSy0zZThYOHlrUVFxT0JDYg?oc=5",
+   "source": "The Financial Express",
+   "date": "2026-12-03T09:39:43+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "The Mars Family Net Worth",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaE5aelU5RmF5V1lfb1k5QURidDJZYktsbzY5amY5eVNMNElvbW1XQnpteW0wcjdKdDc2TmJHUTVoV3o2OGpESTlzY01wN0RoRHhlbkhCdlZYTTlmMXJZV19JMy1iY0FISWpHYVFKdUxTSVFLbUJNZW5pZ2VxTU51N3Y0WXh6eFNsTTlZeDZ6SGRqRU8zdzhvMElXVUNMUQ?oc=5",
+   "source": "Celebrity Net Worth",
+   "date": "2026-12-03T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Animal Testing: Why Easing Rules Puts India’s Biotech Ambitions At Risk – Analysis",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHJLUldTemRKZkZLcmZnblNRRlNraW43LUtHaEdQRm5YdmtKb3VrSnhIVWZsNzRXRm9adk1pM0Ewa1VPb1JMdFhpU0pRYlVlSk42YzZWUmtfQklsY1lSOFRHM0lOQi0xWWpnVEd3MkFvSzR1d2tHdWVFN29VVWd0S003Y3BrUmVILXZGdXZLbS1CT2tjVnEzWVNlYnNmOWlxZGJKbVVwTlhDMlZTelEtVWtlOThZeEdDclE?oc=5",
+   "source": "Eurasia Review",
+   "date": "2026-12-03T03:20:37+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Priya Gold biscuit makers, brand ambassadors get notices over use of cattle feed in its production",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQc1k1UzJiYkNCT2Vobm9kVkdxenU2S1lwcTM0eFNsODhqZkQ2Tmh0bThBc1pyVjVFcS1TTkxKdUtCY0p4WFlrV1RfcXZtczVObmNWWk1HMEFXWWRvX0J6ekpHeTEta2NVMHpWYUpVVkdFbWNPWllPMlRmcDltR2wzWTY5TUdsekZpSF9VeERMeDNWbW5zbEF4d3phRFdXc3ptVWhCclBIWUNxTzlWVko4MjhXX2NTWnhNRUx0ZXlPZ3RwcFVlZjJvbkhSYlRObVQ3Sm53Mm42dXFQZlF0X1RELXhsZERIRWFxOGRsbVZIY3JIZ0g3VThyMGJNTVpZWGM5c2NJd2R4REttRGVZTUZld0VIc0gxVHd5QnkwMUNGNHNSUU5mbnhwR2xFU3VLaDktV2c40gG4AkFVX3lxTE9VVDZScUJyS0dHQmFuYUJBODR3NGRrLWxiQ2xhbkVNRXUtU3pYaURfQVFJQ1RBRlU5R3VNV1lZb3lSU3Q3M3NyTnlhMF9mUDh1UGl1aXJpSFVnT1JoVEVQTDE4aFZhd29feVJWNWVwaV9YUVhrUE5JSU53bC10SldYZVhEMC1laVVSRW1DWnMyRkZNR2s2cmhVdmFnWFB4VTZiVmFFMlNieHhhanBpellrZVBHYnpsNExqM2JMcm1Tb29MdVlBempxeURsQm9HdnJMY0pfTVZCYnB3c0lpazBmUTdKVFhuREN0X2RRbFp1dklGTndMcjhfdEN6ZHhvZVRSUUN6azU4dGNXWmdDTmxMMmxpOGlRZ1VaUUxCRlVWeTlvMjJnRF9fSDZvbmhvQVVLdGE1ZFNBTQ?oc=5",
+   "source": "ET Retail",
+   "date": "2026-12-03T02:29:00+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "The Trade Desk Makes Multi-Touch Attribution Free by Default",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01SWxTQlpPQUpVZzRiZWwtbm90MmdHUHZONkNjU19BMDhuVUtFc1dtVHI3R0kxZm00QnlGMTY1d1ZaS1Vad3RSZVc5UmtxM3JHaWdJQ1dUSzRsQnA4RmR0LWFvQ0dXdUFwVXc?oc=5",
+   "source": "https://www.thekeyword.co/",
+   "date": "2026-12-02T19:40:15+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Anonymous donor gives $1 million to Oregon dog shelter after dissolving family foundation, challenges eve",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOcVVrdTE4cEZKakhITk1ZeXF6b2FHZkVCUXVoNEZRTlMzT0xXUmhJTjg2dk4xb3VBS0I4TkpNWGFrLTlOOVF0alV0UmJnWmFBU1dpSDEwVFgwOGpsamZoWGNjbDFDaHRJUzllY0ItVE1MX28wN2VwUEotVDdVVy1yMHRmdlc0c1hESlFzU0VYbFNyRnh3a0pSRG1uT2xsQm14QXpnX2ZYZWk5N1pfcF94OTNQd3BXc1laS3JTcm92eGJvcFFiZXlxR1FkWXBIRDNUYXFpSWN0ZlhlWmdQR1U0NnhmRldidkRnRXV1WTU1NzFkMXFRLTJja3pxN0NGTWtGVnJ0d3FBQmt4ZnVhQkFyNnRRcjJZQ2k5U1NnWjYteVVkdmZ0S0IyUWI3anctSDBvblhydHdRVk1OQ3Zham5PSVBfU2p2SWM5UWkxNjRWSGZKRE45MlVhekRR0gHfAkFVX3lxTE1hMlBDNktyZmVRcTNMTHllT2Rqdkx1Z1NicEp6SVRadEtUa0V6MU9PeWw1dVBlWWtSaFY0QnhrWjFNeXIyVktwVEZ4V2pYQWJLT2czV19iUDNpWkgzTWtuVGhhWFlJcmdhaVBHdnVHSzBrdzA5MExGQWU1SF9yb0ZjaVBhMjlsLUk4Y0NYWkFLQUYxWExwd0MzUjB0Z1VZRkd1bFoyckgtbUExazh0SkpySnFOSFFoR3JCcm13ZkZqLUREWERSRVJvazQ4SHBXbkhQcFA2NlI5QVpyemFHZGtkOEdMOWdnbV9rUFU0NUFKSUQ3V0VlcEI5R0hsSVgwNzhfLWF6VUNZTDVObGQ3M05tUlNPaDEwWFE2T3A4N0h0RFVoSm1NRHQyMWp4SUVDa0hpVlhTYU54R0t4aGp3VHp6cUNveGlQYjFVT2cyRXJZRVJ1bENzdmc2VHZkUllNdw?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-02T18:32:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "10 Cat Foods That Have Never Been Recalled (2026 Update)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3h5S3NBcUdqWXpoUGJmWDVaVmd1d2sxOHVWNU5zUDFJTkRNVk52d0hmVDhrZnNHRnFYOExxb2JkS0dHSVhXcTRSZFFhTWFfaXF5Zk5aVUt4dGR2S0FGQm5hWXhhcFdzYzQ3UzAzWG45MFZLOE9uR2xVWE5HdG1nVUptQWk?oc=5",
+   "source": "Catster",
+   "date": "2026-12-02T17:58:26+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina Pro Plan vs Purina One Cat Food: 2026 Comparison",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFVTaFdLeWU5bXRETUE5c2R2Q2ROYmFXRHRNdEJPaXc4TkhtemQtTDhfdXRxaTRuNkNUc2txeVp3SWV4Qi1EbWk3UHR6YWRnQVZDMThldkUxdmxQSWVMakJVZGVGa29VaWZjQlRkV2pnR1JIRXVvcjhON3J3ZFFBbnFkM1I2M0E?oc=5",
+   "source": "Catster",
+   "date": "2026-12-02T17:40:12+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Best Pet Insurance In Canada For Dogs and Cats In 2027",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EV3hfQ29sVE02TkxfREhqbjJibUpoblQxdnMxS0NtQ2ViOUNneHpVRDRIaWRMdEJlR2pBWUxOc0dLZ01DZndlZzh3ekRSWlpSQXpXMjBqTVczYUZ0U0xNTDBJNVNoVFE5SlhsSnJsVmlkVjNGa3c?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-02T15:40:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "ICICI Foundation announces Rs 500 cr to IISc for cancer care, advanced oncology research",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPcEZ0ZDVpRlBGRUF6TExnb2ZBM3piY3o0a2k2Y1Brb2ZMT2d6WTdpNEJmdGw0SkhHekZoa3VUTmlpMEdMVzF2QjQ0NThVdzcxM1VfckJENWphSlVXTWN6SXktU3RZZ2RSNTFLVDk5bVNQMm91VHRsVzk3YmNkZWcxdDFBTk5CRDl5ZVFyWFNLMlowUkRLT2h6b0tYOHdkZEFjY3VQTTNWUkFUb1RMdVJuMElLbFJaZ0hEX0VzZkR2T0w5Q3Fkc2NrcWZkejVQYlBndF9OVlNza29nWE5nckZlMkdFQVhnajlzbENKYm5VTkdESjhKS2hidzdyckZVdnhRVXhNREhGWXFuTkJfMGl5MzB1YWlwY2pES0HSAZ8CQVVfeXFMT1hHeWxKclJ0d3B2RGwxQzVkMzkySGpQRFV1M3l2SXZzcTdnYXpGVHFySFgzVzYyUnZDN1F6VDYtUnoxV05NWWF0aWxKcUE3SEgzTTg0ZkxIQzRqQS16NjNudFBuMFNkbUNzUkRhX0lPNnJzeVc4UnVFaFFUcUtvbTZOSEl1cXFoNlBveDE5REhPMlNhNnVfQWNxUXBidzFIaGtJOTI1VTBiWHgxeUhHRm1qbU8xQ2phbnNONnd6RUE5WHRPQms3a200aUFVdS01OVJGTW1wMEN0UjNDTmdFV0RDNWdDTG5ROHc1dllkN0pvREh5OHZXNEN0UFJmVEFxY1J1VGlSc3l1bENaWGhjOE9Rc1M1aTh0MXI3Z2tYMlk?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-02T09:04:31+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Scientists just brought back more ‘Dire Wolves’ and one has a Game of Thrones name!",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM19RRWJzOFZpU3RZRVNaN3RubEpROWI5VzNXd18xSGlCRy1lZDkzQ2RfT0RwM2ZnNGRPaG5NaktKSDdrVzNIR2w5Y1FzdDR3YXpYUV9neE5fQUcxc29hQUJ6MURjVWNSRlI5ZFRXNHNHNlJQQ0FNLXpPcHdhXzdiekRBblBsTklaUWxycnBLd3dNdXFrdl9VeDRaSlZES050WGlKUVcyVUdDSTdBSnBzb2tuUWZ6enNMVU55S1pKU1hOWjAybnpMM3BrWnJ4RzBoSjNtcjQ0cEF1U2VmRlNJbkJ0bmJlbmsyQ05WMUF6MNIB9AFBVV95cUxPaTJBUXNBSUpxdjZYeGNWYTAyQ0Y3azZxWEFGcFRTdEJTRGZiMS14MmdGR2NwUGNLM002TkVWNkdrakM4cFRBZGZWS0FfYTdreFl0LVE4THRyUXAxbVZmRFFXQnZhaGI0eWtIWlRlLWxJT00yWF9xRHZBN3Y0VGlPaUZWMWNPZVpJanRJbTVfWGVmZXRZMTZ6MWxaVzcybmFPTVVuNVJjNWQ4X0xqTC1CU3VVUWFzclpaeTFIZTY4Y0FhWndwdm0yQ3otdmxvdW1FSzhpTE9Vd1pjVTVwajVyOGZQREo3aFRPM1hPRWF5Z3VRQlJa?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-02T08:45:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Two more Ice Age dire wolf pups brought to life",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlI1RG1Ja3IyZjQ3WklnbXFCWl9GTG1RSWZHa1BKTXJNajA2cldzRWVsQ21ENjZveG5KV3M4b0gya3oybWgtMkd1QlpUUHJVekJEeGtub1NBXzRTTjdGLTRRNUp3SXpUT01RSG5lMG5sOVJhZnphaXljZVlMVkJqMnRTRUgzTlN4TS1HakJNbVp4WTRKbG1NdnpkdkxYUEwzNjFxdEd3YUlUTGNqcGdmQnZhMDdqN2NRbWNacGFRZEpGX2hBY2NsSlh0WDBSVmxWZmIw?oc=5",
+   "source": "Kids News",
+   "date": "2026-12-02T08:05:26+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Harley the Terrier Mix Goes From Surgery to Snuggles",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMmFoNGdTTGZFMXpiSUtfY2toOHdSVzVzdkZLQUdZWGh4LURmRkJiVkxMVy16UERxY1pxUXV1bFBkRTlKOGM4elVmb0dUbUxrcE8wR2ZhemZHSWdfWkFmNEVtZnJVV0ZidDZaRXVZUy00b3RKWnFiY0NLZUM5YmpiaWJOXzEtcXUzQ2dWWDA0OGZlVE9rYXlqdWtaMmZjcnpQelE?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-02T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Snuggles"
+   ]
+  },
+  {
+   "title": "Tractor Supply (NasdaqGS:TSCO) Stock Forecast & Analyst Predictions",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WQTZydzh5YTN2Z3pTeE9jRExjSk1KTXpvbWw2bzAzTl94RDhBU0pnU213VWhIZmRwb0lodF9sUW1yLTJZcW44cFdWMGxScUc1QWxKaTlMeDVJNmVpR2sxUDhZbzNjclNfMlFwNkctd2d1MHd4eEVsZjJjSE4?oc=5",
+   "source": "Simply Wall St",
+   "date": "2026-12-02T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Diarrhea In Cats: When To See A Veterinarian, Diagnosis And Treatments",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GME5ZamNFZnNNX1FMa1FqOXV5Zmt0b1FlcGZTWElINVFhMlFxZWlDdXAzZTN1cDBOUGlwaUZhbHk1bnN1T19sR0VPV2RrbVdDWmh1MFlVblRHajR6RDBFa1dWVDdqcldETS13RmgxNkZNQkxpZy1tb1VEVQ?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-02T06:13:44+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet Tech - 2026 Market & Investments Trends",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSFNiR3ZSOVVMR0FEXzhnaWJ3MnNZM2dHUkJJWUhXZ0RkZk51Z3R5YnJEUVVuMzRnQjRmbHdGdnVIUlR5TmdqUk5zSzVZcTJtemZyTmpqdXZIbDdYZ0xtUHVnelZjbEl6bUdGTEJlNUhmSGtueTBjdFh0ek9Mck1Ub05xanBGbHRSQzVr?oc=5",
+   "source": "Tracxn",
+   "date": "2026-12-02T00:41:11+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "From one dog's bowl: The story of Bruno's Wild Essentials",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjg3Y0pwaTlYdVBVaTNRdFJaZm1ra1FXajFqWU1FOHdzSXZzY3RqZENNUGxTaDRzNnFVeGRxTkR0Y18wV3phT1ByZWpkejRDUFRsNVNwRDR5bXRNeHpDd01zMFRXMG5VQ2VQc3JaNGhvU3Z5QXcxa3IwcWJwMGM1RWU2aFJWdFRoWHA5RXhtRkF1cDNzNVcxV2RtNWY1LS1NbE9wNTZjQkkyMlY0OGVn0gG8AUFVX3lxTFBiV2JrZkRsRDQzNUVJcUdhOGRsb25pVFFmRkVKRVJva29KYUxteUlUUGdVZF8zOVhuV2pKLU5iaWJOUGhaWVpoSDRpWkJ0bUpOcFgzaEF3enRObkRyTk15STF3U2NZQkhYeHRZNnZ6YW9Ha0NYSjRnR0l3bFc0NS1qTkVVWkI1S1AyaXVvS2k2NlRUNHYwWEd0ZHlfZmxnX2tqWXlYWXRXN3NYM3JUc3RxWDZvUGZmZGpzWjd6?oc=5",
+   "source": "The New Indian Express",
+   "date": "2026-12-02T00:30:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "European pet brands announce investments, sales growth, revamped lines",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFB1SzJaY2FsMno1MXFwaHR4U2RIVnZFR1lfbkpDTHlNLVlKNXhvSm9DSlVKa2JDOFlqWE5nM0Z4dU9FRFNvWngxWVhwVENOX3lXRnN3ajNiRkRqbzFadVp2Q0k2NXU0T2pmMW5RQm9zMUcteGE1aFQ3WTBWSGpyVDVZTmlsanhyb3cyemwzeTJSQUgwNXU1X1BCWFVza2FxREZxZV9wZzN2YTFpVm05SEVJTXlkVkNHS3VEY01QZ2pxRHlOY2tBQjZfS1k?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-12-01T23:42:53+00:00",
+   "tags": [
+    "expansion",
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Celénor to Launch in India on December 3 with Science-Led Skincare Range",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcHVUYWNoNzFqay1DRmZfQjhGRDM5UlJOcnFkZDVqT2hQWGp5QzRBWE9uU0p0d0NLTkQtRkhrczM5NG10bkdUdW1rV3U2bWhjOS1CWVVxMm1GTWNXZlc1V3pXSmhJbV9UNkdtODVUM2FaSlI5ZHFBTWVDWVpiYWdRZmM5aHRtRk5lWHhlc0Vab2thb3N2Y2hxcG13?oc=5",
+   "source": "Indian Retailer",
+   "date": "2026-12-01T14:48:38+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "8 Best Hydrolyzed Dog Foods in 2026 - Reviews & Top Picks",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5scVo1ajBycTIzQW9nU0hibTNnaWhjWkVxRHlPWm8tOHFSTHkxYlgyX1NtcFNWQUpkU3plcl94UTVfVzJza0xfV0x5bTRUa1k4NjI4ak0yQXk0c21WNm0yaE45dlBLcHBFck9taThPR2dEUQ?oc=5",
+   "source": "Dogster",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "What Happened to Mighty Dog Dog Food? Does It Still Exist in 2026? (Answered)",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZSi1LVXZZT0FPTWRRUE9WZUxTODN6aVo5Qjg2VUw1c3U5WTF4UUcwYzd5Sl9feGR3S3ZHR1JkMWtFdGhHNV9ZRGJGVF9BYU9wNDdkdlpJZXFuMEljSUJhY2R0VU9TN1lmalZRN3kyQUtybGk4X2k0WV9nRQ?oc=5",
+   "source": "Dogster",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Average Cost of Pet Insurance 2026",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uX05FYWdjdThzQ0ZFblliUnRKa2JVTlJhY3dSSDhCQnZrQnhSQ0hMNkFiYzFUaXFVNkdLNGt3YThlTGp4bTJpSjZsZDNXZ3oxWUUtVHlNUEt1cG5TYnJjcHU2ZF9UM002SXV3dUZuVEwtdw?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "House of Lords to debate flea and tick treatments as Imperial launches film on the hidden cost of pet parasiticides",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTDRsTWtCVDlVdGdvWFFJa2VPS3ZHaWs3eVNvRWhHOVA2RHNLSHRkTEs1RFFYUDhmNUM4b1haZEl4SElxTXpMcXBsZGpSVDJOd3QyVG1GTDVHaFpOQ0p6M1ZvdTlKbjBMZXptX2FPY3ZEd1QzSmRvY1RkR0ZpYlJzbHhPemFjR2U5ZzNuSE91MVlWSFRMX2Vwd2s5SGVaTTVKZDU2aWU0YTVjT3Ztbm9BS3JsUmUwU1ZPa001U2V3c0VKZ2E4U3NZUFg2VlEyNFlBbmtqTVFPblRGaHhMQ09YTDBFclphbUZPNE5Od3ptNmx2LXpUaTl2eUtlell6M3A3?oc=5",
+   "source": "Imperial College London",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "8 Subscription Box Ideas for Scalable Business Growth (2026)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHS0xKcm1wZDVEY3VtRnBZeUZqeGJwZndac1V2TXRPMTBZSzBqa1VvaWkxZ0t2bDZXLW9YZDlUQnotRGQtOGc3Y1VaemFiMWc3NFEwRTdwendDZWlJNk1hWlVMMUE?oc=5",
+   "source": "Shopify",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "25 Hobbies That Make Money: Start Earning Today (2026)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lY1VRQV9tcWpMdmViTVluMG1NZHo5bUx2VlFiajVnN2J6R2xZZnk5OWcwQVZFaU9JN2d5WkxtdFd2cG9VZ0VZeThNVWRwR1FwQmVlTk01TVEwaXdhWmtTMjkzemlqcEtfLS1UZw?oc=5",
+   "source": "Shopify",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Forbes’ Best Pet Insurance Companies Of 2026 – Forbes Advisor",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SUhETDJPSGlIM0RKWGszZXJ4NnRWVGxfZkUxeFlwa0Q2QWRtRzZCMDdfMUEyZ093ZHAtS1M1alpCQlgzSFZlUTRFWlMxVUgyTTJpc0tXTFBXWUdQX2ZQWF9kbm4tVHMtOW1vQW1B?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-01T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Ospree Duty Free launches India’s first M&M’S Experience at Mumbai airport",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZnBJNEwydDdGRzRoVnVpZXRaYURNU3NBbjJRSWVYdVNTQmd3bmJZOFA0b1Q3N0FDeU1XaklEOHA1OGR5VUdBVWNKQTRSQVJ0OVZFc0Q4bVl6QUNBblVhbTdQN0xRelY0ZExFQTAyMzNNOVVPZkVpSnZXRjNMcndHUGg1X0tDeThnMW43WDQwOTRlYS1iNzUyYnNCSFZ3MVBSXzVLaE1SV0RoVXJ4TkR2VmdEUjE0M0NJVERrWUlKbTZNV090VE5NU0p1aGRUa1NxQTVkTkI2bnlkNVdMemJjWGI0UUNRc2NmMnNiT2RwUmNXSjg4eVROcmlnb3ZmOUY2VHhpZzhfUGd6S24yc2tITdIBlgJBVV95cUxQaTJCTE5fY1RaUVUyS2VfSlNZYXMxMHNzaFlzRUU3akxXTW1la1lDaDdNdkRSUEwtcEZaMEJheV9KeURUcVNickdjYWlCRzRiR05mVDV1Y1NVazJqWW1yMi1GUjNEanJoUmdZaVBtb3NMSk9GcUpURHNYaTM1MnYyT3FPWDk1NERINEFZeG5hTHNiaXo0bXlkMmROYVNUTWFXdU5UdF9oNk9USmVtd24wT1ZnVWEwNElrX1FoOWFpNl90bTFEdHgtazQySTNVUEdnZ05YWFpHVVpSNGoyTEFiWVNfOUZrZlZvTjd4NzFGam5zVk96MXluQ1RUUlVfOG9HWlNXVXNCcWZKeS1kQlFoWnllZ05EQQ?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-30T19:47:00+00:00",
+   "tags": [
+    "launch",
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "How To Start a Wholesale Business in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41aW9KUmIzcVBZTy11cElpTEs3dWxxSTd6UFZKU1RiaDl2Mi16UHFnd2dZLUZ6aXhrUDY2OUl6QjFEVU05SjAzWDVYMldyRmg2cEFoN2UzS0UtWE5vV2c?oc=5",
+   "source": "Shopify",
+   "date": "2026-11-30T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "22 Eco-Friendly Products to Sell Online (2027)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UX3RobEV2b2VkUjg3aFRZV280czlxeDBTc0dKZ2NxME1VZ3FSTnJaN0hfOGpxRVNycmRhT2UxZlFDank3cTJZWEZDM2g3czJ2ZlNZMF90SkpWSzI2RkdyU1hEUQ?oc=5",
+   "source": "Shopify",
+   "date": "2026-11-30T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "List of 730 Hospital Chains Startups in India & Market Trends (Nov 2026)",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSVpDekdoZEdXNF9rbFdUaFp3emllUHk4SGlIWnh0TUI3RnFsX1M0WUJOcW1walhjcHJoRW5CVVZmTFdGSEc4V3FjNGxGbkhDcHNRaE1xaWc3T1MtV1NZaEk3RHNVeGlvUGRweWdRQ2hGVDVPZ3FjV2FUdS1rX1BYc0lESjJGLVhFcnBnM3lDZGl4SGhpam9LWFAxb29ET21SVm9VRmg3ckZmV1k0?oc=5",
+   "source": "Tracxn",
+   "date": "2026-11-29T17:25:57+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "List of 673 Beauty & Personal Care Products Startups in Mumbai, India & Market Trends (Nov 2026)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMURGSGVvb2pudk1vWFFQTWVSWDVycGdyc0RGZTU3YjRUS1hFdDJfZUdJUEUtTWQ2XzZGM2hNNHlMTlV5YkJySjRGVDdDS0lwMVFhVld1aWJkX05Qc1RoSlByZE5iblFhbHB3NnJkNXNDTlJYbWY4TGNRc1JEZWQ5QWdmQ1pEOXhCZTBHZTlqaFVSSG9BYTBUODl2dmtlTUI4YWdpWlRuU0lRUTFoOXFVcUVNRThOMWVmeG04ZmJrSU5rbmprNGs3bw?oc=5",
+   "source": "Tracxn",
+   "date": "2026-11-29T15:10:28+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Meta Changes Muse Terms for UK Launch After CMA Talks",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TQzBOT2lHaC1YT3JteTJCYlFzdkpjUHlVZG9lQ1Q3RFFjUXpqZVZ3SFZ6aHN0S1dTRFhZTURtZ0stQmZWMFF4WlozV3lfOWZXUW5tMkxTeW41WlpLS2FxV0dUSQ?oc=5",
+   "source": "https://www.thekeyword.co/",
+   "date": "2026-11-29T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "India’s Pet-Care Market Is Moving Beyond Products. Is The Ecosystem Ready?",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWG8zNDVfZnhrdFVZZDZxVmZFUlVwYVBRRWxZemVVR1lsZWRuOTVib0w4Wno3VjhZV0tMb0tMZUFXSjBwNGU3d19LbEI1eW90S00wV09pTGNjSnBzQW5pSzkxSFg0VzZkbnR2YlJVQVA2LThFSlAtcDFEellDU2p3d0dtaU9aMFhsYmdiVDVNUUhHSVdONFJhMmZRTkxyMGlfYTVLZVNXbEJmcjZJSGdHX1FqX29rTkZyQkFjcWJEdmrSAc4BQVVfeXFMTThWaFhoWXphQXRWX1ZiRDQ4VDdVSWtDdTI4alFlVUh4dlktMEJHZjZadFRoZUlkQVZuVmJ6MEFEZ05xbktrM2o2dUEyWlJsNTVBaldNMG93WHZZelZINVp0Z1lPcDZfLVMtWXk1aDBjVnA3RTU1aXcxZ2pxaHlzSzBXN1FWb0FUN2U2d2llMDhMTHFkWWRLZmdGM2NuS3NTbmxabVNRRTFqeUNtQmV5U0VQX0IydzdjMVRsbkdXUDVDV3hvU3lfbTJmaTloaUE?oc=5",
+   "source": "Outlook Business",
+   "date": "2026-11-28T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "These chilly, rainy nights were made for cuddling with an adoptable pet: Nov. 28-29",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY2Y3ZHVtNEIzczRBRWhVVWpOVnlGTUlqMnloNjctTjd3LWJyb3VNWTEybHVSN2txZjZBUUNrc2ZEMmxCeDhVcVEwaVBIby1sVmJlMnRZWUt4TGM2S3VNZ3hhZjVMU1VvdnVMeTJFT05La1g4R1hKemdwMUVOSWFKZUtQblBVUlVPNV9ub2FXblpkQnRwd3BLMUVGV1ktN1BsRGZ6ZWZ5WEFlb1JOby1ESElLR2RpTC1kV2pWWXB3?oc=5",
+   "source": "SILive.com",
+   "date": "2026-11-28T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "A global week for FinTech with 15 deals across 12 markets",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczFDbEdkTm5DUkdiemNpUlhJUW5ETUdBREpFUDJIYXJSYzc4YlFwbjB2Rk41UzJfeEhZVkw0U2FqU2QwWjl1aC1FcUkyTHFyaTNJLWVXY2NQUFJHT2JnR3VGLUdtcklJQUtJVDBFYXpsSEFZTWY4Nm9nbEJ0dlozV19nTmFuUnNaS284am5XczBibWZkdHpR?oc=5",
+   "source": "FinTech Global",
+   "date": "2026-11-27T16:37:12+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Royal Canin India Partners with PPAM and Brihad Veterinary Academy to Launch Milestone Animal Care Assistant Training Program",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSFdDSVlfSXhtX1dFdmtTbXluMkZtS2E1S3pjOVFHNUd5NmtrcF9fZ1RicU1GSWltSl9WWHlJbkpGSktsQWNKRnowclk5VkZZRFk1b2d4UFJ0OTgtMzN6dXRwM1lfU1lwb0VJTjhfRW5OOVpGY1lCMVBHcDFrQW11RnBSYXNNd2xaT3FyS2JYWk1oX2pHS2lTR1pYOHhLVnNqdDBXV0xQWVJ1TW9mMTNnYTZnVkwtc0Z0djhZNTVRbzhqTTdrODZPR3RNT1hlZGk3eVZwNzA5bXU0LW0xUXdRTDQ3TDd4TXVaXzFUcUZZQVdOTmg2UjVwTkVhRFlCTllLQV9V0gGIAkFVX3lxTFAyN0w5YU5XZk9ybjNwMzgycTAxUFUtTHYxY3luQ3lSQ2FhOFcweU82bVk0UUtlS3pOY3BzQXlkdEEtSTY1YWRTZUh3TjR5ak04Y2xzVTk5N2VhNGVIUzJ5NGw2c0FWbDVQUmtqNTRVSk9QUEdQMTZZcW41V1RLQTI0LXF6dHJtalRVdXlXVzN0M201X082VnNiakRVSFdKQ3dWMjFUdkl6WUJ1bUxNd1lYRjdtWVBjek5kT0NSVFBRcWl1VUR4Tzh0OWp0OVJEeVozQUZfalVZYV9XWU5KUTMwVFB1YVFWeXhZVmFZeUZ4dmFrbzNTNV9QQXphbWJQVlF5cG5ZRDFraQ?oc=5",
+   "source": "ThePrint",
+   "date": "2026-11-27T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Royal Canin"
+   ]
+  },
+  {
+   "title": "The 11 Best Dog Foods for Allergies of 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJNG04WGNEbXZneWxzd0ctNk1vazI5aXNNQmowNUpnVmJuWkEyalVJTF9ubU5BZ3BSSjQ5NDZFTmJrRG5PZ1JHZl94WXBYa1g0bElMQklENWxJMV9ET3Q5eWVvRXVSQmV1UFljMXNBZU16MDA?oc=5",
+   "source": "The Spruce Pets",
+   "date": "2026-11-27T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet insurance explained: What is covered and why claims may get rejected",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRmkxM0xmczdvSC0zT0hMZ0NhakFjQXhxWElOU3BaYWlLd3NxekY2Rjg4WHpDZExRdnhwbTlIWEVWVktFbFFvV2lJTGR3bDNWazM1VFo2Z2ZYVzhNSGd6aElzWlZBRzBJSENNWXpJZ3p4cXNYcWtSU1BudFFnWFhyZllRaHF1OEVXT0xhTVRWZmFlMGczbWc5THpoaDdWeG1wdVBuVzNiZTJ6QXcyOElNMHhNOGpicERFN29oMFFrcXpmSlBNejljU25jNW5nYm83aUFFWGd0dzJQX2xVSFgtWXhrMjnSAeoBQVVfeXFMUEVKMWtWMGowU0htd1JUMWhEY2xCSnlhd1ZtRUJ1Mkh4NWxXRE1CRGM2LUNLX0VDY1hFV2JINHBacWlISWVVX3IxU3NhelR5MHlLRVN4QTU1NjNOUURJNktfVjZyZFNpMVBjMWdHSWhVOVNJU0ZfZC03ZGhXWTdrdmk1RDA5WnZwVnRoUG93bkE4WEkwNm1lOGN3RENrQWc2UzgtVkZxeUVqNDdLYzdwcTVwUDlRZFlad0xyRGlmYkozei1YaXQ3Q095SkdvbWZEaDVGMkgxYW5vczg2dTZyNGJ6elVUVHFxRUtn?oc=5",
+   "source": "Business Standard",
+   "date": "2026-11-27T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina docuseries earns three Daytime Emmy Awards",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUFieVF0dTFzX3NleTF5SU9ZZF9XaDRPNG5wbVNKRW40b2hLMjk3a2tCLTdMN3RRNGFNMkpDdXBVMi13QlFlYWxVUC1CNEVfeDFGTDE4dmVENVBfSUtwNndlQXFsdTJjSER2SXhLeHA2VUYtYUlxeWFDMHFQZ2NqS0NPZWZOX2RlS0UzQWhmZExYQ2ZMdU1iYTh2cjJKN2M?oc=5",
+   "source": "Pet Food Processing",
+   "date": "2026-11-26T13:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "The maker of M&Ms is earning big money keeping pets healthy",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmdydWhERzVYaWpZRkd2SVdVSU12OXdhcWdDQnRoams3c2ZRYVdCMUt4NHFIZy12MlEtLTJRV01pc0szRnJKQ0RCam1kM0J6bXB2VDhKS29KWm9WRGxMWjNnUVNCSWRVd3dLXzBrMTBCZXJHSjR4OWI4SFZwOGdOU2xzaDdybGw0YnNvcENBTDlNMk5yTGVINzdVa2FQTkZUT1hvRjJPN2NpWW8?oc=5",
+   "source": "The Economist",
+   "date": "2026-11-26T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina vs. Pedigree Dog Food: 2026 Comparison, Pros & Cons",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xVm42NldZS0tJVlFJc1Ayc0U4QVNNNW4wT0FPZEYxT2x1WnBQcjUzUXZtLVBYWWRPS0dDM2FLSXFINXpEdXJ6Y09aVTk0MGk2TllfamRQX2s0X29XZ0MtRld4TVB6aEJpaGVqSzVZbVhTOFB0?oc=5",
+   "source": "Dogster",
+   "date": "2026-11-26T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Pedigree",
+    "Purina"
+   ]
+  },
+  {
+   "title": "{Funding Alert} GIVA Raises Rs 90 Cr as India's Organised Jewellery Retail Market Grows",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWjRlT2tEMHdVZkhibUVMa3pQSk1lNmhTdUtQSW16TW84V2FjWVpkTkp0QmxtLW00VHdpdEVCb1YybDZfLXlLVXdUb0tMSThMTWF5SW4wVlpjLUs4M2lKVmY0SXZaZXlWQjMycFVjWjQ5a3hBaUtYUXdsTUdpeVlIbnE5Q2pzUDk1T3RGUm1laUxrZHNtVWhYSVZIekUzd3I3RWNnNUF5eHowNU1PTFMtZm00V24xRGIt?oc=5",
+   "source": "Indian Retailer",
+   "date": "2026-11-26T08:00:00+00:00",
+   "tags": [
+    "funding"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "FSSAI collects packaged drinking water samples for quality checks; action not for creating panic: CEO",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxORU9odm96UmVORGQ3d0hoeGNKLUxTQjY5c1JPOVRmSVFRYnYwRWJ3YTFEdG9CeTJfRm1RRS1iUU5kSGxhUkhDN1JKeGZCSEoxaHJ6SkFEWHZMaDFCdUZXU2NOVHdJNXJRanpsMGFRS0ItdEE0TWNtei15VXZmZUh5ZkxLMkRfNm1fTUFYVFMwY1hTN3IxR0RSLW5qNmhhZ1BVMWRlN29YelZibjRuMk1LZk80YXFjWWRtS3NMdk9aN1ZGand3elJiSU91YUpQMUxZaEhJRXpZbFBMcEZ3N3BRdmFfU05CMV9heVdFcEVDenIxaTFWR0RLdzQyRklISzQ3RUE0X29Qc2l2bkZ3YWhIc1hTXzd4M1hKMUNYVlFLSF9ZNmZoZFQ2U3BvVlJqMW9pMHZwdjNn0gG7AkFVX3lxTE83QW1MWE9WalFZWFZvR295RlkxS3pYY2ZQUmhlS3Y0WlpIY3Z3NWlQc2VTU0gzWnY2SnhfRE5JZ01GeFVUUl9fbjl1aldZVVBYbjVFcXVPOXl4eDYwMFlYX2wxcWYwckFQZmpkSDROR01sNWtFRXdOU2Vxa0lGSC1SQlRMWHRIOGU4cUcyRkNFMXFxOFFUU2tiN0FiUVdYZ3IyZGRkdXlsWm5aTXFYWk9LMjBfNExxY3VueUhueGtHeHdrNGQ5ekJBTTlPMTdseEs2WUV2cnp0WUtzWjZOZzFvOERHS3lyTVh5N21DQktyQjJFYzFHS2w1NEZzdE9KRms0Ym5qNkh2TGxpUTF1YTJNd196MlR2c1BEYWhMbXVHVWI3RlpUS1BEbE0yMlVsVExIbFliUU90Qlhlbw?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-26T08:00:00+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Snuggles, Wipro Consumer Care’s Premium Pet Nutrition Brand, Enters Pune",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmlDOTB0WjhfRmhQb0VVZUd4NVZBcndCNXdvdjRSZ09HUUpITUlyQldSU1g3b0daZjBEbXJGQzNlZldaX2t2ZE5vQ2VkSzVLS3phcFpDck1FRGdSbmxUekM5M0NOWWpjemRXTUFiQ2VGMGtaeGlfOGRXUUxrVV9NTTdDeVcwYnNPNGFpNnFrbGN5QktSLTVJUW1hUTNvZw?oc=5",
+   "source": "Punekar News",
+   "date": "2026-11-25T15:04:20+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Snuggles"
+   ]
+  },
+  {
+   "title": "Purina Dog Chow joins 100th Macy’s Thanksgiving Day Parade",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNVo4WXhsY3VTOXpKVVo5Ykgydl9FcURPVnVoMFlVM2hsWkNBYm01eDBnNE9VSTFrSjRkSnpLeExZSURtRWpOX1dHTjJBeXF6Q0E2OXBMM2xBTWFnaXdGUWJ2VXZmdjAxWHB2ZTIwU01ZSEU5ZmVieVhoajdyd24xZFdFcjNYeXN3UHBZdXdQbGtGNkZ3cU56U3htOXlpX29ZU2RrZGNYQ0UzZw?oc=5",
+   "source": "Pet Food Processing",
+   "date": "2026-11-25T13:20:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Are Bengal Cats Illegal in Some States? 2026 Update",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fN0JobWdJNlRSQnlJcjE0TEhXdF90X1dEZkl4Sjh0ckc4SzZ2M3NDLTloUlBBdjdhZEQ5dUN5WmJBZ3Nkalk3YjVwSnNFYkZHbHdSb2JBWVRJajJZcDJubFR1QjBJbDQtdzFoMnBTZ2xWR20tLU5zU2JQTkdUQQ?oc=5",
+   "source": "Catster",
+   "date": "2026-11-25T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "How Much Do Tuxedo Cats Cost? 2026 Price Guide",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHWUtKNjJyVjFWbWlLRkFBS0NfZHVTQ3NwdTgxZ05XNkF1b2ROdzFhMzczTTRLc0JINVNPMERhSGFxMlY2bldmQjl6dUU2OGNzOXd3RXBHZ0pTM1JfT05mM0RiT0x2RTNEUURfOWxCSEs?oc=5",
+   "source": "Catster",
+   "date": "2026-11-25T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Clinic Center: UC Davis launches translational brain tumor center linking veterinary and human medicine, Purina Pro Plan opens veterinary student wellness center at Utah State University, and more",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNRlFFRFFkd19zLVRReV9hd3RIVWtpOFdXYlVhb2Nia1c4NnVhRFFDZEJ4SnRoczFNNktXVThJU193Z2FRUDlpT1NmOE8xcEtXcEhiZFBWV09wUC1zeHp3b1RYZU0wMHk4TXNzWW1mQ1FqOVFZbUJPQWFKUjFON2plZDZnNHhLVllOZ0haNkRvLXZ4R0wxVDRRX3dDeEFaMWlPZVhFTVRSNXNJVklWSm14d2JDc1VNcVRwTmV0Q055OTViUGZEaW1VLXdlTHU5WDRfUS13OUVOalNUbnJmVC1oWE1nS3d0UFR2Umdqa3QyN2ZkRXN4dkt6MXhqbDUzTTJTTFlrVW5VX2YtQnpxZVk2cENZMWNjay1WQ1M0YzUtb0g5QWlhSWFGY043Szd2Wk1hdmt2RklWX0xlN2Zwa0FvbHhOaw?oc=5",
+   "source": "DVM360",
+   "date": "2026-11-25T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Parag Milk Foods opens 53,837 sq ft distribution hub in Bhiwandi",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZjROWF9xeE9LOF9nMmliVFpHOXJzT3pQVmVmX0tvSlBrUTNjNHduaVc1U1JmQkF0TWNWVW1RLXprdlBGLUY5RW5qNFVYdUFCdk41Q2d4Rm5oR1FDWWpBZ19iV2d0T2p6dXhNQVZyMEFXcHRxOG1rd2MzaC1sS0Rydkktdzh5UUVhd3U0R2pZR2xtVnhFQ1JFNVphZmZTT1pHOGs0WTdOME0xRDQ2U3J1WnRKalpucEhxZnI3eWMwcVFQVHdhY3BmRlRzODRYTUxHcVZSR0VxNWkxeHEtcTBINE1FM01tUko3YVNhVnF3eno4LVliWWFabmVEMU0yaWQycnpSVF9R0gGLAkFVX3lxTFAzTG5EdHI0VlZYNHM3S0NseEM2WG13WnZMTTI5NTJIbm1wN2E4NXl1U090cjdtbktoZk9ZMV9LMjlZMV9qdFg5V0dGemVhYkZQNHBpakw3X1p5RlpvN1pUd0hyRmFSUmVUSlRBVVVseC1QZGRSWWdPalZhMnRDa0M2N0MxYkhWXzg2Qk02RGItajFnTGVsUFBKMzFrNGkzOWxfYWhNWFZObnEySnBZZTE4MzZfVEs0LTR3VVhGYzFiZ25GeVVrVVlGRUwzSDVGWlNLVEg5Z29Jdzc5b0UtTjV3ZHdIa2tNd3FfWHhibFV4c09xTkRCNkNpVzd6Mlg1VV9tSGl1V2RqOXNtYw?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-25T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "California-Based Sugar Paws Launches Six Sweetly Scented Dog Shampoos and Coat Sprays",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTzBnU3FKcTRnQTdwNkFHem15RmpMNlF0Z0FXTE1UUE5TOWVVWjBwU3g0eTFhSG9ZMTZrbUIySU1ZaVdONEd0TlVuWUhOV3huUUF6cmtOakZIdWVDa2s3dl9WTzJsNndfMG5vX2UwM3hZckh3a1NlOUhIUjd2a0RzVUVwMUF1a0QwV1RIdDdfOA?oc=5",
+   "source": "Pet Age",
+   "date": "2026-11-24T19:09:41+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "SMARTIES™ APAC 2026 News and Updates",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JNllqLTEtSlA2eFZtTzRPYm5nMTBuMnNZdVFrU2NKVEx6WkQzODVPNml5N2hLU0t3VTk0SWpycVlXNl9GbTZ6dg?oc=5",
+   "source": "Adgully",
+   "date": "2026-11-24T14:11:15+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina ships 600,000 pounds of food to shelters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3VoNnhpR2RYSS0tWHpRSi04dTJmY1BOelkzSTE1cDdpWnY5MWRvVU1RLU9YdzRkclBJblFWTlZ1cEdoVmc1amFmdFJzYTRMN0UxbVBJeU5XeVdSYzE5VmN2SksxSENsVnItWWtEeDNkNVoyeHcyWjNQQzRDeHEwM2JwU09mSjBBUndnQlVYQm42YXo1eGlXX3lraDJIdG8xR3hrNEticlZuNjdCanVBbnZtdk5temJ4dXR3aTRVZlg?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-24T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Veterinarians call for evidence-based approach in wake of Beneful lawsuit",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHlTQ2pXYlNFQnhMMWtCSkU5RVFEa05vTEI1QWY5MVdBMFhVS1VUWUVCT3d4eEdzeFhjOW5SdmdOZGdfZGd0emlUNDhxWFZ4a01qYmtnbVpjaDdxMmRwTHdhTlpkb0lXUFB1SDJiY3lWZjgyS0YtaVVKV3VsNzZwSUhnaEIyM3ZFeHh4MDVSV29zYmRr?oc=5",
+   "source": "DVM360",
+   "date": "2026-11-24T08:00:00+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pets are family now - How much does a pet really cost in India? The real monthly bill (₹2,000 to ₹20,000+)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSFpmYjE0VjNuN2hqcDhoYVZjY2o1VDJQckR0RnkzdXRzT183Z0VfX2tSODNFd2U0MW9ad1FsUldjczhvMzV2SWxhTXptV295WEtGdUF4TmZJNWJrTDA5RmNGRGpfeGp0bWEyeVY2WWRnZDJ6RWt0a2NsR0ZfWkF6Tll1bWpLdElpY0NUdjg0Z0duLXdsa09HRzVEQlNZOC1zQVAyR3poZHhLaHZtT0k2LUUyOGVqT1lVUFlaM3FrWkhrd0NoYWwyTVRpLVhpNno5SEF5Yg?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-11-24T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Food eats up half the budget - How much does a pet really cost in India? The real monthly bill (₹2,000 to ₹20,000+)",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV1dJdmlkSlBFVkluQTBjNVpGYlZDMlY2dXRDZVF2bjdVS3JXRU5scHRTbUV5WkRmakpILVlsZ0lISERVLXZtalZvQnZQeVFQVmMzRzJZaW9ENm1sckF6bXdSdjRnZUlFNTdVYVVqdG1qdXhKM3JwZ0hvMVh1YmFnTmhLdVNtN0hXbnNsUXJKbVhrYkVvT0NDU1ZKYS15RldzaWMxN1pEckFKaFI3Z0FWVzJSYXVKZUtTZFlpYkJ4YlJLRXBqTXhmTFVibjVBc0Rhdk5LTTVFZzVmSzNSdUhuQQ?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-11-24T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "The boom in numbers - How much does a pet really cost in India? The real monthly bill (₹2,000 to ₹20,000+)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQjg1dHlyQkx2dm9zTzB3TEw5b2trT3V5bV9xM2pqWXBGcjFsekprZVlpX0Z6NVNRaDM4MHprcFJ5SjM2ZEEyR3NlSjhIS1NUSEpfbVA2VlBCZUJucWp5cWtzOVRucmlzb1phLW9ZUzhFcmZ4N1I5RjhLc19nOHRsWE9qUHJOZnpUamgtUXZib0dreFpUUFJBNndMQ3pQcUIyYmRGcEJZelV2QVE0Q1B5MmVJeEZZdnBIT3RkMUpJY0tweXROenM2QW5QZG1ER2gtcXhBbw?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-11-24T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Where pet care is headed next - How much does a pet really cost in India? The real monthly bill (₹2,000 to ₹20,000+)",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNURGN3k0Vm14THBHS2oyLXFaQU9MTVVNQkYtbmRBVHF5ZlZyZUZ4RzJ2UVRhT2dTMnlQcFJOMUROUXVzOURhVEVsU3g1bjNzQXVVeFBaWFZzdFBNNERhM2RDdlFDYTBHVXJSdFlfdFBjZGVDUGI4VDd0RHctV2w0Tm5aNDgxUVNOODdKMnBQV0d4b19idnQzdGw3eG4tdHRsblFodjJuNktpMG01eExtVzZVMzlhcGEyT1ROY21GWEVJSFZaLWR0THhhRmxZbjNYOVN2ZU5oTXM1SmliX01OWjh3?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-11-24T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina research identifies adoption barriers of regenerative agriculture for young farmers",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVVkycThKWndSRks5RjB4MlJoSmF6a3F0c1JiWnlGNE9DTUlFbFdjcnFienBrQ2UxaXlXeVB2ckQ1UFBZOXJIN01uQnBJOXhZRGVyTU9sQ1g4OG9ScUk3WG5SYURfVUFXeHA5UVF3ZlloMHZTQjJZRzVXa3VpdWNnbjVkMEhZbTZkUWRLdG9Qem9iNWM3WUExNnZfdXdXTnVFcXV5WHQtZXZrTHhVWktidnZZWnY4akRxVXFMcVAyQ0NhRTVSeHdPbWZHTHRhQVIybFVTTWh3?oc=5",
+   "source": "Pet Food Processing",
+   "date": "2026-11-23T13:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Dog Food Market Size, Share | Forecast Report [2026-2034]",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjeWt2R3JCZzBHY0l3dzBYSFFCRVQybFV1dTFOck9zUldoclBTNk9YRDUxMURZZ0w0VDUxbFhQOFp6U1RpZTViWmM2OFJvVy1JMHBOUVVjUFZhSkVxUWN4c0lQYnJUVVVBa3F6eTNaVQ?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-23T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina Delivers Millions of Meals, Brings People and Pets Together This Thanksgiving",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMWRRaUNSM21Hb0VqS3JWMTRWZGNpMkZxQk5salJNNlhCZllTUmlMQUxQcVNxR3g0eWZkNE5oZWN4X0NNaVliUF9tdl82akhqcVJZSkxMcDhjVzJuYjJaWWVKY1pnLUJ2S3dHUDZ0QlZxUnBRVnlCWXlWRDRoaE5rMlg3S2FXcE1DU2VNYjZZTFVudGdoelJtYkVDWUl4UVFxaDRyZEgzSVhFS3VhWEZ3RktMUW5faENCNVVNaUxDbkhHTzEwaGlmbndpRWV6bmp5T1ZQSnl3?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-11-23T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Meet the jury behind the TOI Bharat Makers Awards 2027: Leaders from diverse fields to recognise India's",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQd0NtNXpiYkpKd3lPT19UbnRMR1pUMVAxdzBPdmdaV1pmbFZMckhrYXRLMHNsWG1LanRzdGEtMGxMWkJLVU0wSzFyUHduMmlWTGJ0cGFKWkFYVkVsODl3WVpCcUNFVnpuY0RtazBTUkp6WUxqbHZSOThEWEVtN0hEb3JaWHdnOWluSENseEFlWWxtSUVJVndDQ05telBIa3BiVUU3cWViMU83c05TcGRHckFUQWEtNWR1YWY3cm9EQmNUUFdrMUZ2SWhnNHVxS2NnblptaDRZU09qUWxnV0NIVjVxYldWU1NXZV9aSndMVmRXTnhmX05tTWRLWklWT0FVa202WFVCeThxUTV4RWJGR2tRWjNOZlFCdjYtbjN6WnJLbTky0gGqAkFVX3lxTE9Ta0U4RnFIdWlEQnRGY0l2MTBueENvNHFqMFlvaTkxS2RraXA5dG9DZjk1V0gtLUtaNUJBbkl5RWJBZHFKbkZqY0RDUGNBem4wa3RhR2RUWG1LTFdvVC1CazlqZU1DUms5R3Z4b18tLXhiYlR4bEpKZU5feVYtS1NDdVFzX056dGJ3emtfNFhmbzJEcWxGRHBqUXFJV0xPdUctQmQ2bm55cnRUbGVTbU55dkhkZ2lpd25WRnRHdXpWeWNwMkJ0aG1rQWxtY3FLYlpramlENm04NlRaaUktaVJ5UWIwbFdRSzBQRWZnNEdUcE5uRWY5amhOSWFVZ0t2WTdudERtMnA5dnBsaWFmaWd0QjdrSnlTXzMwS2FNaHdaSnZTOEN3TWl5UkE?oc=5",
+   "source": "The Times of India",
+   "date": "2026-11-23T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet Care Market Size, Share | Industry Report [2026-2034]",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55R2tqMXZnREZMazRveGZwZW1Bc3BaWXliYm43eXZITUxIYlJTVTJpZUtrZjFyeFNBY085WkF3Q2dUUHJWMVRTNllWN0NLa0wwMjBpOGVxZUFXcDZOYVV2elhCMjhrek9rMFJlZnN6VQ?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-23T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet Food Market Size, Share, Trends | Growth Analysis [2034]",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLVZkcWJvZHZuMjlleWhIUWdxWG9MS1NnTF9DNXBnTW1MdHdmWkEyVHVyaHB2aTVPUUd2M0R6VWk0MG9ha2ZwNVJsRF9ScmsydU5RaUFtWnI1c2RhSERnNm1mV0JFTkdvLWhZVzcxRlp1eS1GNjhSUVFTMjlpaVZsZ1JiM1ZxZw?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-23T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Bisleri says packaged drinking water safe, claims referral lab found bromate within prescribed limit",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQaXRpSjNodFBGeF9ORGFMbFo4ODdLM1R6TWZKSW43dGk3Y3c2VEYwODVRcWpYTUZVbDYzNks2ZDUxMGJhRHpzZzNzZ29GVGMzZFllaEc4czdKbjl2VWdpRnpZOWRKb2Vndzg1ZHNpWW9sd3pkYjVPLVJ0VnFfWXotQkhoalMzUmZBSVVSek1JTThwRmRJTzlJYnl1V2VyRk9zYkFRclN3c2tmTXF3SkVONE9EaG1QbWVjTkR6dWJXdHMtRWFZQXQ2TGpiWmJJb0F0NWs3ZWVyUGxYN0Z4NDFkWVhITUZ4R3Vac0pGdXNtbnBxMTA0T0NkYTR0V296blJRNnF4STBpMWVLWnFBVnVJUWY1SkxhV0JISlA4U3BKLWV3Nk9kVFlSQm9QbmY2NEZjMnZlUERn0gG7AkFVX3lxTFBHam9MNjlHczJqdTFFWFRBVklZWHpOYUdkZjNqZ0trOEJDbERFbVE1QkEzNUJ0Rk1BYTkxb1pQNDA4Z1hjamEzVmVXVld0cXhvQllxdUJLUkZTNDNLWm8xUURfOE9PWjBFN3YzalZPV2JIVm84ZDJOV2hkRnN0X2RLbmNYbldtN0tNamJ6STZONzFscDkyYUNneExWd1E1UFU3U0xCUHFVbE54eHBaOG9HSUFRM01tTm1MNzBxcEgyRlN3RGJFU0VueUtNQXVfa29wUW5Pc3VVZ2dKbDVRSENQMnlyR3BGd0hySGJZN1RSdzBYakdjckdsR1AxYXV5alYzRXVzcGp4NGJkVkUwNDNoa1dXQjBLeXRES28tSEVndktPX0ltRzR4UlJnc00yWC1oMjRGVWhKek42VQ?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-23T06:42:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "American Kennel Club | Registration, Breeds, Rules & Shows",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUY1NUbHU1b3NoT08xTzE3TDBWOXoyOUVJVk84TUt4b0RKV1ZFT0NKcVpBRVFJOVlaa0ozZXJtQXFOQnhzQW9tQTBKS1RzRzlmZlNsbFBDTEpUdFZrc1ctLS1uQQ?oc=5",
+   "source": "Britannica",
+   "date": "2026-11-22T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "What’s the Most Popular Dog Breed in the U.S.? | Top 10, French Bulldog, Photos, & Facts",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UcVhieUk4cnpYa1REdV9ObEhmSDFPRVVRR1I5eGZMekhMRW5Vc0Vla3VyeWFrYzVrSUd5R2FSWVFPaTltd3NHSUszT2hMbXYyYVd6MV9kNGVPSnV3U0ZWN0hqYTRnLWEtWUt5WTBBZTNIWEt3?oc=5",
+   "source": "Britannica",
+   "date": "2026-11-21T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Rhodesian Ridgeback Price: Here’s How Much They Cost in 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBcHdEMlFqNHQ0Y2NIaGU5UjhCb18ydk9JSDl4RHRzdTRONXgwRG5kWHBDSUV0bFlRamxCWlN2LS1oNTNRMlByTUJubFkzXzBuVWRCZTlBZ2hsNVYzTV9vdGNQd1g3T0VvMXdr?oc=5",
+   "source": "Dogster",
+   "date": "2026-11-21T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "10 Best Cat Foods for Constipation In 2026 – Reviews & Top Picks",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CZ2lkNFJzcXJzaEVrTkxYWHB3d0szWDByYmUwUzJrRV90ZmVNR3UtUWhmRTZ1QURaVTBYeEwtdElra2RCbmJsa2NtTDZHcGtGZ1RIVlV6MmhyUXFqVk44a1pGWkZQcWlpNTRPTEctbkdtQXJSdHNr?oc=5",
+   "source": "Catster",
+   "date": "2026-11-21T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina Beyond Cat Food Review in 2026: Recalls, Pros & Cons",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YRHRGdy12YUlPelhIbXdrSlVLT0w4X29rQnBEUF9nbFpLV0NIT2F1eUYzVXhlR2ItQkpmS1RhbTF0TUlLWnU5WHhtdUF3cHlxbkdhUGUzV0lEMVdOWEs2b1h6S2dkeEtpajNEWDRXNlBKQQ?oc=5",
+   "source": "Catster",
+   "date": "2026-11-21T08:00:00+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "IAMS vs Purina Cat Food: Our 2026 In-Depth Comparison",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lek8zOFlCQVMxdVRiOTUzYk1oNzR0RExydnRjd0M5dk14SE9kSWJ6YkdWak0wZGZUT3EtX2pCQnZaVkhhVjl6akltZmExNW51M1F3aVBJX2FfaTMtQ1JGbjRUVWJYOGRlS2huOTVNNUg2cXc?oc=5",
+   "source": "Catster",
+   "date": "2026-11-21T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Not just extra fluff",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUdNb0RLMlpzY3RMbUhYeGh5UXBMS2hZU2ZpdXVPTmlmdmZZYklwWWRQSWF6Uzc5cHVsaHpVY1VRZXZfWEdvenR5R2xyTUlvRnZNMllmUk9GSlRJOWFOWFd3SWI3aTlfYXRJNTVCNTA0TlJ6TnNDMTFOcnpvUUdIU0hpTzdrUFJuM3fSAZABQVVfeXFMUDhkWF8xc1pCcU4wOE50a0c1aVBWUFZrU1NCeEJyTGtHZFBLQ0oxMzFWMVo4QU16bEFVbGJTTU1LM0FSbThIaUVUeHhZYjEzZmkyQXNkNGhKSjB3aU9CSnF6bTBENm9LdnFSZnltYWY4dW9kVlBqemM0amotT0JZZHBwQUVwZUljNVg2cmw0UXNQ?oc=5",
+   "source": "The Financial Express",
+   "date": "2026-11-21T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Earnings call transcript: Avanti Feeds Q2 2026 misses profit forecasts as margins shrink",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSXZsS0UzbWQ4TEdzVVBTOVhVRGFBZkF6U3NORWRHVC1VMzdiUzhJM1ZpZUdSaVZYRG5ocFE0Vkc0Z3dSQ0g4aTBhZV9DTVV0cEJ2aXFma2xxMmhGXzE2OFVjYUZOaXNkTTdNTUZYVmJlaHNObHNYOERCTFZfTU9uYnlRQ3hQMk5EM2Rfa3Y2LVNYaVNxanJiZHlYRXlYN3Y2MEpYZ1Y0RDZyaU5JMlNtaWZQTXhxTEtCZ0hfNl8zYzhmNXppa1RORVhtNXBLVFRrVEJVVDllU183VjdYY0ZlN3V3?oc=5",
+   "source": "Investing.com UK",
+   "date": "2026-11-20T12:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars invests in recyclable pouch production for pet food",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzB0cmVkSEdweVY5LVUtVko2SW1mUFNWZTNVZEVyMTJITG45Z1o0TFJUdFBLeW1xMF9qV0Exak1QVUI5a3VSWThkc0QxNUNFRUJ5STVYMVZlSTJ0bWlJamRYQUVOaW1BRGI5RmRQQ2dvVGFpczFPX0xMNzFSV3pWTzh0UkJxYmRUZUdKZlM0eWs1eDlqbFZHN0l6TnBWLXFpRS1yMlhoeVdzcVJs?oc=5",
+   "source": "Packaging Strategies",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Keeping dogs with families when money is tight",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTXJBSG5BZWhLcERLcGt5ZTVlWFc3VzdCMGpfNTdLbGE3UkhmTkRhNUtoTWZKaExXZDFHT3FzZWZVWDVRZDROZDlEX1QxeUFnTmZOcHJTSTc2NkZjczNGd3RZbWpxeDlXbmJua0FoU3FtT2V3UzNJUDdEckVNVk1HT2xCdjV0QWlJOWZXZWx4NGlQeHJ5aDVWYldDRlBOSjdqR3AyVy1TN25YOTltT1RLaWZGa0xZYjc5NTJtUnBJWWtkWGtJSFE3OTNVUEdWNU14bjZZZkRJVmJwNklVWFh0bzlsYkN0ZlV0b2JsYQ?oc=5",
+   "source": "The Record",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Persian cats looking for homes amidst rise in ‘designer’ breeds in RSPCA care",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYjgzWHpHblFzTEZvbThaczFWb0gyWVJkXzJyLVlDd2VpeUUzTjBVU2ptQlFUbDJ5djlDMlFIejRRQUZNZXhJU0hMdVZNMVo0Y2hOUEZkUjRvWjJFM2R3WDVjRmhsdVZ6bGduWUoyUzU4cy1pN1FrVXlrcGhqeENYX2d5ZVhFbTR1VzBaRnRUZTEyNmxPQ2NzSHRCZnI3NlBsVm1IODViLTVqVDJw?oc=5",
+   "source": "Companion Life",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "4health vs Purina Pro Plan Dog Food: 2026 Comparison, Pros & Cons",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaWgxYzVYcGpHYXhQS2pLb3JwYzF4cFUyNU5XVm5GVXFzbENxQXhieEJqVVE2QnM0S3ZHNFZCUXlJVmVaTVhCZ3RHUk5FZHpyMTM2aFpnNUtkODZORUxPdkFuR3lDdGtZcnFpbC1JR0xyVHB1Q3RKRFNxYkR1U2s?oc=5",
+   "source": "Dogster",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Amazon introduces an AI tool for creating promotional videos",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTjBWemRUMm1aVE1xNzVESmVOUjhnLVJfejdVN2pheFJnejd1V1JYQXlobE5yNXhyZTVMUkpZQmFVbGxKbzJWMDhHQWQ4ZXpqQ0VjeTE0V0tTZ1ZrdUMyM1pxQ09SOWRvQVN1LWxmR2pqTl90ZG9jX0pjdkMtRm1aSlU5YV9qTFgzT2Rma2dsaFVUaTBBRWc?oc=5",
+   "source": "www.thekeyword.co",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [
+    "launch",
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "RAWZ donates over $93,000 in senior cat food",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUFIbGozeWpJOHpnYjlTZHQtclpiUlJ2ckhNWDRSZzZDWXNUWkZSX0tuVWFVQ29NUTJSd256Mk5XaE5yM2doS3YyOXFNNFY2LW5kMzJOYWVfRkJPaXpiakZvMTdOZkNVaWRJSjFhQnJuV0MtUmVFQlRZOWlfYW5iWENlZXZNc0l2V3NMdzVNVHRHdm1LQWl2TmJRdXlFa2xRNjBVSFR1ME9tbFgzMTZCd3FMUi03MjlPUmNZ?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Attami Claytech Strengthens Bentonite Cat Litter Manufacturing and Bulk Supply for India's Expanding Pet Care Industry",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOczJ2elZRendpbHdZNGtleW5hN2xLRUVpOWIwcjk0OExQY1pJY3NUNVptVy1HZlVPSVdub3M4Sld3MkxYVnd1ZE94cG9ZUnpyMjF0bFl5Vi16NW0ycmo1c2NJTmQ3RXd0ajdtdnU5TThLYVNqa2hhX0dvMGtOSmxuU21KaVQ4T0NYby1uRXVqQnRieGkyUXp4bnRUTk9IdnpxZG5RS3ZRNTlRZUl4NTdSVU9LejBtazczNGctX2NYdHNmNzUzbk9RUFczU0JzSGlCbmFOZ0JjaGo2ZlFFTmRhb01kMmdweG4wdk1yWjFpOFRndw?oc=5",
+   "source": "Issuewire",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "14 High-Demand Jobs in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CY3N3aWU2VDY4c1dxSGNXT21qUTYtQlR6eG9ZZjAzN1hhX1MtMUVjYkxpVVBCQXhFNC1YWl8wRnd0QlVJOWxJOGdzV3ZCQWpodjhTZDFIZzR5R25FZkpR?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-20T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars and PEDIGREE® Rally Dog Lovers for Run for Dog 2026 to Support Stray Dogs",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakxwNEhocVlXMXZCazdnbGFyajNOSGRweTQweG1MNXZ2d0swalYxbTdQWnc5cHFkWjV4SDVQWVFEcWJoLTRSeTNDV25JVDh2WW5ENUItNlA5RXNzMHNHSzFTcUVmMGFuWlQ0NEpPSVM4MnJRZGlTM0dXZEpoeFlfOTA0OFh5TmFDOUZ1UTV4MzgzdXd1ZUhWaHRVWmY2REhEckJsSmJBejJqelVsNnFtLVlXeUltVjQ4cnZjVVpXbjJTMHc?oc=5",
+   "source": "Bangkok Post",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Pedigree"
+   ]
+  },
+  {
+   "title": "Mars taps Andres-Luna to lead Science & Diagnostics",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONnpWLTl0Mm5UMHd2dy03NktEQnJTM0F0T0tzQnRPNk9BWG5RWlI0dWdKRHFaZF9JZC1FWlhFcFMzd0NKazBGTEFxRndOTHlHeGRqN19wd05SRXkyTm9RenNVbXgxTC1RanJGMl9SaTRfVmtKZEJCYWViLWR3RTRBbXBpcWFNX2ZLeHMzc0tJOUNtV1VfY1NONFlYY1FnTDVmTXFkS2RoVUJoV2dDc0Z1SGRLT2hMVndfOHJweGJMbmNlR2c?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars names Carlos Andres-Luna President of Mars Science & Diagnostics",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU3dJR3VFQlJ5ajFLRDFod3gxOWNfQjlRWGtkMWFxcUcwTDktWVA1WHU4NWIxcVYwRURpd20zSXR2U1NtbmYyUTlVdUhvZEFmZy1LRktoLVFpM2k2VUdOMmVsQVd5VkdIODctUGJQY0R3YXRrcFI5eWkxcml5RTJRY09YbDJmYnUzeklMbmFBbmpvZnV3cHUxeVlCM2h4ZGVrcU1Ma2RIMTJ5ZFhlSGtfdHg2dWJXdHJwRUpxbUFXMmdZZGZPY3RF?oc=5",
+   "source": "Mars, Incorporated",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina grows while other Nestlé categories slow down: the pet business increases by 5.3%, outperforming coffee and nutrition",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTjJ0NGFKaW11bDk3LW1qMGg1MDU1SXpJbThLa0dFcUxvSEMya0ktUUhpWVIxQUZkb0pLbzJsTVI3c3RBM1hreG5HRnUwZ3FpN2xxZ2tDekdVZTUxV2Uxa0dNbGZVN2taMUtSNzBzN1VaWlV2VDRlWHFfYlE4WFluclhTLUtvSi1XTTZONXpyVEpMcHJ5NXdBRWZ6aDZ2OUhlLXJrRlFvMWFlT01ZdjJjRkoxdXc1OHhvMHI3cTVlV0t1Vks0MDRVRVloeGNkbksxdktKb1R6enpnd3JuX2o0?oc=5",
+   "source": "Revista Merca2.0",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Purina, Petfinder offer 30,000 free bags to shelters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1lZZHVsSTlmVXVJaEZFUzVNU1Jzajk4MFdJVGlaNUoxS1A5c3A2d0syTDkydWEzOEgwS3FXckRDSmtHcDJqNXFTVGR4RTN4eVIyQVlRclduckY2eFpDOUo3QTktcmhWVWJlMzNaMVliSGFfZmJza0pxSERRTGp0SlM1UmxnQkRzV0tJQTdMYWlBVHZ3VjNQSUZQOGJGUi1mdmZFc29pdjFWZy1UQ2xKQWVVVXJkdGV2ZVFUc0k4QTdzekg1MHc?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Petfinder Donates 300 Bags of Purina Pro Plan to a New Jersey Shelter to Launch Its 30th Anniversary Giving Tuesday Campaign",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZWlKcFlyblhnSkJ6VldWUzVMZDNLVERpdTI2bURPNnA4bFRGLVprRWR6ODktdXR2M19ESUZFc1VOcFFlSm9jQmtjSEdtMWY3UGtXVHJZS0o5alB6SzhIaktEVFFBQXZWbFBUcWk0di1vcnJFdmlzTk5yUGdYNnpabXlpNlBFaGZhNzBGeF9fNWx1N19CMDhwSmlCZjdiTjNYX3ppZ1lUeEc1c1RtVlQzcURBSmJkb2hYeWVNUGJKUzc2UkFSd2cyZkRjNkkwSXFodDhOb1IzZVhkVmE4TDNIQmRkUVJ3b3V5ajdJZmRLUnFzYmtlWDMzRA?oc=5",
+   "source": "Purina US",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [
+    "launch",
+    "promotion"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Quick Commerce for D2C Brands: Growth in India",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13eGc4TlpQdjVEcGtWa1U0SzJHSFd4SGIwS0d0aDJzbVl2WG1IbFdDV0ZvQTluSk1NYVF3TGJQd1l3b3RHdnpRc053SkVwUlJFbEdFbGd3Rzk0RnNpUjBIaW9OYXdPWFFGS1VKWFZuNA?oc=5",
+   "source": "Business Outreach Magazine",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Hosting, traveling, or staying in? How to keep pets happy this holiday season",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcG8wZVFYT1VxbTJ2amo3QjdNOVNoWGdBMHBMeEdYQmpwdWc0R2gtSGlIZGgtdktIdHV4ZnZBbVBMOFplUDBRdzdCeThmbGVIOVNDWDJYS1Q4bkk1NWpHZ2tScUIyWXBMY3dtYnJtaGdkeGt6dXFfc3ZLWG5lX1RoN3JpdkFIZE1LN0R0c2R1cGliS18yaFZzczRvTW8tOThLdGlKclRHeHZNdUpQa21rZHo5eXJnQ21rQlF6RTFQdHRCQXl1Z1RRczhB?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Allana sees India biz share at 45-47% in 2-3 years, 35% FY27 revenue growth",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFF0N05aT1JOZGV2d25VaHR1MlZsUjNqbDJoNDBDdldiTEVETl9vWS1uN3Jxa1hnV2hqNFRJTTh3aVU2OEFyWVRydjg0TUJPeWk5ZjV0ODVlZ1h5UDN3ekdydGlneUNkMmlpYVNNU0w4ejdEWkFoWW9kNmR6TzlpeWVBbm1wRGxsX3lCdTJMU0MyQnZ0NzYyN05XLWY2TnZOWERycmFwX1lrT2FEN01PNFltUjB4ZGJ2MmR3b1JTbVBZelZNTHowZkZzVmtqNVB5c3NCTklB0gHbAUFVX3lxTE16TTFzNTVXNVZiRVdrWmZ2Z0JyR2tVUHlRdlEtdzlkbzlsYlhldU5IODczV0NoVmJaYWs1ZFZXRTZ3bkpMODFUXy1ldlppSTJYRHFhY2dYMk4xR0hUbEJCSG1zMzJJQnFiaExYN3JjZy1kdmR6czV2RmVLaF9zQXExbGVTVWxwVk5iaTVyT01OZWRybDllX1JVN21zeXd6NnFZTW82azZMVko1T0s2d0sxd2NTUXNJZUc1OUVMTVVMVk9SdDRxNUJHQlo3ZnNiVkpLQ3VFeHd1U2dHWQ?oc=5",
+   "source": "Business Standard",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Snapchat Launches a Two-Tier Program for Creator Agencies",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CT3otc29CZHliSG5BSjNzd2RRX08tcUtuc3ZGZk82c1R1bS1lVjJsaS1ibEUxWlFYcmllMjRjYXJMOVRrX2FjV3JKbjgzWGg3Smk4ZUxVS3JmMUdJYXd2V1lmNXZrdGlIei1jSVVlM0dWMkRMMFFqTkpR?oc=5",
+   "source": "https://www.thekeyword.co/",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Parag Milk Foods appoints Saif Ali Khan as brand ambassador for Gowardhan Ghee",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNb0hIVjNsUTAtN2RjRnAzajFidzJrb2pyRmRmMXdJSVpLWFFRRkxqQk42QmIzWTZsXy1EaENDNnl3Z2lPQl9DMXFhRGxETDB0d2t2WlVMWG5wU0NnZkM3VS05bHVJcTBRc0xFZkd5VGtPVG5NZHhmVTlMdVU3Qk1ybDhBaFdCbHhzN0dIa1djcTRqT3BSWktodjhUX1hFdGl6YWp2UWtkSEw5cFR2LVB1bE9aRnFmbHdueHZteVZoaFlSRHFvVlNnbEM3bm52Tkw2d2dfbXVjbURGQlkzNG1HSmdfaVFYWFZveWJQS0MwMGVPOVR3TXprc1VtREVCM3Q1ZXhCUXhOTndrLWJuaW0tU2F0Z1hjdDg2eXfSAZ8CQVVfeXFMT21MZjZpUDFzOWUtVUQ1UG9MenQ2VWlYR1BQaXdGalU5blFHN0dYZGtCUzhGTFdQb2pJN0dOcGRNWnVPaG5tUEFhWnp5T2tVV25VMFBGa1cxbTN2MlhnRjI4Q3RFWm0wbWNpcmQ0N19obVpBblpLZWktYWlYb2lxYVQyYm8yVHYyMllxVUdsSVBfaENpRVAzUVRmM2R5YjBzanFkTVdIdlY3eS1iZTFVd3NXYUZDOEduSDNmcFNGQmd1Q1ZYY2EwMEo0WHR4NEJEODYtTldabXNySGp6VEtYb3pPQjdvalpIdzRheU1HZWlPZUtHQkpKb1BZRWVkY0JmRmhjVlE2ZUhteHpTUW1sb0EtVXliOUVCXzZDVFlpSUk?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "What It’s Like Being A Pet Sitter",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVFwY19sVlkybHlXNmZla0l6bE1jQmI0bnU0SU0yaS1mSFRIZUUzcG9aNDhnaVZ5S1dOdlVOVkM5Zmk1cTBCWkRUa3Z3ejlaUTVfR09qNG1nLUlnalBja0poN2ZFSXluMU8tQzRlRmdTLVUweHBEWi0xQUtQYjBROVU0Ty1Ya1pFYkRvZWNWWQ?oc=5",
+   "source": "Forbes",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "‘Someone always asks, why are you saving animals while humans are suffering?’",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTlWdVdfTGNkcGt6WlNHT3JTdkdYdm5kdnU3RjNOT1FrNHpOeDROQXZLV3RVaFhhSXVYVjdfbE5uaHplSVI0anJJV3dnX3g3SVpMS2FNekJXNTdVWVZTZFk5NGZKZ2h4ZnFGN0pmdTZlMGtuejRjcTFLSDM4cXREUkF0b1JUNV96R2ZLWnlacEV3S0s1cmRCLXV5SFNleXlpZVVuV3dwVUREZW5YUC14ZUhCeUxpSG5L?oc=5",
+   "source": "India Development Review",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "ABK Imports: How Anand and His Brother Built a ₹100 Crore Pet Care Business from a 400-Square-Foot Basement",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPM3laVnk3WUZJenJRdzRvSm5WY0l6b3FoX0NMbW5oUlp6WFhnQ09NR1BudDZBNWtfbFFVNkI4dGRqVERHQklSZ2pPV1R3YjFpcVpaVGxQODJGVk1oaE54MUF6MVliUjdrNzdTRXo2NkdkM3FGcTNtaWx0S2JDNU9HN09kUnhpZ05PaElNWFk2VFNwdl9ESXBwcnAxVHVtbEdOcmlVMWc1bVNCR2N5TkVFdnNlaDZmb25yendXcXZaeW9WUVFQdmpnR0lfOE9LUXZxVEs2QzNFcHJqVDFBbUZrMDJQMUtmU1MzMENBNFVjR0RhYkk?oc=5",
+   "source": "Indian Startup Times",
+   "date": "2026-11-19T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "The rising cost of keeping dogs in Kenyan homes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzJjRGMyeHNZRFVRUUpTSTlyTGVTYnBSY2h1WFBFYnVfN1FJdUU3T1FzZnF2Uk83eC1QQl9aNm0tVXE0Nm9jZ0xtUzBsS3g5UUxWdDRleVhuVFRhMlJJUEpGQjJvUGxEUGZyUzU5X1JSYlhhdV9GZWNCY1QtLXc2S2Y5NFJUZE9zNWQ0aUxyN3ZZUEVHdE1lUWNEZGhGTU5EMVozSVE0dHg?oc=5",
+   "source": "Business Daily",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Persian Kittens for Sale in Australia: 2026 Breeders List",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHVwdGpScXYzT0JOQkptQzgzR09JQWxqWm9lMjdUUDlzUUlvTlNqck56ajV6SHlJMk9GN0N2TTJFMER2cVdudzJPZjZSemx5akM1NFVRYlpJeWJkUnNWVHlUd3RobWxhcUJLUEtEa2ZaZ1RVLUZhVG5VdnVFeDVYMXJDUHFNMkh0?oc=5",
+   "source": "Catster",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina, Hill’s and Smucker strategies shift toward cat, wet and fresh",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSDBxQXE4QnNvbzY3WXU0M2RvQlpCTmxoRHpyVFY1bGJLOWdkLUNMOHhMYUphZm5hSnJ0cy1waHN1bkF2bTU0S0g3SDVmdGN4aDRqRmFkQ2dYRkQ3S0xwWWRmS3MwZG1JQXpSU29YS3ByVE5BbE5YNWZMNHFYZGNSQUlQY18zdUNBSHNvb0VFLXlPWlc2MC1sR28yYlhCOVFkWXRjZ3k5NUpiM19kem02aU5kM0Jqc21OeXdZTHlxRWo5ZGVORy01NjdTMTJyZw?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Purina and SPCA taps four Kiwi artists to reimagine the pet bowl via Eleven PR NZ",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUHd5aUZ5UE43OVJpaFFtdTlvOFY3X2I3OTl3ZWI0d3FNLV92TktRLWo2WV9nTlRUdHZLMExneHF4c2pwa2NNbV9LaVZYVGtVRFZ3VWNoMmpIOVB0Q0twNzdORTFINzJMcnI5bVFza0ZncTk1Y0s0NzBfbUxOMHNUTUJOakx1OC1GZGk5OEJ0R0g5dVRSWGM0aXVsNGF6SVJJNnNoYThKU1A5YlM5dzBjZVlRMmtyQ0ZHeHVkMnZudkM?oc=5",
+   "source": "Campaign Brief",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "More Than 400 Dogs and Their Pet Parents Agree, These Are the 10 Best Dog Food Brands",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sdFFDOG9Sc1Z3cGJtRml1aXlrX3l4dEJwYmpxb1dJc08ybTFweFZFaWpEaV9JQnIxdGg1WmRBcF9faWpIYjNFNUI3Q3ZMVklYTjB1a0lOejFrWVRkNEJad3FLcHA0cGN0Mmc?oc=5",
+   "source": "The Spruce Pets",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "More Mass. pet owners are turning to pantries for free dog and cat food",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd242NGVrdGpEb1hvN2g1MFpIX0I3ZVZiRzJGODJqZE5UZ05kZmVKcmFGMkEyaWRxV2o1S1JfbWh0MjdmcG9YeVNtVTVvdlp3YnhZdElsdWxpTE1KQ2xnYmo1RGs3cG1wdWJXRWJJUk5NSXFJa19pSS02TDBzSHNJLWZXbEY?oc=5",
+   "source": "WBUR",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "From Feeding Stray Dogs to Building a Pet-Care Brand: How Doggy Ji Is Making Dog Nutrition Accessible for Just INR 10",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOclZMZjVsR1ZWNzBDWUhodHZUV1h5Y3R4UHdLQzhxcTM2bjlMNDQzM0V5TXJfTG1WTksyWnlVcW10VDVMXzI0cy0xOVFiYl9EZlNmMHQwa1NUQlNLcENpQzBMRVhHRnhkWFFZT19fY0M0VFpRNlptVE85NHhscXN4NE1GNnduWjVsWDVGcC0yalZkNDZ0NVppUnBfaG96a01hSXh6UWd3Z0xueTlEaXdQS1k5NDZ4X0x4TEg0WUUtSFgtUmctNHU1dmNnUHVPSGIwQkRLMW1NMXcxdHNyTV9VLTdyZFJrT2l1WlcwVllaaGhNQS0zTTd0UnUzZkY?oc=5",
+   "source": "ANI News",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Tamil Nadu seeks central funding to facilitate roll-out of ferry service to Sri Lanka | India News",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNzk4a2FBaEMwdTd3UlA1ZXFoRFl4QkgwNUlKbWVCLXdfYlk1U0RZMzMzcHhSMm5IU0xUaHpGMFF6NnZRd1JEcnVnbjVvbUJUSEZacVotd2FhaE1CaVdieXUtTDJVSVZ3SWlNNGw1blRSdDB3OWlfRHVJMzJlQ19ESzNPZnJPRzZGSG15UjJaSG14VUFMMmc1dHlpNHZXOUpiT1RGQ2dXMmtIUS0wclgzMzRZT3ViMWl0MkZKMnRfRkY0VnpELVRqb0c3QXloTWt4V05yNEJBbVh1Vk5hN2YydnRn0gHnAUFVX3lxTE9iUEUwOEdlaldMUEJpMTczQWpOOVJyZHNoRWZ5WmtIZXhJWGRsVjNqdWhFc2dnQnFNTUNSZ2xqM2pwaXgtR0wzWVFUMFdjQmd1UHFfY2MyWmJHNnBKUGNVNXJaNG5odFEtYjMtdHZocHdEaHpRMWJsdm1sYU9lR2hYVHVDNGNJTUFoemcyTXZvUGstMHVWbE1udV92eDMtOFhMWDQzNnBTMzg1QUE1ZWZfVEJ3M24zcEcybGJTcUJQMXpUczRBOWZTY09sTHphcEtUUGUxMkZsTEJsRmhwR201eldERUhlMA?oc=5",
+   "source": "Hindustan Times",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [
+    "funding"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Sharad Kapoor Exposes Bitter Truth About Influencers",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHp4NmlDUF8zOGxua3RYeW0wMkxQQmFHb1NGaUNrRU1lUkdqSFJrOFkxM3J6TEZ3YjRFMDEwenR0UEdXbHUtVUludUVsNWFKVERWN2NxeWtqaXFFUWNTaFhyc1FjbmZKbTlENEE3bm5iNDRqeXBva05tcEw1VkM2QVNTczM?oc=5",
+   "source": "Udaipur Kiran",
+   "date": "2026-11-18T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars banks on two-decade head start as FMCG rivals enter pet food market",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamtVeW0tci1KZTVvejNOQzJHRzJjSS05WEhKYXlIWmt5Qm83eGNJUkRUSmNnLTB4Y3FlWVpNWnV0Y2t6cGVmNzZKSUdWUF9WUEh6emNpT0dzSXhYYmZjaUVDeHNkT01qVFhrY0NFUnBMM1Jvb05JT3dnb3pIb3ptbWFLZlJOUWhvUE9Kay1EMVpuYmNiNnpXQWpuOTF3WHJRZmhydkl6QjJjS3F10gGyAUFVX3lxTE4xWE1VY25IZU12c3drVGw3YVZBenZQLUpzWk9YYml3eG04MEQ3UkNndXV2M2xrMW9oSkZGejhNbWJGS2FkZ1FRbXRpUGlycVdyVEVyOTBtWnBkaUdDY2x1VEVXYTdEWHktRnJZUkljSVFUbFZhVkZTM0JfZEdKZHBkeUJnY3J2TXN5blZ3cXpQOXphZUNiclNRSHpxX0ttVDE5UHdWdllGYk5BcEY0X3N5YUE?oc=5",
+   "source": "Livemint",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Animals, accountability and the UN SDGs: Building a sustainable animal welfare framework in SL",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MXy1DT1VSYTdZOVlOb3B1V0dKNHFaSHFsMXZfY0k5MXNNTEYxTTZrQjZuSkdLVFF1N0JtbXhBX1JDZDdxS0cyaUJKaHdTM2NnNWJGQUdPeVE1NVFZWVdYUFFfRmZpQQ?oc=5",
+   "source": "The Morning",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina Pro Plan Veterinary unveils new cat nutrition innovations",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkZVXzhJODJvcHhZdDFtcVNIcEV2RjE4RHdoUEFOSzBQZC1fc0Zwbk8zLXVjQU4wSFN2cHNrNC0tdE5Xdi1qT25XRDVaSXM4UjRzaEw1eGhBSUlMZ1pUQkpPMGlEdDQ2R1p4OU1kQ25kS1BLTUlBaVdBSXNmcTczUk9qNHhaUGszc3hnNmdPdGtRMGRFQTRkZ0F6Y25aYS14X2N0QW1mTUlIdU5oX3dHcVpTOA?oc=5",
+   "source": "Pet Food Processing",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Purina & Farm Journal: Unclear ROI Blocks Regenerative Farms",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkN3M2k3Zlltb2ROVXhkdHc3dTNldlZiQzA1MDVYYkVlMDdBdjJYWWZPczJxeDhLbWpfUU1OenlYNGNfeW1jYzBCY1ctalFjbXp5eFI3d18yci01cW1NV3J4aTZOT3pZdS1jQVpIRWRKQ29sV1VKbzJkbDctanlFZ3JZUlgzZTJOX2FmNXpmazVseVU?oc=5",
+   "source": "Procurement Magazine",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Friskies named official cat food of Kentucky Athletics",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGZyWUJpWElKZWowUU9zLXFGdllMcTZmTWIyVmc2ay0wbVVGLTZWMVhBSmlObl9rcjgwYl9OQjNRVXhfdVJkM3dDdGVPZHo1LXl4SWZNNU9zV1hQRzB6SkVwbXdKOFFkdEhmTEVycU1peWNiWUkydmU2TE9LeW1sVGpXbGZNSGtXX1FTbmdHZmEtZjhmY3l5cWNLWWR5Z1o4UnIxSGQ1dGVNUFVVeEdHSE1LQ3Bna2Z5cm1uNjJCREdQMFRsajdxNWJ2T1I?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "PepsiCo India nearly doubles electric truck fleet to 15, expands freight operations to three plants",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQRWlFdkV4ZVhLY1ZZUkl3MlJRMWV2dm80NGM0NGNqekJHaUdDT0gxRXpVSmdsamZlQ3A2QllvSlBWVnBRbVZYSDJVOG1JSnNhX0pzLXBaYV9WMTh1T2NlUmdvZTdKcGN2clZlNnROZXlfdkV3VkFqOGRldDBEd2pfUTRUMGVwX3I0cjdMNEJVUl92SFRfVGZFcFhzRWRXLXFzOG0tOWNNMkNJa3ZMN1FsLUxfSVZXVnk2MkIxdlpndXhGZDJ6c01nUlhacVNkakczdWkyOURjcWRZOUh0SmZpOFJqVHowb0lROEg0ZUVZdkJpVnY4aUlNbVExYkZCZEEwcUpNZmJyQ2ZKazRzeGZiWHU3U2FpR25mMUlyNlZTcUg5NEs0ZjJOMnZLYlBTenZaNTNURtIBugJBVV95cUxObFBZZGphX3VjX001eXNqdlRkOTV1dXFxdE9hQU9vZmVyZHhwS2p3MUZNMl9mbjVocE8zbWgyNmRrTkZkc0JFeDBVdm85RE9pT1psclM2Y3UwNzczRWRNTWV3b29OOWRENmlKZERzdXhpZVA1Ry1WMy1nb2dvallUZHVqVjVpcWhQZEFNVWs4MTV0cmgzdE9jMGMxQlhKakZfdk9YZGdQSk9HN1JQLTBhb0E5OVhqanRQVTdoQ2VocFBCN2xPUjNtRzlrY1hZOTVUc2FIejJ6MldBdmdmQ1VvYWk1WTZfQnVhUWEwZUNsTUJYeE5IZVZpWmpaODdxeGszcDhTWDJEbVpRZllwTjJzZFJNRmlwSk5zTUo2cVRKSHZwYXRkQ3pXNi1BQjkzdFF6TnQxejZvQ3padw?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars launches Shubh Samriddhi, a $22.4 million initiative to help strengthen livelihoods for Indian mint farmers across crops and seasons",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNYm1Qa2stWTZLMk5oczVhd0h5Z0xwZHNYWk5HcWloUEtTdG0yVm9yRGlMeW0xclpTMzhqQ2EtbnItWEM0aHhZa1VJQlB3RW5VWnhuTUtWVk1zMkdIa2hyaHRjNEd2aTFpMVRzenNjY19zdGVXSS02RjdkNmRtS2xETldvLWNGV3MwdEJicXFTZlVjaEtoVG9zVDdJNzhnN0oxakZSNHA5SWdLSGU4N1MteE9PMWJMTHVPZmlCRkVDNTQ5ZDBSWHdPRmFTSGt6WUhrNzUtaG0xMmU4V3p2WExfekJnSTZxeGZqOFZtSml0NVVYTmdxcmNoMjdnNjNZdVYzUTZGQWxwb1RSMS1NQXN2cFhtdEJBanYtOGl3?oc=5",
+   "source": "PR Newswire",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Is your pet ready for winter? 10 things that can help",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SYk1Cdm55QUZnaV9tN0s2bExISFVrWFdUbVFsUkxqNzI5d3hnaXVnbThDZjlNWWczT2RjcmxkSGRra3Y1MVdLaU5CTy1Mb3hubDF4aEFZUkoyUk43eVFzLWZn?oc=5",
+   "source": "Saga Magazine News",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "FSSAI scrutinises Red Bull's sugar levels as 'energy drink' dispute escalates",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNLTQ1TWFUU0U0MmxjZUY4NzctNjNpcVVpMHMySVR2d0ltakdpNTBxemI4amhlOWlUZ19BM0lIUUZQMm10RENLclg5TG9ocGE2Y0lod050bWJ3LUsxRFdJR01lVW1INS1Mc1hDal96ZnJhaUFZNkc4U2xXLVFVMDdsendGTkZvSmJydW92Z045VU8xQWVtTFFWOEdoWlIwZGJOcjRsSHd3enI2endmMVNoUlgzRTFiV0N5Nl9rZWxwMkhfakd5am42SVBvMGotbDdOaDk0eG94dEQxRUFsWmFjejFwOWEtVWNsWTh5dnVmLWNPQlJZU2duZ0M5RUx1X0t6U0REYTlsTElsVlFBT2ZlNmRDLWzSAZoCQVVfeXFMTVFNNlNRd2pGTzlhMV8wdE4xLXlsb09HME5RcmhuS2FocjZhdnRpZVpZbm11MkhJdnRkUW91dV9RTmRoLVNrcTdMNDVXY0tSenY0ek51VmpTelluM1ozbVVNSV9nb2l1OHVQYVFJQUNDYzlsQm40OEx2MlNKclkwUFpHQkx3Y3daeWFleWMxSGdBNTZtQjZnOXlTUDdONTR3SnNvSVVLTHByQWF4S3ZXdUtmRzg0ZkRzeXNqczdnMU5kdm85Z1M0djJlLXA3TnROa1B6TUxrRXpDeEJHc1NtSnppdF8tZDR4clVSWUFVRWdNQldmSzljUGR4OHBFUndjTF9mNWc0RWxQbzJzQktoMVdOYkl2SlRkU2R3?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-17T08:00:00+00:00",
+   "tags": [
+    "risk"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "12 Best Canned & Wet Dog Foods in 2026 - Reviews & Top Picks",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00NzBPUG91ZGoyX2RFQndvSndlQ0FjM3kteVlEUEhsZ3VvRlpPRE5WdU9JQTFkV1BobVlTWG9MSS1lT3RZamVKazYtd3RnU3EwZHl6ZVkwR3FtbXdBYzJmMkNvUjZrMXhjTzQxTmR0U2E?oc=5",
+   "source": "Dogster",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina study: Younger farmers seek regenerative agriculture ROI",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd1h5WVRGc3doZUdVbllQTkFXMS1wSmw3aGgwOGUyZ2dROVpTRWk2eGVsWGM4TjZLcFc4RGVBTnVGa0xjWlY2Mzl3N1FMOGMtRVhvajF6bTFDRGJEbk9vOHd2YkxBck1tWEdDVHNhSDdnM1NpQXpSLURraEVjU2t5N0dXS1o0M3d3QXgxRFNrNzc4eVctREFWSVYxMkpOYVgwNkp5UXVHX0RaM21Rc0ZGb2sxZ09oOXhXQ2hfRGVfcUZ0dUEtSk9UZndDcC1idUtvZXNHVVlR?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Purina and Farm Journal Intelligence Release Insights from Future American Farm Leaders on Regenerative Agriculture Perceptions & Key Adoption Barriers",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPeURra1dFUF9yVHhoaHhZMUxDWjVzRnVwQ3BSck9lWk9YSURIaEpBVWt5eGNYUkhqZU5tRldTWXV4aXdFemI1S0tCb21SejRmNzdoR3FzWlNaMXJ3ZXIyS2R1RXRkOEh6SWhpYnBVR2JhVlVwZHVZRFBmVDY3Z25BWWdqODRRWHpoRXRnNjlZS3BwT21UYjB2NXFfai1YWl95MVpncE9vZUFOc1JKWU5jcGdQOF9KXzlNTlFzR2ZOLVEzQ1VNYnhFbXh6OFFiam1qa3JOdk5WVjhYUGRraU0yQkVTLW9zT0dTOUs5VHFaUUlXVEhqc2xYMEFvNjJ3YmJVQjdKV3BWMUFUSS05aUtBR01NOEtDeDBMNVE?oc=5",
+   "source": "Purina US",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Mars invests £161m to modernise Melton Mowbray pet food site",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTFwLVoyNnJKNWpTVE1uSm05SjItRDBqRXNudXFGX1duOC1tT1V5c3N3b2h4a1VUY1ZUanN4TVNReU5iZ1M3eVBwaEJpa0FSRF92dGgycS1SSFk0Zk1Fd3R6R1BCRk0wU2g4LUhnNkhSeGZGdHh1WXJkTmhkd3psOUJtMnRwNzRZVVBWVDJlb0h0bDdsQS1tU19KWHhqOEpWSXEwdWlnWTJKd1Nrc0p0TU9JYW0?oc=5",
+   "source": "Manufacturing Management",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Bengaluru Couple’s Cat-Only Startup JustCat Draws 1,100 Host Sign-Ups Before Launch, 300 App Downloads in 24 Hours",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX25ZQUdEVGNHZ3hFb3dRQXd1cnFCZ29CcVYwRDhHR3I4UWRIakJPMFNPMG1OX2EybDg1Y2Z6VFVCMkpzY2o1S05xRWFHR2g4Vkw5WUhNQnB1dTFhdV96c0JaVmNBWXE5Znh4Y3RIMEVNZDVxMEZGWEdVQlRUblYydjVYbmxjdXFjY250YkFoSUZDR3phdjc1V2VkVFpqTlJhcW5pRjVualBYaWV4d2ZOODFHZEJGSHRfTWd5M2t5OFo2VWNhV3FESWFLMDNuVU1KVVZZUURlRFdmbE16cEVyRFNJMWxDTTQ?oc=5",
+   "source": "The Eastern Herald",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Food Container Market Size, Share | Industry Report [2026-2034]",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhVDlZakIwZS1haU5LLWVvcURDdlQ1M0lpODZwQ1F5cFBNay1pNkIxUzBvLTNFcloyV1NRdUtQOUctajV0SnZfOGdpLVRmc21mRjI0eWZySkNTQzAyY0pOb3VGVC13anNxY01FNnBZTDBJR1dDcW9J?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Protein Alternatives Market Size, Share & Growth, 2034",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zUlhnOXd5ZlgwZTZ4ZEUtazcwNnJqanI3WGVQeWtrUW5MbUNqQy1VX01aSzdCZ2lpbnBKbzRXYzY0ZTNPMnRvSURDLUhRMGtaWHpiZzJRRlluRDEtS3dqNjk5TkZLRGdLQ25EeWdvTVVGc3gyOEdLN0prcUtGZzQ?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Pet Food Ingredients Market Size, Share, Growth Report, 2034",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZWhfZ1JyVm42dXpuaEItSGxlN1g5VmxVU3pmS1pKOUNONEFXTzJMSi1vcFUySV9EdVB4ZFdRMElxbDBocG9ZS0NMdmRNYkVYZlBidE5HUDN0NGJidTl6N3lycE85YnJLLUlGQkU3YXVxY3pqQTV1d1F4WTk1dFU?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Biodegradable Cat Litter Market Size, Share and Growth 2034",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONkFJTGVOdmhhOEtnb0dfajFHcEptYkhlZmRzMkN3dGMxc1VpcnFqOEVxMUNWUTh4V1VpdzV6eWtTcUhPRUYxVEFaS3NHb0YzRVJlUWRraFVFd1RKem1selRkb3BwU3VHS2lDVUhZcU9oYkNEeEdiOC1sY1dRYi1iaENpMmI?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Eggshell Membrane Market Size, Share | Industry Report [2034]",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ScHdXR1BuZUNidmJEWjlsMzYzOUkwaUpnaGVQWE90M2ZyNlN4T2FzeUJ4d0hNUEN2QmJNc2wyMmZkWkd5ektXekRFNXFicVNPczVubWNyUGdfRi1ncW05MzdlZmU3elB0UFV5MDFEMzlJcGdnakVLUFJzSQ?oc=5",
+   "source": "Fortune Business Insights",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "AI, Healthcare & B2B Fintech Emerge As Key Startup Investment Opportunities In India",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOGxIR0pTUFNiM2lKaTNhRWxQem12QWxuZkdnZXBGeVBsOVF5X2FySzl4WWlBaXdmRU9DZHN5UzV3ZGoyekdWeVpnM3MteXZlSEZiUkJDQnpaYkp1SGhKOHc2cjFoeXNsU1FCb1FvbmZidS1HM0VmN2puVzY0VkpVTkNWTVFNN2p3NzNGQnlZNHAwWGdRU0lTWVgzVTF4empkdURRZEU0UV8yQ1R1cjhjMjh2blUtc0JsRnRpUThuMA?oc=5",
+   "source": "BWDisrupt",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Sonu Sood, Salman Khan offer financial and medical help to Sharad Kapoor after Shah Rukh Khan's Josh co-ac",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPODZxSGZIVi1nMllfbS1uTnctNjBKM2F5Xy0zWDVWZC1nc0NDcVNsT01rMFJrNUFPMDFwaUhBZFN4Vl82MEFPWGhJTTJ1RzYyMTZicnlZZDBBOEo5aFUyRFlQOWxkeWhodGFITjJCZVpSRkpZMlBhaGttdG5xWFA0LUNSVGgwTXRON0pvQXdqdUhyRkdqaVNndm9DeWY4Y05yV3Q0Y0N0Uk9HUnZXTHprSWo0X3hna0RyODJIa1dab004cEttRVJTc3B3ZWZRdElXUjVVMjVYZjh5U2ludHBmOWIxR2FLNHFCaUgyUzgwOVFHQ0JfUV9wVndQdjZvM1dVR3hjc2Vpa29uRk5XaF9EM2tVdHJ0d2dYX2NSSGpRUEpVT2duSUNieGFxZzFHbEhrbk130gG4AkFVX3lxTFAwOU5lSzVwSk9jbDV2VE02aFNNb0ZSZ2VoTDctdll4SUIzcm5rN01oRFNxS2Rwank0eXBJcTlWNEY3ejFuM2pMakQ1WWpvOFdIRHpjZjF1WTE4ZHFRdHVsUEF3TkwyY25UaUFpSUlTUnhqT1BxSHpkLVdVZ3R4VjRwTDN5Y0EzZkl4Mk5JSHBIYTdoOEFadGd1YlJyaHJ6aEVwMVNpRzIya2xrZldkTFpjSmdBdUR6TUQxZGxNWkkzaDQzcEphNzBLSmdidXJ6cC15VTlqTkROb2JQaUFBdmFOY3dVb21pM09Zbk1LWFNsaVAyUnlJb25UVmc5ZUtRQVZkMmFmck4xc3dJTlNhUWljS28xbXdoR1d6MHpaVmhMS052OUQtSXBiOF9QV0N0WHZyTnFMaW9LOA?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Avanti Feeds AVANTIFEED Q2 FY27 Investor Call Date",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOenEtSHotTkVCakJBd0N0ZkxmbWxxTjlSZVJYOGFBb1REa0s5eU4zalJvczdOR0RHZnFTSlAwSFdNMXBNdXBEZEFZZzA0ZjJvZWtoQ3A0Wlh3aXl5U3VWWFRDQ1hGSWZjWDlpV25SbC1WU0NYNmZ5aHE3S0FtUXRFYWdqR1VNQWdpMmV5Q1dLaGd0ME5zNm5qRkVHY0xuS2ZNbXVWSkpWWi1aWFZmenpUZnZFUmFtLUFERnNV?oc=5",
+   "source": "Kalkine India",
+   "date": "2026-11-16T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "N.S. SPCA launching new foster program to free up shelter space",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaXlXLW9ackI2ZnVqb1NYOFlhT3BuZWxUQWhzTHdQZFFUTjM2VkxPYXBCaVZHTmpLWWh1UkhiOEhwOENDYnJxT3M2NGNHZE9oNUpQN3hQUUkyQnBQTTdDdDBBdzlGRWFzd2U3S0c2ZkJVOUhfdGwxX1cyMUd3Tl9qLWN4VmNSaFllb285Tk5yQW1MVE1YcTBVMm1WSQ?oc=5",
+   "source": "CBC",
+   "date": "2026-11-15T08:00:00+00:00",
+   "tags": [
+    "launch",
+    "promotion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Member’s Mark vs. Purina Pro Plan Dog Food - 2026 Comparison, Pros & Cons",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR29sS0ZDQ3VVVVpTeklvZHJlSTh2VFl5bzNOR25CaEFMeTVxSUxnTmR5UlZubEViaXBXZU1ndEpacHM5Ym5rOHo0UFBaTUV3NElqREpSTmFYYURYZGNpUHAxeENsT3c1dksyOHR3V1ZLRVJNc0pwVmVqYXBOeGFqNnc5cjdldw?oc=5",
+   "source": "Dogster",
+   "date": "2026-11-15T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Golden Retriever Snuggles up to ‘Sick’ Mom on the Couch, Knowing He Needs To Take Care of Her",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUEpDYk9hOE1zX0xqcXlIYXAzTkt2RDRJNzItMmNjRU14TlpaNWZBRmJJMHl3YkZjNDQ1TFlpalNXc29TY2c2X3hpR3ZMZmR2RUF2VTZ0N1pKZkh3c3ZxNmdrVUoxZFVqazE3YXBSTFRWVWcwMEM0SlZKLTdmOXd4ZnVHNE5JTWdqWWfSAY8BQVVfeXFMTkFWT1ZOb0E3QkEyZ20ybmNEYkp6dDhwTkJHaHAtOTJEUzhSQUk0VWN3VDhRWU5Sa0NIaEdWclBxOVhsV3FKTmxTTW1mQWxBUjlqMDBCY29wV3Z3RWZ4ejlMR2gzcHhlc2VDU1U4MHQzTXBOb0tvSDA0MzBxdEx6NmZDUzhxNnRIczFkMnREUDA?oc=5",
+   "source": "DogTime",
+   "date": "2026-11-14T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Snuggles"
+   ]
+  },
+  {
+   "title": "ITC Foods’ Right Shift clocks 300 pc growth, plans quarterly format launches to expand 40-plus nutrition p..",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPSlpqaHNRRi1EWWNqUXRaLTgwS1FRekt1U19FMHJ0Z214S2t3em9JXzRzX1pYamRnZE8zYldEZEViRk1WRTFqcFBGV3dKSGJULTJramtWZC1Bek94dlBGcTNZOURhdjROdWN1YnE1dGJLQUVPYlJrTHVFVDEtbE5LZGwxNm9SSzBQMDZvNEZFdmRqZnVKbC13Wmtaa1pBVWhtWG5GMWxiY28yVXhsZU5HdlY0LTJsTmVBRjVwSlpNLWFqRldRT1lDNkdBOExjd0NmakVId0o1eG1tREtkSmRpN2JBYVZUUm9vUTU0QVhveGNudHg3SjdlRnFjOXBmRnhKNnY5bFg2dWlndnRWOTRIOU5HcEdKSy1ZSWRqenNROF81YTJjWVBQQjNVTUJvYnJObkxEclN2T1VTTHpOWmZGYnJjTEkyYmPSAcwCQVVfeXFMTTJnN0FzS0E4Z3NaTlVwSGIwYjR6c3kxOUlRUVZyblJGZVNNRG96WmstZERsMjBlMUhpZi1yUUZUdXNzc2c0M3psTEpRdmNVUHg4d0VCUkV3ZjZSczZPZ3pEYkdadzBZcW9JZjk0MkQwM1lZWE9YNnlHMTVjWXN1LUNMeVNSa0xRNzBrYkk0UTVPdEV0MV82bF9JN0VkcFJoMkJhVmJRX3VtWjEwRnJ5OWc1Qlk4N3NHWXlyUVJxb1A3YlUxbjd2NE1rQ2xBejV6QUNLRC1RX29DM1JjYzA1UU8yRHNocUk5eHdreHlrLTVNOVpVX2JMamRVV2xGMHlHd2NoWGhGRDFUVm9hYmZnYUk4Ni0zNWhCR0RUeWZZWUdoVXZmeEtGX3FzRXVlcnp5T2VuRnRrMnUybjQ1V285MEtJRFZSMjZIVHZRNzE?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-14T08:00:00+00:00",
+   "tags": [
+    "launch",
+    "expansion",
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars bets on India as a top-five growth market, targets $1.2 billion-plus revenue by 2030",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdkdNNTJuTFZNbUF0dy1ZYm9QLUYtOTliYXZaZHVBak9xTkFIajZUSHhJUlBQVGo0Rl9mdFFnZW9uM1ZObVBaUUtGVWVDS1ZNeTYyYmZVZ0FNVi0zTjJkMWdZSTY2SGgyRUM2REhpQWRNT3ZSdjVaT3g1dDJWalJfLVMtdTVwbTZjM0JiN1JvZVJpN3RLa0RNNkRucl8xNGtISXVnY2NtQVB2endfTW9qckhkaEN4d2dmdC1YTnpUUTdHMVJuQmNtQWRKVXQ3V2pTTlhPVUp4UTRUbE02NExPaGNVYU9rVUluQzB1Z0tQOXg4QkJZd2k5b1JyZ21YZ1HSAYQCQVVfeXFMTzZaN256V0dfa3ZOVTJfLWhucmV2bFVrb3JyODFFaVUxQnVwT19LMy1wN1hfM3lOQ3VVcUlZalJ6SEl3VXFsa055LUk4OWFDdEttcGY5OFZMZUVXSnJWT0xEcXMwQ3hIdVpPMW16UkRGeTc2MWdnUmpDcFpEai1VRkg1WGdYcWVLem5hQnM4ODhJOVFQNEhMYzdNT2ZVM29BTFhNNjdPSnYxOXktazBSYWgxMk5iaktZaG5PR2hTYUdzUUpvUGxGaUwzcVA5TDBreXVEcnRldl90Ul9OSzFENV9ZQ0pRT2NjV2ZEVVJDSnhyMDNWNUlaaUJPZnh6dXlweW1sUXA?oc=5",
+   "source": "Livemint",
+   "date": "2026-11-14T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "India Study Identifies Essential Functions for Tuberculosis Private Sector Care Transition",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWUycUFSb28yMVp5aEpuSzhGOG9UaWNzZjZScEVtYm5fdVhJU0E5WG5tdWVrcFNvSXpLUWlpNEozZzJCSzY4WDRfS1d6TUpFS0E1UlEweUpuUXM2UXdkS21iZjdCRE5fS0djc2xhT1lSMFJienotLWFGNUFGOVZ0c1pZRmFTZTJBbXkzQ0FHMVRnUGhRVXZPclA0VDdKb3hEeXllbWhTWWFUWnZVcU1ja0ZaeFdaQQ?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-11-14T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars invests in modernization of UK pet food facility",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQThJcjRmVUxUc3F6YW1Qc3BqTGx2WUd3aHdKVXhDRUJfaHVWdXlSMlNqNzlpWUR0TXFBYklDRHNaNjFsZHJQRE1Kb2hFbFFXaFU5c1d6dXBxcVJwNE9mMTVJRzVYaldQVE5XMkowbVVRTm9pTXVmaGktQldJRjlWYlZQM2Joa0lHMmNvYXZuME9zR3Vjb0pNWU5YTEFWN0w5RlhQZQ?oc=5",
+   "source": "Pet Food Processing",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "How Much Does It Cost to Own a Lykoi Cat? 2026 Price Guide",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90bUptZlFGRUVnMlJsNDRRNTJQRm9LQzRnTDIyUTBrcGlmUWREVHF0MnBmNzZuTTM4ZnY4d21LbUdzcEhiUm01QUZPc2ltZ2NULUJucUtLcEY?oc=5",
+   "source": "Catster",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Purina Pro Plan launches mobility & urinary cat care",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVlFN0RmOVN5a25NTFlCNVAxT3plSWtyS3BRUjZDV1I4eUgtczF5SjY4SnhPMEFDTjgyeVhjczRKTEJwU2w2TmJ3U2pHYVlRdTloYUlIZE0tOEVsYjcyU1NsZjdTQUI3QmxqVGJhTWxMNmRmbHNaQ3FrYUhqSnN5bER5Q0Nwelh6NTI4bGJ4c1Y3MXR5MDVDUTF0TGVFWnloZXc?oc=5",
+   "source": "Nutrition Insight",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Better together: Strengthening communities through the power of pets",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVU83Y0ZyYVBuZWstTEh1bklSNC11RUc3a0pXZ0JsOVVGR2lUQWZhQUJtOXE2X2hkdllhVmlOdHBySjVYY2NDaTllNU1vUWV0MHJraVJQSGV2U0M0RWhBOFFiajZ6RVoyeU9waUZ0YnMyMGRfZEhlMGpZTGh2QUZab21nRFl6RTZ2WDgwTEZvMDJPMlJhQXRxZlhGWTdOLW03T3ZnUmJB?oc=5",
+   "source": "The Business Journals",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars commits £161m to Melton Mowbray factory",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWtxRUVRMkxXdEpwdlNYRU1NYTQ4SkRzcHZ0cDl6NjBjUlc5MUpDWU4xQUdEQm5jTzV5UmZKQnFJRHRXU0psWmxpRC1nQ1BYbTlMM0NsOGQybm5TT25iLWF5WmduRlFaaEtTaGwxcGZERmxGUGxaU2hSMktCYU5oVm1ZanV2akdlVjl2YkxyajJSYl8ybjJTMTgwMWJmcnFSd2RYRW1SVms2VjJk?oc=5",
+   "source": "Pet Business World",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars Expands its Presence in India and Opens Global Capability Center in Collaboration with Genpact",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOV2doT0hlNmhMWUc2X0RLRE9UUEc4YVU0ZEpZS0thM2xPTDBNTERkRmNWcm9UbGNrYjZKU2NaM0hEbkhZQjE4bUUwMXdvamNVaWQzdkRlVGhzNnotWFZoUkhNNTJTQUozRy11ajRDQUtyNmVXRUs3bkxXSkZGeGZUaVE0dWZveXhfZVpKTXZHZ3hQWHdvWmRtQjJqVXJwRWRSSnFkaDItYzRxVmFvUHJXWEdsM3BlVlpRcXE1eUwtd25UVHpPOWJTRzZndmoxblhXUUEtR1VZOVlLS0REaThubFB2clE0ekdLbTR0OG9WYzlCNmRIOUw2YUl1YXVZalhTU0dxMXBSZVVBeFM20gGSAkFVX3lxTE5aSVQ0NVp6MmlHcDZnNm1ncFV5QVpsNHFOUzczRllaRExXejBMTjdsQTk5andYUnVkckpDbzJtTmRjNGp2YTQ2UFJ0WGxrUzVJYlMxNzFUa2N4ZVdMYm92TFY2S2hsZUQxVHZUZ045WlhJWG5IeFVFaVdaNEFMYTdKOVJMeXplRi1oNlFLT2Y1bHdOaHB2T2ZFVGxXRzNScTlXeWMwT1BBS3RtcGg3VHlSMHl3V1UzNXVQTG5CclhCVTlVdGJ2ZWx1Z2E5LUZkRVpUZDFGVjJoeGtHU1FJTDZEMlRfckNlcEdsRmh0M2RoUDVMM24tTzZGQlFINEw4SHZIT19xckRJSWdxUG44NVlYY1E?oc=5",
+   "source": "Business Standard",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Mars sees India as a bigger growth engine after Kellanova deal",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdV9HV3JuSTJJdkhMenJPUDZxSFRueVMyUXZURmJ6TDlFSGZ0cnZjcFhRVmt1a1FfcWhZLVJhMEh1MnJMOGxVUVR1aC02bmJJeEhicTd4MzRGeVZxSmdKMlpleEtCbVV2VUNxcWg0TkNzSjBYR2NLNFhMbkEySm1hUDJZbG5iQXhvem1XNkw5SENtTENZLU5GQ09IcFJxeUI5X2UyMnJYdE5jdVNEamZJdF9LVG1aUnFjdEFncERkNzQ2Zw?oc=5",
+   "source": "food.economictimes.indiatimes.com",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [
+    "growth"
+   ],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Sharad Kapoor, Shah Rukh Khan co-actor, going through personal, health struggles; emotional video of him p",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNRHZwRUxQUDV3QlRZUmpIM2RhOHJJaHV2ZWJuQ21zcDJjZTVUT3RYdjRyb2JZUXJZUF8xQXI0Rmo0X1lkY0Y3bW1makRZSUhKeHNvZnJnZENUc09ld0daRC1fTTUtalY0MW1vVkc0SUtEdnBqbWczcHpSbm9va1hDZHdfSVVLNVZZY2NuSmk1cnhueVVzdF9WekppMkloOTl1Rm5qV2kxbWVzdFhwOGZmV1Nfa1lMbWtpc1l1YncwaDI4ejMyamJtUE14Ym1lZkxvSlVYVG9jamdBQmhSdGE0ekpaNGsxOE5qZlJhVThabXdILXZkUmVxSXZSTjhtWmljNk1raU51aGk5S19xSEh2dXpjRGNuLUZfNlhWajlVaHdObFhxcVA5dGdn0gGvAkFVX3lxTE9rcFBaRHdMOWRISDFVMkZhWmRxd1l1TDRmbDBRWVJQMkhyc3BETWY4M3Fac18yZXJrREJwZ294M0VLUnQ3QnBSbnpoRnQwMDFUV2RsUnNhYWN3bmRBYmF4ckJfVUpabXVvSTkyYkJJaEQ5c3k4RU9MRjBQT1ZweklxeXdRdWd1QUhrb1B5bUNPTmxIVWE5UHQ2WGNCYlQyWnNONmFSQjcxRmdfb1RiTEV2UEFCaHVhUmZnYzI3dnBNdFhQQVcwMlEtYm5BMnd3LVhqLUxBbVI4enk3ckJHZXpMSkpzOVpvY2pPMEpCdWllWndsb1licE10Yk5RbWhvNGJ4RXY0dUNoaFZMNHJFUFl4eWZ6TWg5TmRhbGx5WVlGVUNJRHZyeEd6eURwTUw5OA?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-11-13T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "What Does Nestlé Own? Major Brands by Category (2026)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM1hSY2JYckF5RU5lZUJyMGFkcmRNMmdXTFI5aVoyM21Gd1FiLTYwa1ZYRnFnSGtxUmE4ZENXZXBiMVZ2OTZnNDg5aG55dV8xT2F6LXg2ZHkwZF80Z2VGZXJURUdIV2VJZWlCVlgwQmd1aHhJUmZyQUE4RUh4SFVXY3RrdnBhc3BuejFhQWt3?oc=5",
+   "source": "RetailWire",
+   "date": "2026-11-12T19:28:06+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Nestlé Purina PetCare Europe wins MSC UK Newcomer Award",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXJzODNhbEpWNjFSLUlaM3dlM2JOVTM0OHREZTh0RVF4OUlHZEJqeHhzRUU1bmZMT3phcW9TT19PUFl1TjhYVVkzRGUzNU5ScW4zZE1SNFFORldueHhIWFJ1Qi1MdjZMVU16SGRDUTRVYWVOR0xnNjVqeFhHdkRRM21qNlVaaTREbS11MXNqWVFxZw?oc=5",
+   "source": "Companion Life",
+   "date": "2026-11-12T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Purina launches feline urinary diet, two cat supplements",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbUtTdHVXeVZhbWl5dWF2UlZicTB0dnQ3MDNWT3E2MS1FbmstOU1ITDY1UjY3QlUtMEdTYzNYbGdpZzZPN1ladVQxekxha0VvajZ1bFNmU05jZFNZOC1KUWN2UG9TZ29ZMDRpM0R1ZUhLejhqZVZpOXlpRUdlTmJFMEhqU281blkyR3RNTGdMZTl5UU5ldFZWclNsS05oTm53alM1d1dHelI0aUEtQWpXVmJtVjROdUZVRDVlQnJsZE5lN0l3ZVJOcGpYRG9pQWM?oc=5",
+   "source": "PetfoodIndustry",
+   "date": "2026-11-12T08:00:00+00:00",
+   "tags": [
+    "launch"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Purina Pro Plan Veterinary Invests in Cat Care with New Nutrition and Supplement Innovations",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSk9HZUJwTTZ0a3NaOXBfWXpXand4bFU5bEZVMXd2MUN5TGhMZWVFX3Znai04MzYtcGE5TnhIU3hLRVhrcmtfdHlIOWt0bFhmeWFzZ1BBTWFTWkZBUFFoTHFvNkxhd09ma0hiMWxKR09VUktTbXRrOU8xZko3OTByUGdINVBJWUM4YXFLQms3UmF5LTR1c01keGZsSFlNQXlRQVVfSDNwQ3NZSDNtUmxiZVdGa3RVZG1NMTk1N3RjQm4xY3Y4U0NxUDFTY3NIdw?oc=5",
+   "source": "Purina US",
+   "date": "2026-11-12T08:00:00+00:00",
+   "tags": [
+    "expansion"
+   ],
+   "brands": [
+    "Purina"
+   ]
+  },
+  {
+   "title": "Brands look beyond the festive formula",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUTR3bEhZdS1QSWRhXzhvbW5XeDhxV3p5dXVyT0dheFE1WnIzMjdsS0tKMXNhTnJTeDkzOXhTMThzaENuUGVyZU9YcmdBYVFINEV4dWFEczd4MzdGdDhoVERaSW03MzRLRFMwY1VwUE15RGdCUkJVUGVGMllMZW9CcTh6MHFaZnJueWxZREVKUk4wR2FhVkJqUUdLdUp4eTJJdlhXRzQ2SjRyMENVYWlJM1d4eXkta0V6UDRVNENTNFTSAcYBQVVfeXFMTW9faHpXVzRVZUZaVnhNNWtwaGpxYVVQb2NLcm9ZWXo5SEJJTkJ5RlpNRU52TmpxbVB4VTc5ZmNLOUVzaVQ5Z2dvY1JTQ3U1empLTm1ENTd6YjhvNGZCdk5aYUUta0pja0d3YW9NanZRTUtMb2hqNUdfNFFwd3loSkRfdFNFcWc1MG81NWMxVmlXQjNER1B4dGJVeERpMnBDMDJYRlNyNVd1ZElnZC11X0YwMFlMaEs3eWJscmZQYTFGeldyR3Zn?oc=5",
+   "source": "ET BrandEquity",
+   "date": "2026-11-12T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Golden Retriever Snuggles up to Little Baby Like He’s Right Where He Belongs, Then Does This",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUEdCTzlSTGFDeGVSNHFINFQ2NnpiOWFteVF2TVVYVzFya1JySkoxeUxHRmVCbWk4LWZHTF9uc3BpOEpIVVIwR0RiLWY1b2J5eXVTakNqTlpuYmJ0aXVyLVpFeGE0LVNLaUJFTWNGMHM2ajlEQ2xzT2RsTU94ci1xONIBhgFBVV95cUxQeTN1SHhveVRHcFViR05uQXRBVk5SZUhCSF80STdEXzhwSHN4S0h6N2FwVE95OFlueWxENFFSSElqQzZzb0lEZElSZHJQZ2d6Z0R3MmZNb2dXQ1lGTnhhU2hQY2MtaXRzQ0NYMnFvaDkyMGl1TTVpRHFZREtNRkdTU21kME84QQ?oc=5",
+   "source": "DogTime",
+   "date": "2026-11-12T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Snuggles"
+   ]
+  },
+  {
+   "title": "Amul, Mother Dairy milk prices to go up by Rs 2-4 per litre from today",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRVBRRGZMNUhzWlRHRThkRXBULUtmM0F2WXlSZzJjTHZSc0U0SjdxTnREb0JLWU0wRFpteUI3MlFJdldPdnE3aTBxNml0YU56WTVJd0tGTW9kd1dlME53clVUMnhqVkNnWDk5bG05R0pOVVhKWVhqZm0xYTc3elRrVEZRVlZfVjNmYjgzZGtESzJiZzJldENrQXlGSHFyVEJLWmdxZjF2WFltX2l0aXRhLTYydHBycmNpSWRtTXFYNkZndmJETWpIb0Y0Z19rVkl0UXpVcUtZRHE0ckRWb0FUZFhVSm9LQW85QmVpM2QzbThTckhiR1B0Ql85UDlBTDZEa0lOMnNCQmxDejNRMkHSAZMCQVVfeXFMUDdyZTM0SGxvQTNHX2lyaWdRWUJNaDlINGRjN1NFdE40ZzhkMThaeGVGOXVBbUtHaWlLLUtwRTNuZkxpYjNvSmZtUTYxdDNFbS01YXpTMHNjSS03bkpUaXB5dkljT2FNRktXRFBUcUx5UXhCTDdmV2ZQUnljY2NKWjc3YnN2SmFTTDNVYUdzYjVxYWZ6ZkpRa0xVc3F0cGJlNkMwX2FMZVo1N2FLWG94dVRVN3RVQnZYc01qLXdISmdvVEN1WUZKcUN1VnIxT0syaHV1bW1JNG5pWVVYWWlUaWNwdUxoR1ZlR0xESUpNOVg3alJPVzl4VW44UUwzNDhTRHJDUkNNRWxBSzF4cWRTNnZ4aVU?oc=5",
+   "source": "ET Retail",
+   "date": "2026-11-12T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "title": "Chesapeake Humane Society pauses shelter services due to financial strain",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkMyUERpYW9QMUhQSlNsVm9mSjJKWUpEc3dYeDAtMk9NS1MxSW1vN1YyVjk3S3pLWVoxQ2NiSHJRTnBCaDVqYm9HdHk3WnFVNkJQeGxoQnlmV1RNUkJsbkQ4UEx5U2tSb0xxYk84STBQR1BsNjFqMXZyYnZmSFZPUUEyUHZiYng0Y01VUS1ONDF4QUNvRjFzVDc4dDMyYVo5aUJscVUxWUhXb0M2d3ZVLTVzUQ?oc=5",
+   "source": "The Virginian-Pilot",
+   "date": "2026-11-12T08:00:00+00:00",
+   "tags": [],
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "date": "2026-09-03",
+   "source": "Business Standard (press release)",
+   "title": "Heads Up For Tails pushes accessible cat nutrition as India cat food retail grows from $55M (2020) to $214M (2025)",
+   "url": "https://www.business-standard.com/content/press-releases-ani/from-emerging-category-to-growth-engine-how-heads-up-for-tails-is-redefining-accessibility-in-quality-cat-nutrition-126090300230_1.html",
+   "tags": [
+    "growth"
+   ],
+   "curated": true,
+   "brands": [
+    "Heads Up For Tails"
+   ]
+  },
+  {
+   "date": "2026-08-26",
+   "source": "Business Standard",
+   "title": "Wipro Consumer Care launches Snuggles, a premium dry dog food, entering India pet food",
+   "url": "https://www.business-standard.com/companies/news/wipro-consumer-care-enters-india-s-premium-pet-food-market-with-snuggles-126082601042_1.html",
+   "tags": [
+    "launch",
+    "expansion"
+   ],
+   "curated": true,
+   "brands": [
+    "Snuggles"
+   ]
+  },
+  {
+   "date": "2026-08-13",
+   "source": "Indiatimes (via Tracxn)",
+   "title": "Supertails targets 100 dark stores and 100 clinics in three years",
+   "url": "https://tracxn.com/d/companies/supertails/__1L63IuZ_0MFrnona1MOGfbumGm2TJ1bMLiMvjIj2AQc",
+   "tags": [
+    "expansion"
+   ],
+   "curated": true,
+   "brands": [
+    "Supertails"
+   ]
+  },
+  {
+   "date": "2026-08-10",
+   "source": "ThePrint (press release)",
+   "title": "Euromonitor: India pet care to pass Rs 11,000 crore by 2031, with pet food about 86% of value",
+   "url": "https://theprint.in/ani-press-releases/science-standards-and-collaboration-drive-discussions-at-cii-india-petcare-summit-as-indias-pet-care-market-eyes-rs-11000-crore-by-2031/3010460/",
+   "tags": [
+    "growth"
+   ],
+   "curated": true,
+   "brands": [
+    "Category"
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "source": "The Tribune (press release)",
+   "title": "Royal Canin brand campaign urges owners to move beyond home-cooked meals, offers free first vet visit",
+   "url": "https://www.tribuneindia.com/news/business/royal-canin-urges-pet-owners-to-look-beyond-home-cooked-meals-with-the-launch-of-their-new-brand-campaign/",
+   "tags": [
+    "promotion",
+    "launch"
+   ],
+   "curated": true,
+   "brands": [
+    "Royal Canin"
+   ]
+  },
+  {
+   "date": "2026-04-09",
+   "source": "Indian Retailer (via Tracxn)",
+   "title": "Supertails raises $30M to expand its pet care ecosystem",
+   "url": "https://tracxn.com/d/companies/supertails/__1L63IuZ_0MFrnona1MOGfbumGm2TJ1bMLiMvjIj2AQc",
+   "tags": [
+    "funding",
+    "expansion"
+   ],
+   "curated": true,
+   "brands": [
+    "Supertails"
+   ]
+  },
+  {
+   "date": "2025-11-19",
+   "source": "Business Standard / Outlook Business",
+   "title": "Reliance Consumer Products enters pet care with Waggies; trade was reportedly told prices would be 20-50% below incumbents",
+   "url": "https://www.business-standard.com/companies/news/rcpl-enters-pet-care-market-waggies-125111900953_1.html",
+   "tags": [
+    "launch",
+    "price"
+   ],
+   "curated": true,
+   "brands": [
+    "Waggies"
+   ]
+  }
+ ]
+}
