@@ -59,32 +59,38 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const COLORS={launch:"#0f766e",price:"#b4351a",promotion:"#a16207",expansion:"#4f46e5",funding:"#0891b2",risk:"#6b7280",growth:"#16a34a"};
 let D,filter="All";
-fetch("data/data.json").then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$("meta").textContent="Could not load data/data.json. Run fetch_data.py first."});
+fetch("data/data.json").then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}).then(d=>{D=d;render()}).catch(e=>{$("meta").textContent="Could not load data/data.json ("+e.message+"). The scheduled update may not have run yet — check Actions > Update monitor data, or run python fetch_data.py locally."});
 
 function link(x){return x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.text)}</a>`:esc(x.text)}
 function list(a){return a&&a.length?`<ul>${a.map(x=>`<li>${link(x)}</li>`).join("")}</ul>`:'<p class="empty">Nothing notable.</p>'}
 
 function render(){
-  const c=D.config;
-  $("title").textContent=`${c.category[0].toUpperCase()+c.category.slice(1)} competitor monitor, ${c.region}`;
-  $("meta").textContent=`Updated ${new Date(D.generated).toLocaleString()}. Live news covers the last ${c.days_back} days, plus curated stories. Brief by ${D.brief.source==="ai"?"AI":"simple rules"}.`;
+  const c=D.config||{};
+  const cat=(c.category||"Pet care"), reg=(c.region||"India");
+  $("title").textContent=`${cat[0].toUpperCase()+cat.slice(1)} competitor monitor, ${reg}`;
+  const gen=new Date(D.generated);
+  const ageDays=(Date.now()-gen.getTime())/864e5;
+  $("meta").textContent=`Updated ${gen.toLocaleString()}. Live news covers the last ${c.days_back||30} days, plus curated stories. Brief by ${D.brief&&D.brief.source==="ai"?"AI":"simple rules"}.`;
   if(D.demo)$("banner").innerHTML='<div class="banner">Sample data only. Run <code>python fetch_data.py</code> or the GitHub Action for live results.</div>';
-  const b=D.brief;
+  else if(ageDays>8)$("banner").innerHTML=`<div class="banner">Data is ${Math.round(ageDays)} days old — the daily update may have failed. Check Actions &gt; Update monitor data.</div>`;
+  const b=D.brief||{headline:"No brief available.",threats:[],opportunities:[],action:"Keep monitoring."};
   $("brief").innerHTML=`<p class="head">${esc(b.headline)}</p><div class="cols"><div class="t"><h3>Threats</h3>${list(b.threats)}</div><div class="o"><h3>Opportunities</h3>${list(b.opportunities)}</div></div><div class="action"><strong>Suggested action:</strong> ${esc(b.action)}</div>`;
 
-  const max=Math.max(1,...D.brands.map(s=>s.signal));
-  $("bars").innerHTML=D.brands.length?D.brands.map(s=>`<div class="bar"><span>${esc(s.brand)}</span><div class="track" title="${s.mentions} mentions">${Object.keys(COLORS).map(t=>s[t]?`<i style="width:${s[t]*({launch:3,price:3,promotion:2,expansion:2,funding:2,risk:1,growth:1}[t])/max*100}%;background:${COLORS[t]}"></i>`:"").join("")}</div><span>${s.signal}</span></div>`).join(""):'<p class="empty">No news found.</p>';
+  const brands=D.brands||[];
+  const max=Math.max(1,...brands.map(s=>s.signal));
+  $("bars").innerHTML=brands.length?brands.map(s=>`<div class="bar"><span>${esc(s.brand)}</span><div class="track" title="${s.mentions} mentions">${Object.keys(COLORS).map(t=>s[t]?`<i style="width:${s[t]*({launch:3,price:3,promotion:2,expansion:2,funding:2,risk:1,growth:1}[t])/max*100}%;background:${COLORS[t]}"></i>`:"").join("")}</div><span>${s.signal}</span></div>`).join(""):'<p class="empty">No news found.</p>';
   $("legend").innerHTML=Object.entries(COLORS).map(([t,col])=>`<span><b style="background:${col}"></b>${t}</span>`).join("");
 
-  $("prices").innerHTML=D.prices.length?`<table><tr><th>Brand</th><th>Product</th><th>Pack</th><th>Price</th><th>Change</th><th>Promo</th></tr>${D.prices.map(p=>`<tr><td>${esc(p.competitor)}</td><td>${esc(p.product)}</td><td>${esc(p.pack)}</td><td>${p.price}</td><td class="${p.change_pct>0?"up":p.change_pct<0?"down":""}">${p.change_pct==null?"new":(p.change_pct>0?"+":"")+p.change_pct+"%"}</td><td>${esc(p.promo)}</td></tr>`).join("")}</table>`:'<p class="empty">Add rows to data/prices.csv to track prices.</p>';
+  const prices=D.prices||[];
+  $("prices").innerHTML=prices.length?`<table><tr><th>Brand</th><th>Product</th><th>Pack</th><th>Price</th><th>Change</th><th>Promo</th></tr>${prices.map(p=>`<tr><td>${esc(p.competitor)}</td><td>${esc(p.product)}</td><td>${esc(p.pack)}</td><td>${p.price}</td><td class="${p.change_pct>0?"up":p.change_pct<0?"down":""}">${p.change_pct==null?"new":(p.change_pct>0?"+":"")+p.change_pct+"%"}</td><td>${esc(p.promo)}</td></tr>`).join("")}</table>`:'<p class="empty">Add rows to data/prices.csv to track prices.</p>';
 
-  const names=[c.our_brand,...c.competitors];
-  $("trends").href=`https://trends.google.com/trends/explore?geo=${c.trends_geo}&q=${encodeURIComponent(names.slice(0,5).join(","))}`;
+  const names=[c.our_brand,...(c.competitors||[])].filter(n=>n&&n.toLowerCase()!=="yourbrand");
+  $("trends").href=`https://trends.google.com/trends/explore?geo=${c.trends_geo||"IN"}&q=${encodeURIComponent(names.slice(0,5).join(","))}`;
 
-  const opts=["All",...new Set(D.items.flatMap(i=>i.brands))];
+  const opts=["All",...new Set((D.items||[]).flatMap(i=>i.brands||[]))];
   $("chips").innerHTML=opts.map(o=>`<button class="chip" aria-pressed="${o===filter}" data-f="${esc(o)}">${esc(o)}</button>`).join("");
   $("chips").onclick=e=>{const f=e.target.dataset.f;if(f){filter=f;render()}};
-  const rows=D.items.filter(i=>filter==="All"||i.brands.includes(filter));
+  const rows=(D.items||[]).filter(i=>filter==="All"||(i.brands||[]).includes(filter));
   $("news").innerHTML=rows.length?rows.map(i=>`<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a><br><span class="meta">${esc(i.source)} · ${new Date(i.date).toLocaleDateString()}</span> ${i.curated?'<span class="tag">curated</span>':""}${i.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</li>`).join(""):'<li class="empty">No stories for this filter.</li>';
 }
 </script>

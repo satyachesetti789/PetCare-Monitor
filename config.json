@@ -7,12 +7,18 @@
     "Pedigree",
     "Royal Canin",
     "Purina",
+    "Whiskas",
     "Heads Up For Tails",
     "Supertails",
     "Godrej Ninja",
     "Snuggles",
     "Waggies"
   ],
+  "brand_aliases": {
+    "Godrej": "Godrej Ninja",
+    "Wipro": "Snuggles",
+    "Reliance": "Waggies"
+  },
   "topics": [
     "pet food price hike",
     "pet food launch",
