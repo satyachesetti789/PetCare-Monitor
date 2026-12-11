@@ -1,0 +1,19 @@
+brand,product,pack,platform,price,mrp,promo_pct,date,url
+Drools,Chicken & Egg Adult Dog Food,10kg,Amazon,899,1099,18,2026-12-11,https://www.amazon.in/dp/B0DROOLS1
+Drools,Chicken & Egg Adult Dog Food,10kg,Flipkart,879,1099,20,2026-12-11,https://www.flipkart.com/drools-chicken-egg
+Drools,Chicken & Egg Adult Dog Food,10kg,Nykaa,949,1099,14,2026-12-11,https://www.nykaa.com/drools-chicken-egg
+Drools,Chicken & Egg Adult Dog Food,10kg,Heads Up For Tails,999,1099,9,2026-12-11,https://www.headsupfortails.com/drools
+Pedigree,Adult Meat & Rice,10kg,Amazon,829,999,17,2026-12-11,https://www.amazon.in/dp/B0DPED1
+Pedigree,Adult Meat & Rice,10kg,Flipkart,799,999,20,2026-12-11,https://www.flipkart.com/pedigree-adult
+Pedigree,Adult Meat & Rice,10kg,Nykaa,869,999,13,2026-12-11,https://www.nykaa.com/pedigree-adult
+Pedigree,Adult Meat & Rice,10kg,Supertails,889,999,11,2026-12-11,https://www.supertails.com/pedigree-adult
+Royal Canin,Maxi Adult,10kg,Amazon,1799,1999,10,2026-12-11,https://www.amazon.in/dp/B0RCN1
+Royal Canin,Maxi Adult,10kg,Flipkart,1759,1999,12,2026-12-11,https://www.flipkart.com/royal-canin-maxi
+Royal Canin,Maxi Adult,10kg,Nykaa,1849,1999,7,2026-12-11,https://www.nykaa.com/royal-canin-maxi
+Whiskas,Adult Tuna,10kg,Amazon,749,899,17,2026-12-11,https://www.amazon.in/dp/B0WHSK1
+Whiskas,Adult Tuna,10kg,Flipkart,729,899,19,2026-12-11,https://www.flipkart.com/whiskas-tuna
+Whiskas,Adult Tuna,10kg,Nykaa,789,899,12,2026-12-11,https://www.nykaa.com/whiskas-tuna
+Supertails,Adult Dog Food,10kg,Amazon,1099,1299,15,2026-12-11,https://www.amazon.in/dp/B0STT1
+Supertails,Adult Dog Food,10kg,Supertails,1199,1299,8,2026-12-11,https://www.supertails.com/adult-dog
+Heads Up For Tails,Adult Dog Food,10kg,Amazon,1299,1499,13,2026-12-11,https://www.amazon.in/dp/B0HUFT1
+Heads Up For Tails,Adult Dog Food,10kg,Heads Up For Tails,1399,1499,7,2026-12-11,https://www.headsupfortails.com/adult-dog

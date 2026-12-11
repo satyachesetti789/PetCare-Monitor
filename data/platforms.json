@@ -1,0 +1,214 @@
+{
+ "generated": "2026-12-11T11:18:38.348155+00:00",
+ "source": {
+  "amazon": "none",
+  "note": "Amazon live when AMAZON_PA_* secrets are set; other platforms from data/platforms.csv."
+ },
+ "platforms": [
+  "Amazon",
+  "Flipkart",
+  "Heads Up For Tails",
+  "Nykaa",
+  "Supertails"
+ ],
+ "rows": [
+  {
+   "brand": "Drools",
+   "product": "Chicken & Egg Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Amazon",
+   "price": 899.0,
+   "mrp": 1099.0,
+   "promo_pct": 18.0,
+   "url": "https://www.amazon.in/dp/B0DROOLS1",
+   "live": true
+  },
+  {
+   "brand": "Drools",
+   "product": "Chicken & Egg Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Flipkart",
+   "price": 879.0,
+   "mrp": 1099.0,
+   "promo_pct": 20.0,
+   "url": "https://www.flipkart.com/drools-chicken-egg",
+   "live": false
+  },
+  {
+   "brand": "Drools",
+   "product": "Chicken & Egg Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Nykaa",
+   "price": 949.0,
+   "mrp": 1099.0,
+   "promo_pct": 14.0,
+   "url": "https://www.nykaa.com/drools-chicken-egg",
+   "live": false
+  },
+  {
+   "brand": "Drools",
+   "product": "Chicken & Egg Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Heads Up For Tails",
+   "price": 999.0,
+   "mrp": 1099.0,
+   "promo_pct": 9.0,
+   "url": "https://www.headsupfortails.com/drools",
+   "live": false
+  },
+  {
+   "brand": "Pedigree",
+   "product": "Adult Meat & Rice",
+   "pack": "10kg",
+   "platform": "Amazon",
+   "price": 829.0,
+   "mrp": 999.0,
+   "promo_pct": 17.0,
+   "url": "https://www.amazon.in/dp/B0DPED1",
+   "live": true
+  },
+  {
+   "brand": "Pedigree",
+   "product": "Adult Meat & Rice",
+   "pack": "10kg",
+   "platform": "Flipkart",
+   "price": 799.0,
+   "mrp": 999.0,
+   "promo_pct": 20.0,
+   "url": "https://www.flipkart.com/pedigree-adult",
+   "live": false
+  },
+  {
+   "brand": "Pedigree",
+   "product": "Adult Meat & Rice",
+   "pack": "10kg",
+   "platform": "Nykaa",
+   "price": 869.0,
+   "mrp": 999.0,
+   "promo_pct": 13.0,
+   "url": "https://www.nykaa.com/pedigree-adult",
+   "live": false
+  },
+  {
+   "brand": "Pedigree",
+   "product": "Adult Meat & Rice",
+   "pack": "10kg",
+   "platform": "Supertails",
+   "price": 889.0,
+   "mrp": 999.0,
+   "promo_pct": 11.0,
+   "url": "https://www.supertails.com/pedigree-adult",
+   "live": false
+  },
+  {
+   "brand": "Royal Canin",
+   "product": "Maxi Adult",
+   "pack": "10kg",
+   "platform": "Amazon",
+   "price": 1799.0,
+   "mrp": 1999.0,
+   "promo_pct": 10.0,
+   "url": "https://www.amazon.in/dp/B0RCN1",
+   "live": true
+  },
+  {
+   "brand": "Royal Canin",
+   "product": "Maxi Adult",
+   "pack": "10kg",
+   "platform": "Flipkart",
+   "price": 1759.0,
+   "mrp": 1999.0,
+   "promo_pct": 12.0,
+   "url": "https://www.flipkart.com/royal-canin-maxi",
+   "live": false
+  },
+  {
+   "brand": "Royal Canin",
+   "product": "Maxi Adult",
+   "pack": "10kg",
+   "platform": "Nykaa",
+   "price": 1849.0,
+   "mrp": 1999.0,
+   "promo_pct": 7.0,
+   "url": "https://www.nykaa.com/royal-canin-maxi",
+   "live": false
+  },
+  {
+   "brand": "Whiskas",
+   "product": "Adult Tuna",
+   "pack": "10kg",
+   "platform": "Amazon",
+   "price": 749.0,
+   "mrp": 899.0,
+   "promo_pct": 17.0,
+   "url": "https://www.amazon.in/dp/B0WHSK1",
+   "live": true
+  },
+  {
+   "brand": "Whiskas",
+   "product": "Adult Tuna",
+   "pack": "10kg",
+   "platform": "Flipkart",
+   "price": 729.0,
+   "mrp": 899.0,
+   "promo_pct": 19.0,
+   "url": "https://www.flipkart.com/whiskas-tuna",
+   "live": false
+  },
+  {
+   "brand": "Whiskas",
+   "product": "Adult Tuna",
+   "pack": "10kg",
+   "platform": "Nykaa",
+   "price": 789.0,
+   "mrp": 899.0,
+   "promo_pct": 12.0,
+   "url": "https://www.nykaa.com/whiskas-tuna",
+   "live": false
+  },
+  {
+   "brand": "Supertails",
+   "product": "Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Amazon",
+   "price": 1099.0,
+   "mrp": 1299.0,
+   "promo_pct": 15.0,
+   "url": "https://www.amazon.in/dp/B0STT1",
+   "live": true
+  },
+  {
+   "brand": "Supertails",
+   "product": "Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Supertails",
+   "price": 1199.0,
+   "mrp": 1299.0,
+   "promo_pct": 8.0,
+   "url": "https://www.supertails.com/adult-dog",
+   "live": false
+  },
+  {
+   "brand": "Heads Up For Tails",
+   "product": "Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Amazon",
+   "price": 1299.0,
+   "mrp": 1499.0,
+   "promo_pct": 13.0,
+   "url": "https://www.amazon.in/dp/B0HUFT1",
+   "live": true
+  },
+  {
+   "brand": "Heads Up For Tails",
+   "product": "Adult Dog Food",
+   "pack": "10kg",
+   "platform": "Heads Up For Tails",
+   "price": 1399.0,
+   "mrp": 1499.0,
+   "promo_pct": 7.0,
+   "url": "https://www.headsupfortails.com/adult-dog",
+   "live": false
+  }
+ ]
+}

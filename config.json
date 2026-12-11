@@ -32,5 +32,22 @@
     "gl": "IN",
     "ceid": "IN:en"
   },
-  "trends_geo": "IN"
+  "trends_geo": "IN",
+  "amazon": {
+    "enabled": true,
+    "marketplace": "amazon.in",
+    "host": "webservices.amazon.in",
+    "region": "ap-south-1",
+    "partner_tag": "petcaremonitor-21",
+    "note": "Access key/secret are read from GitHub Actions secrets AMAZON_PA_ACCESS_KEY / AMAZON_PA_SECRET_KEY. PA-API needs an active Associates account with recent qualifying sales."
+  },
+  "platform_products": [
+    {"brand": "Drools", "query": "Drools dog food"},
+    {"brand": "Pedigree", "query": "Pedigree dog food"},
+    {"brand": "Royal Canin", "query": "Royal Canin dog food"},
+    {"brand": "Purina", "query": "Purina dog food"},
+    {"brand": "Whiskas", "query": "Whiskas cat food"},
+    {"brand": "Supertails", "query": "Supertails dog food"},
+    {"brand": "Heads Up For Tails", "query": "Heads Up For Tails dog food"}
+  ]
 }
