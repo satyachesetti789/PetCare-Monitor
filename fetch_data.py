@@ -189,9 +189,12 @@ def price_changes():
         prev = rows[-2] if len(rows) > 1 else None
         p1 = last["price"]; p0 = prev["price"] if prev else None
         change = round((p1 - p0) / p0 * 100, 1) if p0 else None  # p0==0 -> None, no ZeroDivisionError
+        # Keep a short price history so the dashboard can draw a sparkline as
+        # snapshots accumulate; the latest point is last.
+        history = [{"date": r["date"], "price": r["price"]} for r in rows[-8:]]
         out.append({"competitor": comp, "product": prod, "pack": pack, "date": last["date"],
                     "price": p1, "previous": p0, "change_pct": change,
-                    "promo": last.get("promo", "")})
+                    "promo": last.get("promo", ""), "history": history})
     return sorted(out, key=lambda x: abs(x["change_pct"] or 0), reverse=True)
 
 def rule_brief(items, stats, prices):
