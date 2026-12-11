@@ -17,9 +17,13 @@ jobs:
       - name: Fetch public data
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional, only for AI brief
-        run: python fetch_data.py
+          AMAZON_PA_ACCESS_KEY: ${{ secrets.AMAZON_PA_ACCESS_KEY }}   # optional, live Amazon prices
+          AMAZON_PA_SECRET_KEY: ${{ secrets.AMAZON_PA_SECRET_KEY }}
+        run: |
+          python fetch_data.py
+          python fetch_prices.py
       - name: Commit
         run: |
           git config user.name "monitor-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/data.json
+          git add data/data.json data/platforms.json
           git diff --staged --quiet || (git commit -m "Update data" && git push)

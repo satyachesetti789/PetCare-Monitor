@@ -24,6 +24,28 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offse
 h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.01em}
 section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px;box-shadow:var(--shadow)}
 .muted{color:var(--mute)}
+/* promo share */
+.prow{display:grid;grid-template-columns:160px 1fr 70px;align-items:center;gap:12px;margin:9px 0}
+.pname{font-size:.9rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ptrack{height:20px;background:var(--bg);border-radius:6px;overflow:hidden;display:flex;min-width:0}
+.ptrack i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--indigo))}
+.pval{text-align:right;font-variant-numeric:tabular-nums;font-size:.85rem;color:var(--mute)}
+.pval b{color:var(--ink)}
+/* price matrix */
+.matrix-wrap{overflow-x:auto}
+table.matrix{border-collapse:collapse;width:100%;font-size:.86rem;min-width:620px}
+table.matrix th,table.matrix td{padding:9px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+table.matrix th:first-child,table.matrix td:first-child{text-align:left}
+table.matrix thead th{color:var(--mute);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.03em}
+table.matrix .prod{font-weight:600}
+table.matrix .pc{color:var(--mute);font-size:.76rem}
+table.matrix td.cell{font-variant-numeric:tabular-nums}
+table.matrix td.cheap{background:color-mix(in srgb,var(--green) 14%,transparent);color:var(--green);font-weight:700;border-radius:6px}
+table.matrix td.na{color:var(--mute)}
+table.matrix .spread{font-weight:700}
+.spread.up{color:var(--red)}.spread.down{color:var(--green)}
+.pleg{font-size:.8rem;color:var(--mute);margin-top:10px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.pleg .sw{display:inline-block;width:12px;height:12px;border-radius:3px;background:color-mix(in srgb,var(--green) 30%,transparent);vertical-align:-1px;margin-right:5px}
 header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .logo{width:44px;height:44px;flex:none;color:var(--teal-d)}
 .titles{flex:1;min-width:200px}
@@ -250,10 +272,22 @@ footer{color:var(--mute);font-size:.8rem;text-align:center;margin-top:26px;line-
     <ul class="news" id="news"></ul>
   </section>
 
+  <section>
+    <div class="section-h"><h2>Brand promo share</h2><span class="note">% of a brand's listings on promo, across all tracked platforms</span></div>
+    <div id="promo"></div>
+  </section>
+
+  <section>
+    <div class="section-h"><h2>Cross-platform price matrix</h2><span class="note" id="matrixNote"></span></div>
+    <div class="matrix-wrap"><div id="matrix"></div></div>
+    <div class="pleg"><span><span class="sw"></span>cheapest platform</span><span class="muted">Spread = (max − min) ÷ min across available platforms.</span></div>
+  </section>
+
   <footer>
     Built from public <strong>Google News RSS</strong> — free and keyless, refreshed daily.<br>
     Headlines only; open the link for the full story. Topic tags are keyword matches — a first filter, not a verdict.<br>
-    Decisions are stored locally in your browser (localStorage); for a shared team log, commit <code>data/decisions.json</code>.
+    Decisions are stored locally in your browser (localStorage); for a shared team log, commit <code>data/decisions.json</code>.<br>
+    Platform prices come from <code>data/platforms.csv</code> (curated) and, where keys are set, live Amazon PA-API — add <code>AMAZON_PA_ACCESS_KEY</code> / <code>AMAZON_PA_SECRET_KEY</code> as Actions secrets.
   </footer>
 </main>
 
@@ -284,6 +318,8 @@ fetch("data/data.json").then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);retu
     $("freshtxt").textContent="Could not load data";
     $("banner").innerHTML='<div class="banner"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#713f12" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg><span>Could not load <code>data/data.json</code> ('+esc(e.message)+'). The daily update may not have run yet — check <strong>Actions → Update monitor data</strong>, or run <code>python fetch_data.py</code> locally.</span></div>';
   });
+
+fetch("data/platforms.json").then(r=>r.ok?r.json():null).then(renderPlatforms).catch(()=>{});
 
 function render(d){
   D=d;
@@ -567,6 +603,47 @@ function openBrand(brand){
 function closeModal(){$("backdrop").classList.remove("show");}
 $("backdrop").addEventListener("click",e=>{if(e.target===$("backdrop"))closeModal();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
+
+/* ---------- multi-platform price & promo ---------- */
+function renderPlatforms(p){
+  if(!p||!p.rows||!p.rows.length){
+    $("promo").innerHTML='<p class="empty">No platform price data yet. Add rows to <code>data/platforms.csv</code> or wire Amazon PA-API (footer).</p>';
+    $("matrix").innerHTML='<p class="empty">No cross-platform price data yet.</p>';
+    return;
+  }
+  const byBrand={};
+  p.rows.forEach(r=>{
+    const b=byBrand[r.brand]||(byBrand[r.brand]={n:0,onPromo:0,depth:0});
+    b.n++;
+    const onPromo=(r.promo_pct&&r.promo_pct>0)||(r.mrp&&r.price&&r.mrp>r.price);
+    if(onPromo){b.onPromo++;b.depth+=(r.promo_pct||Math.round((r.mrp-r.price)/r.mrp*100));}
+  });
+  const brands=Object.entries(byBrand).map(([k,b])=>({brand:k,share:Math.round(b.onPromo/b.n*100),onPromo:b.onPromo,n:b.n,avg:b.onPromo?Math.round(b.depth/b.onPromo):0})).sort((a,b)=>b.share-a.share);
+  const maxShare=Math.max(1,...brands.map(b=>b.share));
+  $("promo").innerHTML=brands.map(b=>
+    '<div class="prow"><div class="pname" title="'+esc(b.brand)+'">'+esc(b.brand)+'</div>'+
+    '<div class="ptrack"><i style="width:'+(b.share/maxShare*100).toFixed(1)+'%"></i></div>'+
+    '<div class="pval"><b>'+b.share+'%</b> · '+b.onPromo+'/'+b.n+' · '+b.avg+'% off</div></div>').join('');
+
+  const groups={};
+  p.rows.forEach(r=>{const k=r.brand+'||'+r.product+'||'+r.pack;(groups[k]||(groups[k]={brand:r.brand,product:r.product,pack:r.pack,prices:{}})).prices[r.platform]=r;});
+  const plats=p.platforms||[...new Set(p.rows.map(r=>r.platform))];
+  const rows=Object.values(groups).map(g=>{
+    const vals=plats.map(pl=>g.prices[pl]).filter(x=>x&&x.price!=null).map(x=>x.price);
+    const min=Math.min(...vals),max=Math.max(...vals),spread=min>0?Math.round((max-min)/min*100):0;
+    let cheapest=null;plats.forEach(pl=>{const x=g.prices[pl];if(x&&x.price===min)cheapest=pl;});
+    return {g,min,max,spread,cheapest};
+  });
+  $("matrixNote").textContent=plats.length+" platforms · "+rows.length+" products tracked";
+  const head='<tr><th>Brand</th><th>Product / pack</th>'+plats.map(pl=>'<th>'+esc(pl)+'</th>').join('')+'<th>Spread</th></tr>';
+  const body=rows.map(({g,min,max,spread,cheapest})=>{
+    const cells=plats.map(pl=>{const x=g.prices[pl];if(!x||x.price==null)return '<td class="na">—</td>';
+      const isCheap=x.price===min&&min!==max;
+      return '<td class="cell'+(isCheap?' cheap':'')+'">₹'+Number(x.price).toLocaleString('en-IN',{maximumFractionDigits:0})+(x.promo_pct?' <span class="pc">'+x.promo_pct+'% off</span>':'')+'</td>';});
+    return '<tr><td class="prod">'+esc(g.brand)+'</td><td>'+esc(g.product)+' <span class="pc">'+esc(g.pack)+'</span></td>'+cells+'<td class="spread '+(spread>0?'up':'down')+'">'+(spread>0?'+':'')+spread+'%</td></tr>';
+  }).join('');
+  $("matrix").innerHTML='<table class="matrix"><thead>'+head+'</thead><tbody>'+body+'</tbody></table>';
+}
 </script>
 </body>
 </html>
