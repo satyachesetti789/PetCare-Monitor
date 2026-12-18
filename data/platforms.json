@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:40:47.122696+00:00",
+ "generated": "2026-12-18T08:34:51.137681+00:00",
  "source": {
   "amazon": "none",
   "note": "Amazon live when AMAZON_PA_* secrets are set; other platforms from data/platforms.csv."
